@@ -1,39 +1,30 @@
 # TERMS AND DEFINITIONS
 
 ## A
-Accelerometer: A device that measures the acceleration forces in a certain direction. These devices are used to stabilize quadcopters, many times in windy conditions.
+Accelerometer: A device that measures the acceleration forces in a certain direction. Accelerometers are vital for stabilization and navigation of aerial vehicles.
 
-Autopilot: A capability of a drone to conduct a flight without real-time human control. For example, following pre-set GPS coordinates.
+Autopilot: Automatic control for an aircraft, in our case, for the drones.
 
 Actions: Actions to do in the locations of a trajectory.
 
-Auto mission: There is a predefined trajectory and the formation follows it.
-
-ASD: Agent sensor data coming from agents used to do control.
-
 Agent: Drone.
 
-Agent Trajectory generator: Determine trajectory for each drone based on desired reference position and current position.
+Agent high-level controller:  ?????
 
-Altitude: refers to how far the quadcopter is from ground level.
+Agent Trajectory generator: In the scope of this project's architecture, the element that determines a trajectory for each drone based on its desired reference position and its current position.
 
-Attitude: It refers to the orientation and position of quadcopter. The way it is antenna are pointed on to earth, the way they spin in all the three axes. All quadcopter have attitude control devices to control their pitch, roll and yaw. They could be either small thrusters or momentum wheels whose spin produces counter spin to the satellite.
+Altitude: refers to how far the quad-copter is from ground level.
 
-Autonomous Flight: When is managed by internal programming that have instructions on where to fly as guided by an onboard GPS system.
+Attitude: It refers to the orientation and position of quad-copter. The way it is antenna are pointed on to earth, the way they spin in all the three axes. All quad-copter have attitude control devices to control their pitch, roll and yaw. They could be either small thrusters or momentum wheels whose spin produces counter spin to the satellite.
 
-Agent high-level controller:  Altitude controller + Yaw controller + Path controller.
-- Input: X,Y,Z,Ψ
-- Output: Roll, pitch, yaw-rate, height/thrust (Φ,Θ,Ψ ̇,Vthrust) 
+Auto mission: Within the scope of this project, a mission that has a predefined trajectory. The drone formation follows such trajectory without interacting with the user.
 
-## C
-Continues world data: states of the objects inside the WM (current positions of drones).
+Autonomous Flight: Flight during which the aircraft has full control over the speed and the trajectory it follows.
 
 ## D
 Drone: Any unmanned aerial vehicle.
 
-Discrete world events: Boolean flags for something happened (Collision flag).
-
-Dotted line: Wireless connection.
+Discrete world events: In the scope of this project, the different situations our system can recognize from analyzing the world data. These events affect the decisions our systems takes when controlling a formation during a mission.
 
 Data storage: World model keeps track of history (for instance previous positions) 	
 
@@ -41,34 +32,36 @@ Data storage: World model keeps track of history (for instance previous position
 Extensibility: We can add more functionalities or add different kinds of sensors or drones to it without too many changes to our design.
 
 ## F
-Formation: (Drones that create a shape and keep their relative distances) A collection nodes and edges between nodes. Drones that will keep this formation will be assigned to specific nodes. 
+Formation: A set of drones that form a shape and keep their relative distances.  In the scope of our architecture it can be understood as a collection of nodes and edges between nodes. Drones that will keep this formation are assigned to specific nodes.
 
-Firmware - The sketch or software loaded into the microprocessor based products’ non-volatile memory.  The reason it is referred to as firmware is because it remains in non-volatile memory state even when power is removed.  Therefore, it is non-volatile.  In the autopilots case, it is an application (App for smart phone users) or program that determines how and what the auto pilot does.
+Firmware - The sketch or software loaded into the microprocessor's memory.  The reason it is referred to as firmware is because it remains in non-volatile memory state even when power is removed.
 
 ## G
-Ground communication center (Houston): Interface between Ground station and drones.
+Ground communication center (Houston): In the scope of our design, the component that serves as an interface between the system's ground station and drones.
+
+Ground station: Component of our system that takes care of the control of the mission.
 
 ## M	
-Mission: a specific formation that a drone or a formation needs to maintain while following a path. A mission without a specified path is a mission controlled by the pilot.
-
-Movement: Following a straight line through the air from one position to another. While doing so, orientation of the drone can be static or changing.
-
-Mission sensor data: Coming from external sensors used to get information from world.
-
-Mission Supervisor: State machine to keep track of the system state.
+Mission: The flight of a formation. It can follow a predefined trajectory or it can be controlled by a user.
 
 Mission reference path: set of points in 3D space for a formation.
 
+Mission sensors: The different sensors of the system.
+
+Mission sensor data: Data obtained from mission sensors, this data is processed in order to obtain information about the environment the system is working on.
+
+Mission Supervisor: State machine to keep track of the system state.
+
 Mission safety: If you can estimate next positions maybe we could predict collision.
 
-MSD communication center (Skynet): Interface between ground station and mission sensors.
+MSD communication center (Skynet): In the scope of our design, the component that serves as an interface between the system's ground station and the mission sensors.
 
 
 ## O	
 Onboard: That are located on the board. In our case the PCB of the drone.
 
 ## P
-Pitch: describes movement up and down along the vertical axis from the front to the back of the drone.
+Pitch: ????
 
 Pilot mission: Pilot controls the formation and makes it fly around with a controller. No fixed trajectory.
 
@@ -80,13 +73,12 @@ Quadcopter: Has 4 rotors positioned on a horizontal plane like a helicopter. The
 Quadcopter UAV: Unmanned Aerial Vehicle
 
 ## R	
-Reference height: ??
+Reference height: ???
 
 Reliable: That the system does what it is supposed to do when it is supposed to do it. In our case we want the system to maintain the formation at any time.
 
-Roll - The rotation of the aircraft from front to back on a copter. Basically it refers to the movement of the drone forward, backward, left and right along a horizontal axis.
+Roll - ????
 
-RTC: Real Time Coordinates
 
 Raw ASD: for example: Image 
 
@@ -109,6 +101,8 @@ Thrust: Impulse. The vertical impulse that a drone’s propellers create.
 User interrupt: User input that can be received at any time. It may be a command sent to control a formation or to make the system change state.
 
 ## W	
+World data: Information stored within the world model.
+
 World model: A bunch of data and information that serves as a reflection of the world. It is the way our system understand its environment.
 
 ## Y	
@@ -120,6 +114,8 @@ Yaw - The quadcopter rotation around it is center axis on a level plane. If you 
 
 AADL Architecture Analysis and Design Language.
 
+ASD Agent sensor data coming from agents used to do control.
+
 ASD Automotive Systems Design.
 
 ASN.1 Abstract Syntax Notation One.
@@ -128,7 +124,7 @@ ESA European Space Agency.
 
 GCS Ground control station.
 
-GUI Graphic user interface.
+GUI Graphical user interface.
 
 MSD Mission sensor data. 
 
