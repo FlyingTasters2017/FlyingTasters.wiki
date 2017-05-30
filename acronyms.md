@@ -33,3 +33,5 @@ ST Software technology.
 SUAS Battery powered aircraft (quadcopter) which operates at a very low height and can be picked up by one person.
 
 TU/e - Eindhoven University of Technology.
+
+UAV: Unmanned Aerial Vehicle
