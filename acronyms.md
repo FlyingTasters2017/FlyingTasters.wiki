@@ -34,4 +34,4 @@ SUAS Battery powered aircraft (quadcopter) which operates at a very low height a
 
 TU/e - Eindhoven University of Technology.
 
-UAV: Unmanned Aerial Vehicle
+UAV Unmanned Aerial Vehicle
