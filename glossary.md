@@ -17,9 +17,9 @@ Altitude: refers to how far the quad-copter is from ground level.
 
 Attitude: It refers to the orientation and position of quad-copter. The way it is antenna are pointed on to earth, the way they spin in all the three axes. All quad-copter have attitude control devices to control their pitch, roll and yaw. They could be either small thrusters or momentum wheels whose spin produces counter spin to the satellite.
 
-Auto mission: Within the scope of this project, a mission that has a predefined trajectory. The drone formation follows such trajectory without interacting with the user.
+Auto mission: Within the scope of this project, a mission that has a predefined path. The drone formation follows such path without interacting with the user.
 
-Autonomous Flight: Flight during which the aircraft has full control over the speed and the trajectory it follows.
+Autonomous Flight: Flight during which the aircraft has full control over the speed and the path it follows.
 
 ## D
 Drone: Any unmanned aerial vehicle.
@@ -42,7 +42,7 @@ Ground communication center (Houston): In the scope of our design, the component
 Ground station: Component of our system that takes care of the control of the mission.
 
 ## M	
-Mission: The flight of a formation. It can follow a predefined trajectory or it can be controlled by a user.
+Mission: The flight of a formation. It can follow a predefined path or it can be controlled by a user.
 
 Mission reference path: set of points in 3D space for a formation.
 
@@ -56,21 +56,20 @@ Mission safety: If you can estimate next positions maybe we could predict collis
 
 MSD communication center (Skynet): In the scope of our design, the component that serves as an interface between the system's ground station and the mission sensors.
 
-
 ## O	
 Onboard: That are located on the board. In our case the PCB of the drone.
 
 ## P
+Pilot: A kind of users that can interact with the system and control the movement of a formation.
+
 Pitch: ????
 
-Pilot mission: Pilot controls the formation and makes it fly around with a controller. No fixed trajectory.
+Pilot mission: Within the scope of this project, a mission that has no predefined path. A pilot controls the formation and makes it fly around with a controller.
 
 Path: An input from the user. A series of locations in space that are followed by a drone or a formation in a specific order. A path also includes the series of actions per location. A drone or a formation can perform these actions in the specified locations
 
 ## Q	
-Quadcopter: Has 4 rotors positioned on a horizontal plane like a helicopter. The varying speed of the rotors achieves both the direction of flight and the stability of the vehicle. 
-
-Quadcopter UAV: Unmanned Aerial Vehicle
+Quad-copter: Has 4 rotors positioned on a horizontal plane like a helicopter. The varying speed of the rotors achieves both the direction of flight and the stability of the vehicle. Rotors are oriented in a vertical axis.
 
 ## R	
 Reference height: ???
