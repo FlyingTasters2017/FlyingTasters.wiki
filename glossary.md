@@ -101,3 +101,4 @@ World model: A bunch of data and information that serves as a reflection of the 
 
 ## Y	
 Yaw - The quadcopter rotation around it is center axis on a level plane. If you were looking down on a drone from above, yaw refers to the movement of the drone clockwise or counterclockwise.
+![](https://tree.taiga.io/project/dkondrashov-flying-tasters/wiki/home)
