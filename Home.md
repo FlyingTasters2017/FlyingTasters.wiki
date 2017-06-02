@@ -2,7 +2,7 @@
 ## 2. [About project](About_project)
 ### 2.1. [Introduction](Introduction)
 ### 2.2. Team structure
-### 2.3. [Glossary](glossary)
+### 2.3. [Glossary](Glossary)
 ### 2.4. [Acronyms and abbreviations](acronyms)
 ### 2.5. Tools/Technologies
 ## 3. Architecture of the system
