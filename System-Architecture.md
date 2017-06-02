@@ -1,3 +1,4 @@
+![Overview of the System Architecture (SA) as it is designed in TASTE](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/ArchitectTeam/TASTE_SA_overview.PNG)
 
 # Block explanation
 To understand the overview, we will discuss what happens inside of each block. This explanation will be a mixture of responsibilities and examples. These examples are purely indicative, we do not want to impose limitation, therefore they will be shown in _italic font_ for clarity.
