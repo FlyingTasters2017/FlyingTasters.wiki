@@ -7,17 +7,17 @@ After searches and discussions, the following three sensors will be used togethe
 
 The limitations of this selection are as follows:
 
-* •	When the Pixy CMU Cam 5 is mounted onto a standard ceiling (about 2.8 m) ,the area on the ground corresponds to 2.4x3.9 in metres. 
-* •	The laser sensor gives height measurement until 2 m. This means drones can fly in a controlled manner until 2 m. 
-* •	We will need a platform to mount Pixy Cam 5 onto the top of the demo/test field. 
-* •	We need to communicate with Pixy Cmu Cam using USB or UART protocol. Embedding this communication into TASTE environment is a challenge.
+* When the Pixy CMU Cam 5 is mounted onto a standard ceiling (about 2.8 m) ,the area on the ground corresponds to 2.4x3.9 in metres. 
+* The laser sensor gives height measurement until 2 m. This means drones can fly in a controlled manner until 2 m. 
+* We will need a platform to mount Pixy Cam 5 onto the top of the demo/test field. 
+* We need to communicate with Pixy Cmu Cam using USB or UART protocol. Embedding this communication into TASTE environment is a challenge.
 
 ## Discussion of other options
 The following 3 suggestions from the ESA are evaluated below. The result of the evaluation can be summarized as:
 
-* •	Open MV cam has a similar properties to Pixy Cmucam 5. However it provides less processed image than pixy cmucam and requires some software development work for object recognition. 
-* •	The Raspberry Pi camera-module looks like a very cheap option but it is not a standalone device. We will need a Rasperry Pi computer for it, then the cost will be very near to Pixy Cmucam 5 and still it requires programming work for image processing. 
-* •	PX4 Optical Flow sensor should be implemented to each drone individually. This increases cost. Also the dimensions and weight of it are not suitable for CrazieFlie mini drones. The payload of the drone is less than 30 grams
+* Open MV cam has a similar properties to Pixy Cmucam 5. However it provides less processed image than pixy cmucam and requires some software development work for object recognition. 
+* The Raspberry Pi camera-module looks like a very cheap option but it is not a standalone device. We will need a Rasperry Pi computer for it, then the cost will be very near to Pixy Cmucam 5 and still it requires programming work for image processing. 
+* PX4 Optical Flow sensor should be implemented to each drone individually. This increases cost. Also the dimensions and weight of it are not suitable for CrazieFlie mini drones. The payload of the drone is less than 30 grams
 
 ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/table2.png)
 
