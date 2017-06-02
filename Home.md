@@ -6,7 +6,7 @@
 ### 2.4. [Acronyms and abbreviations](acronyms)
 ### 2.5. Tools/Technologies
 ## 3. Architecture of the system
-### 3.1. Requirements
+### 3.1. [Requirements](requirements)
 ### 3.2. ...
 ## 4. Manuals
 ### 4.1. ...
