@@ -7,7 +7,7 @@
 ### 2.5. Tools/Technologies
 ## 3. Architecture of the system
 ### 3.1. [Requirements](requirements)
-### 3.2. [System Architecture](system_architecture)
+### 3.2. [System Architecture](System-Architecture)
 ## 4. Manuals
 ### 4.1. ...
 ### 4.2. ...
