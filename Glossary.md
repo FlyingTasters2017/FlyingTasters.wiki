@@ -9,7 +9,9 @@ Actions: Actions to do in the locations of a path.
 
 Agent: Drone.
 
-Agent high-level controller:  ???
+Agent high-level controller: Component of the architecture which transforms position information of the agent to reference LLC input that the Agent low-level controller can process.
+
+Agent low-level controller: Component of the architecture that is embedded in the agent, its function is to calculate thruster control signals from the reference LLC input. 
 
 Agent Trajectory generator: In the scope of this project's architecture, the element that determines a trajectory for each drone based on its desired reference position and its current position.
 
@@ -76,9 +78,9 @@ Reliable: That the system does what it is supposed to do when it is supposed to 
 
 Roll - ???
 
-Raw ASD: ???
+Raw ASD: Unprocessed data collected from the onboard sensors of the agent.
 
-Reference LLC input: ???
+Reference LLC input: A message sent to the agent that contains roll, pitch, yaw and thrust information.
 
 ## S 	
 Sensor fusion: It can take several sensor measurement inputs of the same object and generates one estimation. For instance: Height can be estimated by combining information of pressure sensor, positioning system and integrating Z velocity.    
@@ -100,5 +102,5 @@ User interrupt: User input that can be received at any time. It may be a command
 World model: A bunch of data and information that serves as a reflection of the world. It is the way our system understand its environment.
 
 ## Y	
-Yaw - The quadcopter rotation around it is center axis on a level plane. If you were looking down on a drone from above, yaw refers to the movement of the drone clockwise or counterclockwise.
+Yaw (movement) - If you were looking down on a drone from above, yaw refers to the movement of the drone clockwise or counterclockwise.
 ![](https://tree.taiga.io/project/dkondrashov-flying-tasters/wiki/home)
