@@ -7,7 +7,7 @@ Autopilot: Automatic control for an aircraft, in our case, for the drones.
 
 Actions: Actions to do in the locations of a path.
 
-Agent: Drone.
+Agent: Each individual drone
 
 Agent high-level controller: Component of the architecture which transforms position information of the agent to reference LLC input that the Agent low-level controller can process.
 
