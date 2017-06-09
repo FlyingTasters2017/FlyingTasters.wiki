@@ -64,7 +64,7 @@ Path: An input from the user. A series of locations in space that are followed b
 
 Pilot: A kind of users that can interact with the system and control the movement of a formation.
 
-Pitch: ???
+Pitch: Motion around the side-to-side axis. A positive pitching motion raises the front of the aircraft and lowers the back.
 
 Pilot mission: Within the scope of this project, a mission that has no predefined path. A pilot controls the formation and makes it fly around with a controller.
 
