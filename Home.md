@@ -1,5 +1,5 @@
 ## 1. [About wiki](About-wiki) 
-## 2. [About project](About_project)
+## 2. About project
 ### 2.1. [Introduction](Introduction)
 ### 2.3. [Glossary](Glossary)
 ### 2.4. [Acronyms and abbreviations](acronyms)
