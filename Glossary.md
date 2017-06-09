@@ -76,7 +76,7 @@ Reference height: ???
 
 Reliable: That the system does what it is supposed to do when it is supposed to do it. In our case we want the system to maintain the formation at any time.
 
-Roll - ???
+Roll: Motion around the front-to-back axis. A positive rolling motion lifts the left side and lowers the right side.
 
 Raw ASD: Unprocessed data collected from the onboard sensors of the agent.
 
@@ -102,5 +102,5 @@ User interrupt: User input that can be received at any time. It may be a command
 World model: A bunch of data and information that serves as a reflection of the world. It is the way our system understand its environment.
 
 ## Y	
-Yaw (movement) - If you were looking down on a drone from above, yaw refers to the movement of the drone clockwise or counterclockwise.
+Yaw: Motion around the vertical axis. A positive yawing motion moves the front of the aircraft to the right.
 ![](https://tree.taiga.io/project/dkondrashov-flying-tasters/wiki/home)
