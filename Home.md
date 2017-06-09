@@ -1,9 +1,7 @@
 ## 1. [About wiki](About-wiki) 
 ## 2. About FlyingTasters
 
-FlyingTasters is a solution that provides formation flight capabilities to a set of CrazyFlie drones [link].
-
-FlyingTasters started as a colaboration between PDEng trainees from TU-Eindhoven and ESA developers.
+FlyingTasters is a solution that provides formation flight capabilities to a set of CrazyFlie drones [link]. It started as a colaboration between PDEng trainees from TU-Eindhoven and ESA developers.
 
 The goal of such collaboration was to use the TASTE toolchain [link] during the process and result in a demo [link] presented to the public at the ESA open days.
 
