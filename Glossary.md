@@ -17,7 +17,7 @@ Agent Trajectory generator: In the scope of this project's architecture, the ele
 
 Altitude: refers to how far the quad-copter is from ground level.
 
-Attitude: It refers to the orientation and position of quad-copter. The way it is antenna are pointed on to earth, the way they spin in all the three axes. All quad-copter have attitude control devices to control their pitch, roll and yaw. They could be either small thrusters or momentum wheels whose spin produces counter spin to the satellite.
+Attitude: It refers to the orientation and position of quad-copter. The way it is antenna are pointed on to earth, the way they spin in all the three axes. All quad-copter have attitude control devices to control their pitch, roll and yaw.
 
 Auto mission: Within the scope of this project, a mission that has a predefined path. The drone formation follows such path without interacting with the user.
 
