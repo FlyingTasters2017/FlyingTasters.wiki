@@ -103,4 +103,3 @@ Firmware - The sketch or software loaded into the microprocessor's memory.  The 
 
 ## Y	
 * Yaw: Motion around the vertical axis. A positive yawing motion moves the front of the aircraft to the right.
-* ![](https://tree.taiga.io/project/dkondrashov-flying-tasters/wiki/home)
