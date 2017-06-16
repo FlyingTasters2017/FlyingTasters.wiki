@@ -1,4 +1,4 @@
-# ACRONYMS AND ABBREVIATIONS
+This is a list of the most commonly used acronyms inside the FlyingTasters project
 
 * 4 degrees of freedom (DOF): x,y,z,ψ.
 * AADL: Architecture Analysis and Design Language.
