@@ -17,5 +17,6 @@ In this repository you will find detailed description of:
 ### 3.2. [Requirements](requirements)
 ### 3.3. [System Architecture](System-Architecture)
 ## 4. Manuals
-### 4.1. ...
-### 4.2. ...
+### 4.1. How to setup the project
+### 4.2. Getting the PixiCam ready
+### 4.3. Running FlyingTasters
