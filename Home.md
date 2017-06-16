@@ -9,9 +9,11 @@ In this repository you will find detailed description of:
 * the process to build your own FlyingTasters,
 * the steps required in order to make changes and extend the FlyingTasters system.
 
-### 2.1. [Glossary](Glossary)
-### 2.2. [Acronyms and abbreviations](acronyms)
-### 2.3. Tools/Technologies
+### 2.1. Glossary
+
+In order to prevent confusion about certain terms you can check [here](Glossary) a glossary with the most used in the FlyingTasters project. Also, find [here](acronyms) the list of the most relevant acronyms.
+
+### 2.2. Tools/Technologies
 ## 3. Architecture of the system
 ### 3.1. [Use cases](use-cases)
 ### 3.2. [Requirements](requirements)
