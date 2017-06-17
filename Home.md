@@ -17,7 +17,10 @@ In order to prevent confusion about certain terms you can check [here](Glossary)
 
 
 
-### 4.1. [Use cases](use-cases)
+### 4.1. Use cases
+
+* [Formation flight mission](Starting a formation flight mission)
+
 ### 4.2. [Requirements](requirements)
 ### 4.3. [System Architecture](System-Architecture)
 
