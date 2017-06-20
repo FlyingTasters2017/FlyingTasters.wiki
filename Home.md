@@ -7,7 +7,7 @@ This wiki is the mains source to documentation for developers working with (or c
 | About | Terminology | Setup guide | Project map | Technical documentation |
 |:-:|:-:|:-:|:-:|:-:|
 | ICON | ICON | ICON | ICON | ICON |
-| [About](About) | [Terminology](Terminology) | Setup guide | Project map | Technical documentation |
+| [About](About) | [Terminology](Terminology) | Setup guide | [Project map](Project map) | Technical documentation |
 | Introducing FlyingTasters, why we built it and its purpose | The concepts FlyingTasters is based on | A step-by-step guide to running FlyingTasters | A description of the contents inside the repository of FlyingTasters | Detailed documentation on FlyingTasters and its components |
 
 ***
