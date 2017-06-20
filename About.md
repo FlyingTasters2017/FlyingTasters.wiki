@@ -21,6 +21,6 @@ Other interesting links:
 
 ## LICENSE
 
-Licensed under the NU GENERAL PUBLIC LICENSE, Version 3; you may not use this file except in compliance with the License. You may obtain a copy of the License at:
+Licensed under the GNU GENERAL PUBLIC LICENSE, Version 3; you may not use this file except in compliance with the License. You may obtain a copy of the License at:
 
 <https://www.gnu.org/licenses/licenses.html>
