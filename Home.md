@@ -1,3 +1,17 @@
+Welcome to **FlyingTasters **-the open source solution for [CrazyFlie](https://www.bitcraze.io/crazyflie-2/)formation flight developed by [TU-Eindhoven](https://www.tue.nl/) and [ESA](http://www.esa.int/ESA). This project is powered by the [TASTE](http://taste.tuxfamily.org/) tool chain.
+
+This wiki is the mains source to documentation for developers working with (or contributing to) FlyingTasters project. If it is the first time you learn about FlyingTasters we recommend you check our Facebook [page](https://www.facebook.com/flyingtasters/).
+
+## Quick navigation
+
+| About | Terminology | Setup guide | Project map | Technical documentation |
+|:-:|:-:|:-:|:-:|:-:|
+| ICON | ICON | ICON | ICON | ICON |
+| About | Terminology | Setup guide | Project map | Technical documentation |
+| Introducing FlyingTasters, why we built it and its purpose | The concepts FlyingTasters is based on | A step-by-step guide to running FlyingTasters | A description of the contents inside the repository of FlyingTasters | Detailed documentation on FlyingTasters and its components |
+
+***
+
 ## 1. About
 
 FlyingTasters is a solution that provides formation flight capabilities to a set of [CrazyFlie](https://www.bitcraze.io/crazyflie-2/) drones . It started as a colaboration between PDEng trainees from TU-Eindhoven and ESA developers. The goal of such collaboration was to use the [TASTE](http://taste.tuxfamily.org/) toolchain  during the process and result in a demo [link] presented to the public at the ESA open days.
