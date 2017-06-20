@@ -44,5 +44,8 @@ We base our design on the idea of having three main concurrent processes: obtain
 ### 5.1. How to setup the project
 #### 5.1.1. Getting the Radio dongle ready
 #### 5.1.2. Getting the PixiCam ready
-#### 5.1.3. Getting the demo room ready
+#### 5.1.3. Getting the Flight area ready
+#### 5.1.4. Loading the right firmware on the drones
+#### 5.1.5. Configuring the mission
+#### 5.1.6. Adding drones to the system
 ### 5.2. Running FlyingTasters
