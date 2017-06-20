@@ -10,6 +10,12 @@ This wiki is the mains source to documentation for developers working with (or c
 | [About](About) | [Terminology](Terminology) | [Setup guide](Setup-guide) | [Project map](Project-map) | [Technical documentation](Technical-documentation) |
 | Introducing FlyingTasters, why we built it and its purpose | The concepts FlyingTasters is based on | A step-by-step guide to running FlyingTasters | A description of the contents inside the repository of FlyingTasters | Detailed documentation on FlyingTasters and its components |
 
+## LICENSE
+
+Licensed under the GNU GENERAL PUBLIC LICENSE, Version 3; you may not use this file except in compliance with the License. You may obtain a copy of the License at:
+
+<https://www.gnu.org/licenses/licenses.html>
+
 ***
 
 ## 1. About
