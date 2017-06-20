@@ -1,0 +1,1 @@
+In order to prevent confusion about certain terms you can check [here](Glossary) a glossary with the most used terms in the FlyingTasters project. Also, find [here](acronyms) the list of the most relevant acronyms.
