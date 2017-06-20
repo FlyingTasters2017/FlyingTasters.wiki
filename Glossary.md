@@ -1,5 +1,6 @@
 This is a reference glossary with the most relevant terms used in the FlyingTasters project.
-[A](a)
+
+[A](#a)
 
 ## A
 * Accelerometer: A device that measures the acceleration forces in a certain direction. Accelerometers are vital for stabilization and navigation of aerial vehicles.
