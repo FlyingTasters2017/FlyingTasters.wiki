@@ -15,6 +15,8 @@
 * taste-socket-control - Prototype for communication using the socket-client v1.
 * taste-socket-control2 - Prototype for communication using the socket-client v2.
 * taste-socket-control3 - Prototype for communication using the socket-client v3 integrated with the PixyCam.
-* taste-socket-control4 - Prototype for communication using the socket-client v4 integrated with the PixyCam.
+## [taste-socket-control4](taste-socket-control4)
+Prototype for communication using the socket-client v4 integrated with the PixyCam.
+***
 * UseCase1 - Prototype for take-off.
 * UseCase1_trajectory - Prototype for the trajectory generation.
