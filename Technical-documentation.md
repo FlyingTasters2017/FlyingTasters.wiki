@@ -1,4 +1,4 @@
-The technical documentation reflects the design decisions made during the development of FlyingTasters. Two different approaches were followed, a top-down and a bottom-up approach, both aiming to have similar results. Integration between them is still an ongoing task.
+The technical documentation reflects the design decisions made during the development of FlyingTasters. Two different approaches were followed, a top-down and a bottom-up approach, both aiming to have similar results and contributing to each other during the development phase. Integration between them is still an ongoing task.
 
 ## Terminology
 
@@ -15,4 +15,4 @@ To control those concurrent processes, FlyingTasters uses "supervisor" TASTE fun
 
 ## Bottom-up approach
 
-
+The Bottom-up approach of the FlyingTasters reflects an agile development on its functions . . . 
