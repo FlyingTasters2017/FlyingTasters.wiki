@@ -5,11 +5,23 @@ The technical documentation reflects the design decisions made during the develo
 In order to prevent confusion about certain terms you can check the [**Glossary**](Glossary) with the most used terms in the FlyingTasters project. Also, find the list of the most relevan [**Acronyms**](acronyms).
 
 
-## Top-down approach
+## System Architecture
 
-The Top-down approach of the FlyingTasters reflects its system architecture, with three concurrent processes that take care of accessing the data in the drones and the sensors, and producing the necessary commands that enable the formation flight.
+### Use case
 
-To control those concurrent processes, FlyingTasters uses "supervisor" TASTE functions.
+### Requirements
+
+### First approach
+
+### Second approach
+
+### Third approach
+
+. 
+.
+.
+
+
 
 ![dummyWM](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/dummy_sharedWM.JPG)
 
