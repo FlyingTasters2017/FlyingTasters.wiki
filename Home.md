@@ -4,11 +4,11 @@ This wiki is the mains source to documentation for developers working with (or c
 
 ## Quick navigation
 
-| About | Terminology | Setup guide | Project map | Technical documentation |
-|:-:|:-:|:-:|:-:|:-:|
-| ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/about200.png) | ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/dictionary200.png) | ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/drone200.png)| ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/compass200.png) | ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/docs200.png) |
-| [About](About) | [Terminology](Terminology) | [Setup guide](Setup-guide) | [Project map](Project-map) | [Technical documentation](Technical-documentation) |
-| Introducing FlyingTasters, why we built it and its purpose | The concepts FlyingTasters is based on | A step-by-step guide to running FlyingTasters | A description of the contents inside the repository of FlyingTasters | Detailed documentation on FlyingTasters and its components |
+| About | Setup guide | Project map | Technical documentation |
+|:-:|:-:|:-:|:-:|
+| ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/about200.png) | ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/drone200.png)| ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/compass200.png) | ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/docs200.png) |
+| [About](About) | [Setup guide](Setup-guide) | [Project map](Project-map) | [Technical documentation](Technical-documentation) |
+| Introducing FlyingTasters, why we built it and its purpose | A step-by-step guide to running FlyingTasters | A description of the contents inside the repository of FlyingTasters | Detailed documentation on FlyingTasters and its components |
 
 ## LICENSE
 
