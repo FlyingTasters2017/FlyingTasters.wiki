@@ -2,7 +2,7 @@ Setting up a FlyingTasters instance is a X step process.
 * Index
 * [Configuring the Pixy camera](#Configuring-the-Pixy-camera)
 * [Configuring the radio dongle](#Configuring-the-radio-dongle)
-* [JLink setup](#JLink-setup)
+* [Configuring the JLink](#Configuring-the-JLink)
 
 ## **something**
 
@@ -39,7 +39,7 @@ In order to access the Pixy camera and its functionality from the code developed
 > * Open the file `../pixy/src/host/libpixyusb/include/pixy.h` .
 > * Since C doesn't support structs with declared functions, comment or remove the **print** function in the **Block** definition. 
 
-## **JLink setup**
+## **Configuring the JLink**
 
 Download software:
 
