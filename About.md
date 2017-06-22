@@ -13,11 +13,9 @@ FlyingTasters has been designed to allow you to:
 This wiki is the mains source to documentation for developers working with (or contributing to) FlyingTasters project. If it is the first time you learn about FlyingTasters we recommend you check our Facebook [page](https://www.facebook.com/flyingtasters/).
 
 Other interesting links:
-* Terminology - The concepts FlyingTasters is based on 
-* Setup guide - A step-by-step guide to running FlyingTasters 
-* Project map - A description of the contents inside the repository of FlyingTasters 
-* Technical documentation - Detailed documentation on FlyingTasters and its components 
-
+* [Setup guide](Setup-guide) - A step-by-step guide to running FlyingTasters 
+* [Project map](Project-map) - A description of the contents inside the repository of FlyingTasters 
+* [Technical documentation](Technical-documentation) - Detailed documentation on FlyingTasters and its components 
 
 ## LICENSE
 
