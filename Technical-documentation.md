@@ -2,7 +2,7 @@ The technical documentation reflects the design decisions made during the develo
 
 ## Terminology
 
-In order to prevent confusion about certain terms you can check [here](Glossary) a glossary with the most used terms in the FlyingTasters project. Also, find [here](acronyms) the list of the most relevant acronyms.
+In order to prevent confusion about certain terms you can check the [**Glossary**](Glossary) with the most used terms in the FlyingTasters project. Also, find the list of the most relevan [**Acronyms**](acronyms).
 
 
 ## Top-down approach
@@ -14,3 +14,5 @@ To control those concurrent processes, FlyingTasters uses "supervisor" TASTE fun
 ![dummyWM](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/dummy_sharedWM.JPG)
 
 ## Bottom-up approach
+
+
