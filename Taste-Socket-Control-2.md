@@ -1,33 +1,16 @@
 Prototype for communication using the socket-client v3 integrated with the PixyCam.
 
 ## Interface view
-![interface view 3](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control3.PNG)
+![interface view 2](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control2.JPG)
 ## Main functions
 
-### cClient
-
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **takeoff [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
 ### gcs
 
 blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
 * **displaySensor[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-### Pixycam
-
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **processData[RI]:** [PixyProcess](#PixyProcess)
-* **rawdata[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-### PixyProcess
-
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **processData[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **takeoff[RI]:** [supervisor](#supervisor)
 
 ### socketClient
 
@@ -46,4 +29,5 @@ blablablablablablablablablablablablablablablablablablablablablablablablablablabl
 * **pixyPulse[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 * **rawdata[RI]:** [Pixycam](#Pixycam)
 * **readStabilizerSendThrust [RI]:** [socketClient](#socketClient)
-* **takeoff[RI]:** [cClient](#cClient)
+* **takeoff [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+
