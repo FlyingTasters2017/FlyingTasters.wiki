@@ -15,26 +15,19 @@ blablablablablablablablablablablablablablablablablablablablablablablablablablabl
 
 blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
-* **printTime [RI]:** [Timer](#Timer)
 * **processData[RI]:** [PixyProcess](#PixyProcess)
-* **pulse [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **readStabilizerSendThrust [RI]:** [socketClient](#socketClient)
-* **takeoff [RI]:** [cClient](#cClient)
+* **rawdata[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
 ### PixyProcess
 
 blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
-* **getPosition [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 * **processData[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
 ### socketClient
 
 blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
-* **controlAction [RI]:** [controller](#controller)
-* **getPosition [RI]:** [PixyProcess](#PixyProcess)
-* **getReference [RI]:** [trajectoryGen](#trajectoryGen)
 * **readStabilizerSendThrust [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
 It has a similar functions to other prototypes of socketClient: [A](link-to-A), [B](link-to-B).
