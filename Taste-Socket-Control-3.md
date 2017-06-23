@@ -41,9 +41,9 @@ It has a similar functions to other prototypes of socketClient: [A](link-to-A), 
 
 blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
+* **displaySensor[RI]:** [gcs](#gcs)
 * **pulse[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 * **pixyPulse[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **takeoff[RI]:** [cClient](#cClient)
-* **displaySensor[RI]:** [gcs](#gcs)
 * **rawdata[RI]:** [Pixycam](#Pixycam)
 * **readStabilizerSendThrust [RI]:** [socketClient](#socketClient)
+* **takeoff[RI]:** [cClient](#cClient)
