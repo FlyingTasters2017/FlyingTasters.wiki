@@ -37,8 +37,10 @@ blablablablablablablablablablablablablablablablablablablablablablablablablablabl
 
 It has a similar functions to other prototypes of socketClient: [A](link-to-A), [B](link-to-B).
 
-### Timer
+### supervisor
 
 blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
-* **printTime [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **pulse[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **pixyPulse[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **processData[RI]:** [PixyProcess](#PixyProcess)
