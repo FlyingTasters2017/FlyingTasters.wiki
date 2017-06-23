@@ -43,4 +43,7 @@ blablablablablablablablablablablablablablablablablablablablablablablablablablabl
 
 * **pulse[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 * **pixyPulse[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **processData[RI]:** [PixyProcess](#PixyProcess)
+* **takeoff[RI]:** [cClient](#cClient)
+* **displaySensor[RI]:** [gcs](#gcs)
+* **rawdata[RI]:** [Pixycam](#Pixycam)
+* **readStabilizerSendThrust [RI]:** [socketClient](#socketClient)
