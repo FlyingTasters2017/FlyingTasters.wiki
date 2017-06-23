@@ -1,7 +1,7 @@
-Prototype for communication using the socket-client v4 integrated with the PixyCam.
+Prototype for communication using the socket-client v3  
 
 ## Interface view
-![interface vire](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control3.PNG)
+![interface view 3](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control3.PNG)
 ## Main functions
 
 ### cClient
@@ -10,6 +10,11 @@ blablablablablablablablablablablablablablablablablablablablablablablablablablabl
 
 * **takeoff [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
+### gcs
+
+blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+
+* **displaySensor[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
 ### Pixycam
 
