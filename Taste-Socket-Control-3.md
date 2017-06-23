@@ -1,8 +1,7 @@
 Prototype for communication using the socket-client v4 integrated with the PixyCam.
 
 ## Interface view
-![Interface view](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control3.PNJ)
-
+![interface vire](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control3.PNG)
 ## Main functions
 
 ### cClient
@@ -11,11 +10,6 @@ blablablablablablablablablablablablablablablablablablablablablablablablablablabl
 
 * **takeoff [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
-### controller
-
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **controlAction [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
 ### Pixycam
 
@@ -50,9 +44,3 @@ It has a similar functions to other prototypes of socketClient: [A](link-to-A), 
 blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
 * **printTime [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-### trajectoryGen
-
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **getReference [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
