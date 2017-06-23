@@ -1,4 +1,4 @@
-Prototype for communication using the socket-client v3  
+Prototype for communication using the socket-client v3 integrated with the PixyCam.
 
 ## Interface view
 ![interface view 3](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control3.PNG)
