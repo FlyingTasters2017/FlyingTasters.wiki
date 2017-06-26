@@ -41,6 +41,7 @@ In order to access the Pixy camera and its functionality from the code developed
 >
 > 
 > After installing required libraries, link the libraries in TASTE.
+![external library](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/external_lib.jpg)
 
 
 ## **Configuring the JLink**
