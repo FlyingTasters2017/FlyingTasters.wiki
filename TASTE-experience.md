@@ -12,9 +12,12 @@ Next step was describing the deployment of the system using taste deployment vie
 
 The final step was verifying the system and testing it with Crazyflie. 
 
-Most of the components of the system were written in different languages i.e. Simulink, C, SDL, Python, and ADA. This tool was extremely useful while integrating all these different pieces. 
+Most of the components of the system were written in different languages i.e. Simulink, C, SDL, Python, and ADA. This tool was extremely useful while integrating all these different parts. 
 
 ## 2.  Pros and Cons / Issues that we faced 
 
+One issue that we faced was related with editing the data view. When your TASTE project is created and in the middle of the project you need to change or add something in the data view, you need first to make sure that you delete the binary folder (from previous build), otherwise the changes won't be loaded???
+
+Complicated installation on native machine?????
 
 ## 3. Suggestions
