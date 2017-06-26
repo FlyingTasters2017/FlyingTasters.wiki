@@ -39,6 +39,9 @@ In order to access the Pixy camera and its functionality from the code developed
 > * Open the file `../pixy/src/host/libpixyusb/include/pixy.h` .
 > * Since C doesn't support structs with declared functions, comment or remove the **print** function in the **Block** definition. 
 
+Then,
+* Link with the libraries you installed in the previous steps in Taste
+
 ## **Configuring the JLink**
 
 Download software:
