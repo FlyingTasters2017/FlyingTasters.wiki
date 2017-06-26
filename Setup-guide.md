@@ -40,8 +40,9 @@ In order to access the Pixy camera and its functionality from the code developed
 > * Since C doesn't support structs with declared functions, comment or remove the **print** function in the **Block** definition 
 >
 > 
-> After installing required libraries, link the libraries in TASTE.
-![external library](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/external_lib1.jpg)
+> After installing required libraries, link the libraries in TASTE. 
+> Link options will look like this: `linker-option:"-L /usr/local/lib/ -lpixyusb -lboost_system -lboost_chrono -lusb-1.0 -lboost_thread -lstdc++"`
+> ![external library](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/external_lib1.jpg)
 
 
 ## **Configuring the JLink**
