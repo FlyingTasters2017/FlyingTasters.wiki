@@ -12,7 +12,7 @@ Next step was describing the deployment of the system using taste deployment vie
 
 The final step was verifying the system and testing it on the Crazyflie. 
 
-Most of the components of the system were written in different languages i.e. Simulink, C, SDL, and ADA. This tool was extremely useful while integrating all these different pieces. 
+Most of the components of the system were written in different languages i.e. Simulink, C, SDL, Python, and ADA. This tool was extremely useful while integrating all these different pieces. 
 
 ## 2.  Pros and Cons / Issues that we faced 
 
