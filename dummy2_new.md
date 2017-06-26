@@ -6,6 +6,19 @@ Prototype for communication using the socket-client v4 integrated with the PixyC
 
 ## Main functions
 
+### ASD_Storage
+
+TBW
+
+* **store_ASD [PI]:** TBW
+* **get_ASD_storage [PI]:** TBW
+
+### MSD_Storage
+TBW
+
+* **store_MSD [PI]:** TBW
+* **get_MSD_storage [PI]:** TBW
+
 ### cClient
 
 blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
