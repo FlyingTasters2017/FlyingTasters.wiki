@@ -30,15 +30,15 @@ In order to access the Pixy camera and its functionality from the code developed
 > 
 > Before building the **libpixyusb** library you need to do these two additional steps:
 > 
-> First go to the directory where you downloaded the pixy library and 
+> 1. First go to the directory where you downloaded the pixy library and 
 > * Open the file `../pixy/src/common/inc/pixydefs.h` . 
 > * Find the line which makes reference to the **libusb** header file: `#include "libusb.h"` . 
 > * Replace it with the proper value: `#include "libusb-1.0/libusb.h"` .
 > 
 > Then,
 > * Open the file `../pixy/src/host/libpixyusb/include/pixy.h` .
-> * Since C doesn't support structs with declared functions, comment or remove the **print** function in the **Block** definition. 
-
+> * Since C doesn't support structs with declared functions, comment or remove the **print** function in the **Block** definition 
+>
 > Then,
 > * Link with the libraries you installed in the previous steps in Taste
 
