@@ -1,7 +1,8 @@
 Prototype for communication using the socket-client v4 integrated with the PixyCam.
 
+
 ## Interface view
-![Interface view](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control4.JPG)
+![Dummy2_new](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/dummy2_new.JPG)
 
 ## Main functions
 
