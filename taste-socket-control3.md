@@ -1,1 +1,0 @@
- [Control Socket ](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Taste-Socket-Control-3)
