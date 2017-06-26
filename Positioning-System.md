@@ -18,6 +18,9 @@ The following 3 suggestions from the ESA are evaluated below. The result of the 
 * The Raspberry Pi camera-module looks like a very cheap option but it is not a standalone device. We will need a Rasperry Pi computer for it, then the cost will be very near to Pixy Cmucam 5 and still, it requires programming work for image processing. 
 * PX4 Optical Flow sensor should be implemented to each drone individually. This increases cost. Also, the dimensions and weight of it are not suitable for CrazieFlie mini drones. The payload of the drone is less than 30 grams
 
-![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/Table2.PNG) lot of testing. Kinect system requires some image processing development. We do not want to develop image processing software because of the time restrictions. Even though regarding image processing work, it is possible to find cheaper solutions. Then these two options are neglected. 
+![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/Table2.PNG)
+ lot of testing. Kinect system requires some image processing development. We do not want to develop image processing software because of the time restrictions. Even though regarding image processing work, it is possible to find cheaper solutions. Then these two options are neglected. 
 
-![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/table3.PNG)ts like computer vision and mapping systems, laser scanning, radars etc, But these kind of solutions are out of scope and are not applicable for the system because of their complexity and the cost.
+![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/table3.PNG)
+
+ts like computer vision and mapping systems, laser scanning, radars etc, But these kind of solutions are out of scope and are not applicable for the system because of their complexity and the cost.
