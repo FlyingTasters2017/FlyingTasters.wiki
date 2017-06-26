@@ -6,11 +6,11 @@ TASTE is the integration tool that we used to connect different parts of the pro
 
 First, we used TASTE to define the interfaces and the data that was exchanged between different parts of the system. The definition of the exchanging messages was really easy using ASN.1 and AADL. 
 
-Second, we generated the code skeletons, where we added the additional code processing the input and outputs.  
+Second, we generated the code skeletons, where we added the additional code processing the inputs and outputs.  
 
 Next step was describing the deployment of the system using taste deployment view. 
 
-The final step was verifying the system and testing it on the Crazyflie. 
+The final step was verifying the system and testing it with Crazyflie. 
 
 Most of the components of the system were written in different languages i.e. Simulink, C, SDL, Python, and ADA. This tool was extremely useful while integrating all these different pieces. 
 
