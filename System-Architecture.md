@@ -2,11 +2,11 @@ Intro Paragraph Intro Paragraph Intro Paragraph Intro Paragraph Intro Paragraph 
 Intro Paragraph Intro Paragraph Intro Paragraph Intro Paragraph Intro Paragraph 
 Intro Paragraph Intro Paragraph Intro Paragraph Intro Paragraph 
 
-## Goal and objectives
-
-Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements 
-Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements 
-Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements 
+# Goal and objectives
+1. Design and implementation of reusable building blocks to implement UAV flight and ground control software using the TASTE MBSE environment
+2. Demonstrate the capabilities (and limitations) of the software on the CrazyFlie platform, with a focus on both ground control and UAV autonomy features.
+3. Definition and implementation of a formation flying scenario
+ 
 
 ## Deployment view
 
