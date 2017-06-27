@@ -8,11 +8,11 @@ Goal, objectives, maybe some requirements Goal, objectives, maybe some requireme
 Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements 
 Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements 
 
-## Resulting high level design
+## High level design
 
 ![interface view 3](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control3.PNG)
 
-### 
+### Resulting architecture (dummy2)
 
 Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects 
 Description of the architecture, reasoning on how its elements satisfy non functional aspects 
