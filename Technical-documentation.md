@@ -4,7 +4,7 @@ The technical documentation reflects the design decisions made during the develo
 
 In order to prevent confusion about certain terms you can check the [**Glossary**](Glossary) with the most used terms in the FlyingTasters project. Also, find the list of the most relevant [**Acronyms**](acronyms).
 
-## System Architecture
+## [System Architecture](System-Architecture)
 
 brief description of the final architecture
 
