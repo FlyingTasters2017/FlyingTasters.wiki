@@ -5,7 +5,7 @@ Crazyflie comes with the default firmware installed. The firmware can also be fo
 More about the default firmware can be found on [bitcraze site](https://www.bitcraze.io/crazyflie-2/).
 
 During this project Python API was investigated and tried for communicating with the drone. Under /examples folder, multiple examples can be found. A good starting point is ramp.py example. It is a simple program that scans for available drones and connects to one, if one is found. Then it sends a simple command to the drone to set its thrust, pitch, roll and yaw rate;  
-'commander.send_setpoint(roll, pitch, yawrate, thrust)'  
+`commander.send_setpoint(roll, pitch, yawrate, thrust)`  
 It can be easily tested and modified, but keep in mind that it’s not going to work as expected. Making it hover, for example, is not as easy as just sending a thrust command with standard value. Minimum thrust value for the drone to take off is approx. 33000. Another good example to get you going is basiclog.py. The structure of it is similar to ramp.py, but it's purpose is to log data that are received from the Stabilizer of the drone.
 
 **AdaCore / Certyflie Firmware**  
