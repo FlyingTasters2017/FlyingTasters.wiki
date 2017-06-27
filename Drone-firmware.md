@@ -12,6 +12,6 @@ The firmware is written in Ada 2012 and in SPARK 2014 and targets a STM32F4 chip
 
 Certyflie Firmware is not the official BitCraze Firmware. However, it provides control law and a lot of functionalities. For example, one can send thrust value to a motor calling the procedure  
   `procedure Motor_Set_Power (ID : Motor_ID; Power : T_Uint16)`  
-that is provided. During this project, this firmware was not fully tested for its correctness and reliability
+that is provided. During this project, this firmware was not exhaustively tested for its correctness and reliability.
 
 AdaCore Certyflie can be found [here](https://github.com/AdaCore/Certyflie).
