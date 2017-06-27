@@ -14,7 +14,7 @@ This wiki is the mains source to documentation for developers working with (or c
 
 Other interesting links:
 * [Setup guide](Setup-guide) - A step-by-step guide to running FlyingTasters 
-* [Project map](Project-map) - A description of the contents inside the repository of FlyingTasters 
+* [Prototypes](Prototypes) -  A description of the prototypes inside the repository of FlyingTasters
 * [Technical documentation](Technical-documentation) - Detailed documentation on FlyingTasters and its components 
 
 ## LICENSE
