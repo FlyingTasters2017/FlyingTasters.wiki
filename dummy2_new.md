@@ -4,69 +4,77 @@ Prototype for communication using the socket-client v4 integrated with the PixyC
 ## Interface view
 ![Dummy2_new](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/dummy2_new.JPG)
 
+
 ## Main functions
+
+### AS_Supervisor
+
+tbw
+
+* **put_raw_ASD [PI]:** tbw
+* **store_ASD [RI]:** [ASD_Storage](#ASD_Storage)
 
 ### ASD_Storage
 
-TBW
+tbw
 
-* **store_ASD [PI]:** TBW
-* **get_ASD_storage [PI]:** TBW
+* **get_ASD_storage [PI]:** tbw
+* **store_ASD [PI]:** tbw
+
+### Camera_Dummy
+
+tbw
+
+* **put_camera_data [RI]:** [MS_communication](#MS_communication)
+* **cam_clock [PI]:** tbw
+### Drone_Dummy
+
+tbw
+
+* **put_drone_data [RI]:** [Houston](#Houston)
+* **drone_clock [PI]:** tbw
+
+### GUI
+
+tbw
+
+* **set_user_input [RI]:** [System_Supervisor](#System_Supervisor)
+* **update_GUI [PI]:** tbw
+
+### Houston
+
+tbw
+
+* **put_drone_data [PI]:** tbw
+* **put_raw_ASD [RI]:** [AS_Supervisor](#AS_Supervisor)
+
+### MS_communication
+
+tbw
+
+* **put_camera_data [PI]:** tbw
+* **put_raw_ASD [RI]:** [MS_Supervisor](#MS_Supervisor)
+
+### MS_Supervisor
+
+tbw
+
+* **put_raw_MSD [PI]:** tbw
+* **store_MSD [RI]:** [MSD_Storage](#MSD_Storage)
 
 ### MSD_Storage
-TBW
 
-* **store_MSD [PI]:** TBW
-* **get_MSD_storage [PI]:** TBW
+tbw
 
-### cClient
+* **get_MSD_storage [PI]:** tbw
+* **store_MSD [PI]:** tbw
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+### System_Supervisor
 
-* **takeoff [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-### controller
-
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **controlAction [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-### Pixycam
-
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **printTime [RI]:** [Timer](#Timer)
-* **processData[RI]:** [PixyProcess](#PixyProcess)
-* **pulse [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **readStabilizerSendThrust [RI]:** [socketClient](#socketClient)
-* **takeoff [RI]:** [cClient](#cClient)
-
-### PixyProcess
-
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **getPosition [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **processData[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-### socketClient
-
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **controlAction [RI]:** [controller](#controller)
-* **getPosition [RI]:** [PixyProcess](#PixyProcess)
-* **getReference [RI]:** [trajectoryGen](#trajectoryGen)
-* **readStabilizerSendThrust [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-It has a similar functions to other prototypes of socketClient: [A](link-to-A), [B](link-to-B).
-
-### Timer
-
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **printTime [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-### trajectoryGen
-
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **getReference [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **clock [PI]:** tbw
+* **get_ASD_storage [RI]:** [ASD_Storage](#ASD_Storage)
+* **get_MSD_storage [RI]:** [MSD_Storage](#MSD_Storage)
+* **set_user_input [PI]:** tbw
+* **update_GUI [RI]:** [GUI](#GUI)
