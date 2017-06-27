@@ -1,7 +1,7 @@
 ## Architecture prototypes
-2. [dummy2](dummy2) - Prototype to test interaction between components, using dummy data v2.
-4. [dummy_sharedWM](dummy_sharedWM) - Prototype to test interaction between components, using dummy data and adding a shared World Model component.
-**Integration** - Prototype of the integration
+* [dummy2](dummy2) - Prototype to test interaction between components, using dummy data v2.
+* [dummy_sharedWM](dummy_sharedWM) - Prototype to test interaction between components, using dummy data and adding a shared World Model component.
+* **Integration** - Prototype of the integration
 
 ## Drone communication prototypes
 * PythonSocketServer - Python server to carry communication with the radio dongle.
