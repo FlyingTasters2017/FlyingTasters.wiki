@@ -43,7 +43,7 @@ In order to access the Pixy camera and its functionality from the code developed
 
  
 ### **Running on TASTE**
-The libraries you installed in above-mentioned steps need to be linked in TASTE. You will be able to right-click on the function in which you are going to implement your own code communicating with Pixy camera, select "Edit Properties" and see this: 
+The libraries you installed in above-mentioned steps need to be linked in TASTE. You will be able to right-click on the function, in which you are going to implement your own code communicating with Pixy camera, select "Edit Properties" and see this: 
 
 ![external library](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/external_lib1.jpg)
 
