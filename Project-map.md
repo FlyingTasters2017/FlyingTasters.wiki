@@ -5,8 +5,6 @@
 4. [dummy_sharedWM](dummy_sharedWM) - Prototype to test interaction between components, using dummy data and adding a shared World Model component.
 * demo_1 - 
 * Demo_Crazyflie_IMU_2 - 
-* json_parse - json parser
-* MS1 - Mission supervisor prototype
 * myBasiclogAndRampWithSocketServe - 
 * pixyData - Prototype for accessing the PixyCam.
 * PythonSocketServer - Python server to carry communication with the radio dongle.
