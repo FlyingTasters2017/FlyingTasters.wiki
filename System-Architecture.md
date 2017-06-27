@@ -10,12 +10,12 @@ The assignment of the development team is to demonstrate a formation flying scen
 3. Definition and implementation of a formation flying scenario
  
 The main challenges are: 
-•Auto Mission: Control movement of the formation with centralized control
-•Drones autonomous behavior
-•Scalability of the solution
-•Drone to Drone & Ground to Drone communication
-•Drones safety & environment security
-•The resources of this quadcopter are very limited  
+* Auto Mission: Control movement of the formation with centralized control
+* Drones autonomous behavior
+* Scalability of the solution
+* Drone to Drone & Ground to Drone communication
+* Drones safety & environment security
+* The resources of this quadcopter are very limited  
 
 ## Deployment view
 
