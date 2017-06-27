@@ -10,8 +10,8 @@ During this project Python API was investigated and tried for communicating with
 
 The firmware is written in Ada 2012 and in SPARK 2014 and targets a STM32F4 chip, based on ARM. Therefore, a compiler for ARM (ELF) is needed: The "GNAT GPL 2016" compiler for ARM (ELF) is one such compiler. A recent GNAT Pro compiler for that target will also suffice. It implements the control law that’s missing from the original firmware that comes with the Crazyflie 2.0. Information on how to build or flash the firmware can be found on the link.
 
-Certyflie Firmware is not the official BitCraze Firmware. However, it provides control law and a lot of functionalities. For example, one can send thrust value to a motor calling the procedure
-  `procedure Motor_Set_Power (ID : Motor_ID; Power : T_Uint16)` 
+Certyflie Firmware is not the official BitCraze Firmware. However, it provides control law and a lot of functionalities. For example, one can send thrust value to a motor calling the procedure  
+  `procedure Motor_Set_Power (ID : Motor_ID; Power : T_Uint16)`  
 that is provided. During this project, this firmware was not fully tested for its correctness and reliability
 
 AdaCore Certyflie can be found [here](https://github.com/AdaCore/Certyflie).
