@@ -12,7 +12,8 @@ tbw
 
 * **put_raw_ASD [PI]:** tbw
 * **talk_with_ASSV [PI]:** tbw
-* **store_ASD [RI]:** [ASD_Storage](#ASD_Storage)
+* **store_ASD [RI]:** [World_Model](#World_Model)
+* **process_ASD [RI]:** [ASD_Processing](#ASD_Processing)
 
 ### ASD_Processing
 tbw
@@ -37,7 +38,6 @@ tbw
 
 tbw
 
-* **put_drone_data [RI]:** [Houston](#Houston)
 * **talk_with_drone [PI]:** tbw
 
 ### GUI
