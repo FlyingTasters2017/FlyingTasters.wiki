@@ -2,7 +2,7 @@ The technical documentation reflects the design decisions made during the develo
 
 ## Terminology
 
-In order to prevent confusion about certain terms you can check the [**Glossary**](Glossary) with the most used terms in the FlyingTasters project. Also, find the list of the most relevan [**Acronyms**](acronyms).
+In order to prevent confusion about certain terms you can check the [**Glossary**](Glossary) with the most used terms in the FlyingTasters project. Also, find the list of the most relevant [**Acronyms**](acronyms).
 
 ## System Architecture
 
