@@ -51,8 +51,12 @@ tbw
 
 tbw
 
-* **put_drone_data [PI]:** tbw
-* **put_raw_ASD [RI]:** [AS_Supervisor](#AS_Supervisor)
+* **talk_with_Houston [PI]:** tbw
+* **get_control_data [RI]:** [Drone_Control](#Drone_Control)
+* **send_control_data [RI]:** [Socket_Client](#Socket_Client)
+* **store_control_data [RI]:** [World_Model](#World_Model)
+* **comm_clock [PI]:** tbw
+
 
 ### MS_communication
 
