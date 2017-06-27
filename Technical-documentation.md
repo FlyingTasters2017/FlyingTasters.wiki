@@ -4,27 +4,53 @@ The technical documentation reflects the design decisions made during the develo
 
 In order to prevent confusion about certain terms you can check the [**Glossary**](Glossary) with the most used terms in the FlyingTasters project. Also, find the list of the most relevan [**Acronyms**](acronyms).
 
-
 ## System Architecture
 
-### Use case
+brief description of the final architecture
 
-### Requirements
+## Drone communication
 
-### First approach
+brief description of socket server/TASTE communication and the message queue
+* link to a page with more in-depth description of the implementation. How it fits in TASTE and everything else.
+* Make reference to setup guide.
+* Make references to the prototypes that use this communication. And make sure those examples can be reproduced.
 
-### Second approach
+## Camera communication
 
-### Third approach
+brief description of pixy communication
+* link to a page with more in-depth description of the implementation. How it fits in TASTE and everything else.
+* Make reference to setup guide.
+* Make references to the prototypes that use this communication. And make sure those examples can be reproduced.
 
-. 
-.
-.
+## Drones firmware
 
+brief description of why we needed to think about the drone firmware
+* link to a page with more in-depth description of the process. How it fits in TASTE and everything else. Why we didn't do it completely.
+* Make reference to setup guide (load official firmware and Adacore)
+* Make references to the prototypes that use this firmware. And make sure those examples can be reproduced or at least add an explanation on why they cant be executed.
 
+## Safety measures
 
-![dummyWM](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/dummy_sharedWM.JPG)
+description on how the Safety measures were designed, 
+* references to the prototypes that use it
+* reference to the related architecture elements
+* maybe a diagram of the desired output (visual explanation of the algorithm)
 
-## Bottom-up approach
+## Trajectory generation
 
-The Bottom-up approach of the FlyingTasters reflects an agile development on its functions . . . 
+description on how the trajectory generation was designed, maybe a picture of the simulink model
+* references to the prototypes that use it
+* maybe a diagram of the desired output (visual explanation of the algorithm)
+
+## Ground control
+
+description on how the Ground control was designed, maybe a picture of the simulink model
+* references to the prototypes that use it
+* maybe a diagram of the desired output (visual explanation of the algorithm)
+
+## On board drone control
+
+description on how the On board drone control was designed, maybe a picture of the simulink model
+* reference to the upload firmware setup guide
+* references to the prototypes that use it, or an explanation for why we don't use it
+* maybe a diagram of the desired output (visual explanation of the algorithm)
