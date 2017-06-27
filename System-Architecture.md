@@ -11,11 +11,11 @@ The assignment of the development team is to demonstrate a formation flying scen
  
 The main challenges are: 
 * Auto Mission: Control movement of the formation with centralized control
-* Drones autonomous behavior
+* Quadcopter autonomous behavior
+* Ground to quadcopter communication
+* Quadcopter safety & environment security
+* Limited resources of the quadcopter 
 * Scalability of the solution
-* Drone to Drone & Ground to Drone communication
-* Drones safety & environment security
-* The resources of this quadcopter are very limited  
 
 ## Deployment view
 
