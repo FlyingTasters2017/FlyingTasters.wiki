@@ -28,8 +28,8 @@ If your are running FlyingTasters on a Linux machine you can go [directly](#Conf
 
 In order to access the Pixy camera and its functionality from the code developed in TASTE, please make sure you install the required libraries in your machine. [Click here to access](http://cmucam.org/projects/cmucam5/wiki/Building_the_libpixyusb_example_on_Linux) .
 
-> **WARNING**
-> 
+ > **WARNING**
+ > 
 > Before building the **libpixyusb** library you need to do these two additional steps:
 > 
 > First go to the directory where you downloaded the pixy library and 
@@ -42,11 +42,12 @@ In order to access the Pixy camera and its functionality from the code developed
 > * Since C doesn't support structs with declared functions, comment or remove the **print** function in the **Block** definition 
 
  
-**When running a TASTE project that uses the Pixy camera**
+### **Running on TASTE**
+The libraries you installed in above-mentioned steps need to be linked in TASTE. You will be able to right-click on the function in which you are going to implement your own code communicating with Pixy camera, select "Edit Properties" and see this: 
 
-Link options will look like this: `linker-option:"-L /usr/local/lib/ -lpixyusb -lboost_system -lboost_chrono -lusb-1.0 -lboost_thread -lstdc++"`
 ![external library](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/external_lib1.jpg)
 
+Link options will look like this: `linker-option:"-L /usr/local/lib/ -lpixyusb -lboost_system -lboost_chrono -lusb-1.0 -lboost_thread -lstdc++"`
 
 ## **Configuring the JLink**
 
