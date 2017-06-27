@@ -21,4 +21,6 @@ One issue that we faced was related with editing the data view. When your TASTE 
 
 Complicated installation on native machine?????
 
+Deployment view: When we had more than one node in the deployment view, the partition names were same in default. Default name is "x86_partition". It caused unsuccessful build. When we changed partition names as unique ones, project was built. ??? 
+
 ## 3. Suggestions
