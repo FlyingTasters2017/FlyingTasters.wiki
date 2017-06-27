@@ -1,1 +1,1 @@
-hi
+Prototype for communicating with Pixy camera.
