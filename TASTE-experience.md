@@ -23,6 +23,6 @@ Complicated installation on native machine?????
 
 Deployment view: When we had more than one node in the deployment view, the partition names were same in default. Default name is "x86_partition". It caused unsuccessful build. When we changed partition names as unique ones, project was able to to be built. ??? 
 
-Unresponsive change of a function in C language: Let's assume that we have a function in C that has some interfaces. First time when we go to code edit mode (By pressing the button "Edit C source code" in the context menu of the function"), declarations of the functions are automatically generated. But from the second time, changes of the interfaces are not seen in the C code. In this case we added our changes manually.  
+Unresponsive change of a function in C language: Let's assume that we have a function in C that has some interfaces. First time when we go to code edit mode (By pressing the button "Edit C source code" in the context menu of the function"), declarations of the functions are automatically generated. But from the second time, changes of the interfaces are not seen in the C code. In this case we add our changes manually. ???
 
 ## 3. Suggestions
