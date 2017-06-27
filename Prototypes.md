@@ -1,7 +1,7 @@
 Several existing prototypes, organized in these categories.
 
 ## Architecture prototypes
-* [dummy2](dummy2) - Prototype to test interaction between components, using dummy data v2.
+* [SysArch2](SysArch2) - Prototype to test interaction between components, using dummy data v2.
 * [dummy_sharedWM](dummy_sharedWM) - Prototype to test interaction between components, using dummy data and adding a shared World Model component.
 * **Integration** - Prototype of the integration
 
