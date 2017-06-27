@@ -8,6 +8,8 @@ Setting up a FlyingTasters instance is a X step process.
 
 *** 
 
+## **Training the pixicam**
+
 ## **Configuring the radio dongle**
 
 If your are running FlyingTasters on a Linux machine you can go [directly](#Configuring-on-Linux). Follow these steps if you are running FlyingTasters from the TASTE [virtual machine](http://taste.tuxfamily.org/wiki/index.php?title=Virtual_Machine)
