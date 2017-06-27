@@ -11,7 +11,7 @@ Prototype for communication using the socket-client v4 integrated with the PixyC
 tbw
 
 * **put_raw_ASD [PI]:** tbw
-* **talk_with_ASV [PI]:** tbw
+* **talk_with_ASSV [PI]:** tbw
 * **store_ASD [RI]:** [ASD_Storage](#ASD_Storage)
 
 ### ASD_Processing
@@ -30,7 +30,7 @@ tbw
 tbw
 
 * **put_drone_data [RI]:** [Houston](#Houston)
-* **drone_clock [PI]:** tbw
+* **talk_with_drone [PI]:** tbw
 
 ### GUI
 
