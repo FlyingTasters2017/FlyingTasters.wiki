@@ -4,7 +4,6 @@ ESA is focusing on the control of multiple, cooperating satellites in autonomous
 
 ESA’s primary focus for formation flying technology is TASTE.  Using formal languages early in the development process allows envisaging on the models, various property checks in TASTE.
 
-ESA would like to showcase the TASTE toolchain on a relevant case study.  
 The assignment of the development team is to demonstrate a formation flying scenario with a group of three quadcopters operating the partly underground control, whereby both the flight software and the ground software has been built using the TASTE development environment. In order to make it accessible to researchers and non-space users, ESA proposed to use a low cost and widely accessible platform for a quadcopter: the CrazyFlie. 
 
 # Goal and objectives
