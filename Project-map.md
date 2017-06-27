@@ -6,7 +6,7 @@
 * demo_1 - 
 * Demo_Crazyflie_IMU_2 - 
 * myBasiclogAndRampWithSocketServe - 
-* pixyData - Prototype for accessing the PixyCam.
+* [pixyData](pixy-data) - Prototype for accessing the PixyCam.
 * PythonSocketServer - Python server to carry communication with the radio dongle.
 * taste-control-socket - 
 * taste-python-socket-client - 
