@@ -9,6 +9,7 @@ In order to prevent confusion about certain terms you can check the [**Glossary*
 brief description of the final architecture
 
 ## Drone communication
+In electronic systems and computing, firmware is a type of software that provides control, monitoring and data manipulation of engineered products and systems. Typical examples of devices containing firmware are embedded systems, computers, and mobile phones. The firmware contained in these devices provides the low-level control program for the device.
 
 brief description of socket server/TASTE communication and the message queue
 * link to a page with more in-depth description of the implementation. How it fits in TASTE and everything else.
