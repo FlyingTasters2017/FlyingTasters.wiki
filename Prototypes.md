@@ -17,6 +17,9 @@ Prototype for communication using the socket-client v4 integrated with the PixyC
 * **taste-socket control final** Prototype for communication using the socket-client v4 integrated with the PixyCam.
 
 *** 
+*** 
+*** 
+
 * ArchitectTeam - Folder hosting the prototypes devised by the architecture designers
 1. [dummy](dummy) - Prototype to test interaction between components, using dummy data v1.
 2. [dummy2](dummy2) - Prototype to test interaction between components, using dummy data v2.
