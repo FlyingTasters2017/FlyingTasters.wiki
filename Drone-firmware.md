@@ -14,4 +14,4 @@ Certyflie Firmware is not the official BitCraze Firmware. However, it provides c
   `procedure Motor_Set_Power (ID : Motor_ID; Power : T_Uint16)`  
 that is provided. During this project, this firmware was not exhaustively tested for its correctness and reliability.
 
-AdaCore Certyflie can be found [here](https://github.com/AdaCore/Certyflie).
+AdaCore Certyflie firmware can be found [here](https://github.com/AdaCore/Certyflie), along with instructions on how to build it or flash it.
