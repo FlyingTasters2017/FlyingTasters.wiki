@@ -12,11 +12,13 @@ Goal, objectives, maybe some requirements Goal, objectives, maybe some requireme
 
 ![interface view 3](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control3.PNG)
 
+Description of the deplo7yment view Description of the deplo7yment view Description of the deplo7yment view Description of the deplo7yment view 
+Description of the deplo7yment view Description of the deplo7yment view Description of the deplo7yment view 
+Description of the deplo7yment view Description of the deplo7yment view Description of the deplo7yment view 
+
 ### Resulting architecture (dummy2)
 
 Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects 
-Description of the architecture, reasoning on how its elements satisfy non functional aspects 
-Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects 
 Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects 
 
 ## Evolution of the design
