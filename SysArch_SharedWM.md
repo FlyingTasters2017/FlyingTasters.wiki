@@ -25,6 +25,14 @@ tbw
 
 * **put_camera_data [RI]:** [MS_communication](#MS_communication)
 * **cam_clock [PI]:** tbw
+
+### Drone_Control
+
+tbw
+
+* **get_control_data [PI]:** tbw
+* **calculate_control_input [PI]:** tbw
+
 ### Drone_Dummy
 
 tbw
@@ -51,7 +59,13 @@ tbw
 tbw
 
 * **put_camera_data [PI]:** tbw
-* **put_raw_ASD [RI]:** [MS_Supervisor](#MS_Supervisor)
+* **put_raw_MSD [RI]:** [MS_Supervisor](#MS_Supervisor)
+
+### Mission_Safety
+
+tbw
+
+* **check_mission_safety [PI]:** tbw
 
 ### MS_Supervisor
 
@@ -60,12 +74,11 @@ tbw
 * **put_raw_MSD [PI]:** tbw
 * **store_MSD [RI]:** [MSD_Storage](#MSD_Storage)
 
-### MSD_Storage
+### MSD_Processing
 
 tbw
 
-* **get_MSD_storage [PI]:** tbw
-* **store_MSD [PI]:** tbw
+* **process_MSD [PI]:** tbw
 
 ### System_Supervisor
 
@@ -76,3 +89,10 @@ tbw
 * **get_MSD_storage [RI]:** [MSD_Storage](#MSD_Storage)
 * **set_user_input [PI]:** tbw
 * **update_GUI [RI]:** [GUI](#GUI)
+
+### Trajectory_Generator
+
+tbw
+
+* **choose_trajectory [PI]:** tbw
+
