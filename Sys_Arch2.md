@@ -8,104 +8,104 @@
 
 ### AS_Supervisor
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-* **put_raw_ASD [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **talk_with_ASSV [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **put_raw_ASD [PI]:** tbw
+* **talk_with_ASSV [PI]:** tbw
 * **store_ASD [RI]:** [ASD_Storage](#ASD_Storage)
 * **process_ASD [RI]:** [ASD_Processing](#ASD_Processing)
 
 ### ASD_Storage
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-* **get_ASD_storage [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **store_ASD [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **get_ASD_storage [PI]:** tbw
+* **store_ASD [PI]:** tbw
 
 ### Camera_Dummy
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
 * **put_camera_data [RI]:** [MS_communication](#MS_communication)
-* **cam_clock [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **cam_clock [PI]:** tbw
 
 ### Drone_Control
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-* **calculate_control_input [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **calculate_control_input [PI]:** tbw
 
 ### Drone_Dummy
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-* **drone_clock [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **drone_clock [PI]:** tbw
 * **put_drone_data [RI]:** [Houston](#Houston)
-* **send_control_data [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **send_control_data [PI]:** tbw
 
 ### GUI
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
 * **set_user_input [RI]:** [System_Supervisor](#System_Supervisor)
-* **update_GUI [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **update_GUI [PI]:** tbw
 
 ### Houston
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-* **put_drone_data [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **control_agents [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **put_drone_data [PI]:** tbw
+* **control_agents [PI]:** tbw
 * **put_raw_ASD [RI]:** [AS_Supervisor](#AS_Supervisor)
 * **send_control_data [RI]:** [Drone_Dummy](#Drone_Dummy)
 
 ### Mission_Safety
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-* **check_mission_safety [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **check_mission_safety [PI]:** tbw
 
 ### MS_communication
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-* **put_camera_data [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **put_camera_data [PI]:** tbw
 * **put_raw_ASD [RI]:** [MS_Supervisor](#MS_Supervisor)
 
 ### MS_Supervisor
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-* **put_raw_MSD [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **talk_with_MSSV [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **put_raw_MSD [PI]:** tbw
+* **talk_with_MSSV [PI]:** tbw
 * **store_MSD [RI]:** [MSD_Storage](#MSD_Storage)
 * **process_MSD [RI]:** [MSD_Processing](#MSD_Processing)
 
 ### MSD_Storage
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-* **get_MSD_storage [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **store_MSD [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **get_MSD_storage [PI]:** tbw
+* **store_MSD [PI]:** tbw
 
 ### System_Supervisor
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-* **clock [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **clock [PI]:** tbw
 * **get_ASD_storage [RI]:** [ASD_Storage](#ASD_Storage)
 * **get_MSD_storage [RI]:** [MSD_Storage](#MSD_Storage)
-* **set_user_input [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **set_user_input [PI]:** tbw
 * **update_GUI [RI]:** [GUI](#GUI)
 
 ### Trajectory_Generator
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-* **choose_trajectory [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **choose_trajectory [PI]:** tbw
 
 ### World_Model
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+tbw
 
-* **check_mission_safety [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **check_mission_safety [PI]:** tbw
