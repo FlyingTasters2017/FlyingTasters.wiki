@@ -24,7 +24,8 @@ brief description of pixy communication
 
 ## Drones firmware
 
-brief description of why we needed to think about the drone firmware
+In electronic systems and computing, firmware is a type of software that provides control, monitoring and data manipulation of engineered products and systems. Typical examples of devices containing firmware are embedded systems, computers, and mobile phones. The firmware contained in these devices provides the low-level control program for the device. Bitcraze crazyflie comes with its own firmware, Crazyflie 2.0.
+
 * link to a page with more in-depth description of the process. How it fits in TASTE and everything else. Why we didn't do it completely.
 * Make reference to setup guide (load official firmware and Adacore)
 * Make references to the prototypes that use this firmware. And make sure those examples can be reproduced or at least add an explanation on why they cant be executed.
