@@ -24,4 +24,4 @@ Other options are summarized below. UWBS system is very expensive and requires a
 
 ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/table3.png)
 
-There are much more and other advanced solutions for 3D position detection of the objects like. Some examples can be given as computer vision and mapping systems, laser scanning, radars etc.But these kinds of solutions are out of scope and are not applicable for the system because of their complexity and the cost.
+There are much more and other advanced solutions for 3D position detection of the objects like. Some examples can be given as computer vision and mapping systems, laser scanning, radars etc. But these kinds of solutions are out of scope and not applicable for this system because of their complexity and the cost.
