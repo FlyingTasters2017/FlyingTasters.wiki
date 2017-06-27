@@ -8,7 +8,7 @@ Goal, objectives, maybe some requirements Goal, objectives, maybe some requireme
 Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements 
 Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements Goal, objectives, maybe some requirements 
 
-## High level design
+## Deployment view
 
 ![interface view 3](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control3.PNG)
 
