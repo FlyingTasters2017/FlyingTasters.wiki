@@ -14,7 +14,7 @@ Several existing prototypes, organized in these categories.
 ## Bottom-up approach prototypes
 * [taste-socket-control4](taste-socket-control4)
 Prototype for communication using the socket-client v4 integrated with the PixyCam.
-* **[taste-socket control final](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Taste-socket-control-final)** Prototype for communication using the socket-client v4 integrated with the PixyCam.
+* [taste-socket control final](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Taste-socket-control-final) Prototype for communication using the socket-client v4 integrated with the PixyCam.
 
 *** 
 *** 
