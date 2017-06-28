@@ -22,9 +22,9 @@ we were unable to connect properly to the PixyCam. Whenever we tried to reach Pi
 Connecting via different virtual machines but that did not work either. We did not investigate this problem further. Since, we were able to work effectively using a native Linux installation, we migrated away from the virtual machine and set up taste on a native Debian Stretch installation.   
 
 ### Implementation  in TASTE  
-You can see the ["PixyData"](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Pixy-Data) small project as an example.  
+You can see the ["PixyData"](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Pixy-Data) small project as a quick start.    
 The final prototype integrated with camera communication is found [here.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Taste-socket-control-final)    
-Pixy camera serves as a mission sensor in our project. You can go here to see how this is nicely put in our system architecture. 
+Pixy camera serves as a mission sensor in our project. [Here](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Integration) is how this is nicely put in our system architecture. 
 
 # References:  
 http://cmucam.org/projects/cmucam5/wiki/ 
