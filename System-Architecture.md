@@ -38,7 +38,7 @@ The System Supervisor determines in which state the system is and how to handle 
 
 Through sensors on the quadcopters and Pixy camera, we get information of the world. This includes the positions (and derivatives of it) of the drones and borders of the interested area. With data processing, this information can become more reliable. However, some processing methods (such as Kalman) may need some knowledge about the history of the environment, i.e. it needs a memory of the world. 
 
-Mission Safety takes all information from the world and determines whether the system behavior is still safe. Inside mission safety, there are several safety checks which can either be passed or failed. For instance, if we know where the borders of our test environment are, we can determine a threshold away from these walls. Let’s say one safety requirement is that the drones need to be at least 25cm away from the wall. If this requirement is violated, the safety check is not passed. This safety violation can be passed to the output ‘safety interrupts’. These events are handled by the System Supervisor and determine the system reactions during the emergency case.
+Mission Safety takes all information from the world and determines whether the system behavior is still safe. Inside mission safety, there are several safety checks which can either be passed or failed. For instance, Let’s say one safety requirement is that the drones need to be at least 25cm away from the borders of test environments. If this requirement is violated, safety actions can be passed to the output ‘safety interrupts’. These actions are handled by the System Supervisor and determine the system reactions during the emergency case.
 
 ## Evolution of the design
 The architecture diagram reflects our 
