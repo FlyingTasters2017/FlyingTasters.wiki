@@ -3,7 +3,6 @@ SysArch2 is a prototype developed as proof of concept of the FlyingTasters syste
 ## Interface view
 ![dummy2](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/dummy2.JPG)
 
-
 ## Main functions
 
 ### AS_Supervisor
