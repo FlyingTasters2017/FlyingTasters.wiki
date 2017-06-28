@@ -1,6 +1,8 @@
 Problem definition 
 
-ESA is focusing on the control of multiple, cooperating satellites in autonomous formations that operate together to accomplish a variety of science objectives. Therefore, formation flying typically involves active, real-time, closed-loop control of these satellites in the formation.  Validating the performance and capabilities of formation flying technologies is very challenging. ESA’s primary focus for formation flying technology is TASTE.  Using formal languages early in the development process allows envisaging on the models, various property checks in the TASTE development environment. 
+ESA is focusing on the control of multiple, cooperating satellites in autonomous formations that operate together to accomplish a variety of science objectives. Therefore, formation flying typically involves active, real-time, closed-loop control of these satellites in the formation.  
+
+Validating the performance and capabilities of formation flying technologies is very challenging. ESA’s primary focus for formation flying technology is TASTE which is a process supporting the creation of systems using formal models and automatic code generation. Using formal languages early in the development process allows to envisage on the models various property checks, using specialized tools. TASTE allows domain-specific experts to develop their part of software in the language that they think is the most appropriate for their need.
 
 # Goal and objectives
 1. Design and implementation of reusable building blocks to implement UAV flight and ground control software using the TASTE MBSE environment
