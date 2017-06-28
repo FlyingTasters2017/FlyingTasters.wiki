@@ -14,6 +14,12 @@ AS_Supervisor fulfils the function of handling incoming data from the agent/dron
 * **store_ASD [RI]:** [ASD_Storage](#ASD_Storage)
 * **process_ASD [RI]:** [ASD_Processing](#ASD_Processing)
 
+### ASD_Processing
+
+tbw
+
+* **process_ASD [PI]:** tbw
+
 ### ASD_Storage 
 
 ASD_Storage works as a storage where incoming data from the drone is kept until the **System_Supervisor** needs it.
@@ -79,6 +85,12 @@ MS_Supervisor fulfils the function of handling incoming data from the camera int
 * **talk_with_MSSV [PI]:** Used for changing the state of the MS_Supervisor to either waiting or running.
 * **store_MSD [RI]:** [MSD_Storage](#MSD_Storage)
 * **process_MSD [RI]:** [MSD_Processing](#MSD_Processing)
+
+### MSD_Processing
+
+tbw
+
+* **process_MSD [PI]:** tbw
 
 ### MSD_Storage
 
