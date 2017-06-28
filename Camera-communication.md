@@ -6,7 +6,7 @@ Pixy has three separate methods of communication:
 * Analog/digital: this is the simplest interface and doesn't even have a protocol.   
 
 
-Since our prototype is based on Linux, we chose USB as an interface to talk to Pixy camera. The [libpixyusb](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Setup-guide) provides a software application programming interface (API) for communicating with Pixy over USB.  
+Since our prototype is based on Linux, we chose USB as an interface to talk to Pixy camera. The [libpixyusb](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Setup-guide#configuring-the-pixy-camera) provides a software application programming interface (API) for communicating with Pixy over USB.  
 
 Using the TASTE virtual machine with the following specification:  
 >Distributor ID: 	Debian  
