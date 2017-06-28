@@ -4,7 +4,7 @@ Prototype for communicating with Pixy camera.
 ![Interface View](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/pixy_IV.jpg)
 ## Main Functions
 ### PixyCam
-* pulse [PI] - cyclic interface  
+* pulse [PI]  
 Within this function we implement our code to talk to Pixy camera using [libpixyusb](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Setup-guide#Configuring-the-Pixy-camera). We receive **x, y** position with respect to pixel data in the current image, and **signature**, the identification number of the detected object.    
 ### PixyProcess  
 * processdata [PI] 
