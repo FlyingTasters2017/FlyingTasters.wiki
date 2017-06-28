@@ -6,9 +6,9 @@ Before the program exits, it unbinds the port and deletes the socket.
 **Structure of JSON messages**  
 Messages that are being exchanged between C and Python comply with JSON rules.
 From C to Python a typical message from a single drone has the following form:  
-{"uri” : “radio://0/83/2M”. “thrust” : “35000.45”, “roll” : “13.58”, “pitch” : “44.82”, “yawrate” : “14.34”}.  
+`{"uri” : “radio://0/83/2M”. “thrust” : “35000.45”, “roll” : “13.58”, “pitch” : “44.82”, “yawrate” : “14.34”}`.  
 When multiple drones are used, all messages are combined and sent together as one single JSON message. If three drones are used for example, then the message is in the following form:  
-{ object1, object2 , object2 }  
+`{ object1, object2 , object2 }  `
 where each of these objects follows the structure mentioned before.
 From Python to C a typical message looks like this:  
-[“drone” : {"uri” : “radio://0/83/2M”. “thrust” : “35000.45”, “roll” : “13.58”, “pitch” : “44.82”, “yawrate” : “14.34”}]
+`[“drone” : {"uri” : “radio://0/83/2M”. “thrust” : “35000.45”, “roll” : “13.58”, “pitch” : “44.82”, “yawrate” : “14.34”}]`
