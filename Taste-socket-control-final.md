@@ -66,6 +66,6 @@ blablablablablablablablablablablablablablablablablablablablablablablablablablabl
 
 ### trajectoryGen
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+The "trajactoryGen" block contains code programmed in C to generate the required trajectories of three drones for formation flying. 
 
-* **getReference [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **getReference [PI]:** The "getReference" function calculates the reference points for three different drones based on either the current position of drones or time in every loop.  
