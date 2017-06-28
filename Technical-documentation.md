@@ -12,11 +12,6 @@ brief description of the final architecture
 
 The Crazyflie firmware supports multiple drone communication with one radio dongle. The first step of the communication is to set each drone to have a unique link Uri. Using the default address that was set it was possible to send commands and also receive log data from multiple drones. The addresses in this radio chip are a bit like MAC addresses, they discriminate packets on the same channel. [Read more.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Drone-Communication)
 
-brief description of socket server/TASTE communication and the message queue
-* link to a page with more in-depth description of the implementation. How it fits in TASTE and everything else.
-* Make reference to setup guide.
-* Make references to the prototypes that use this communication. And make sure those examples can be reproduced.
-
 ## Camera communication
 
 brief description of pixy communication
