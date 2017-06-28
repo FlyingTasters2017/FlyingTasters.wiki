@@ -17,8 +17,8 @@ ESA’s focus for formation flying technology is TASTE which is a process suppor
 * Limited resources of the quadcopter 
 * Scalability of the solution
 
-## Deployment view
-The deployment view diagram reflects our prototype architecture with main components 
+## System Overview
+The following figure reflects our prototype with main components 
 
 ![deployment view](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/deployment%20view.jpg)
 
@@ -38,6 +38,9 @@ The main idea is to use functions as building blocks that connections can be def
 Through sensors on the quadcopters and Pixy camera in the test area, we get information of the world. This includes the positions (and derivatives of it) of the drones and borders of the test area. With data processing, this information can become more reliable. inside in the ASD, MSD processing functions, we can implement some fusion methods (such as Kalman) to reduce the noise of data from the sensors or possible hazardous conditions like weather condition. 
 
 Mission Safety takes all information from the world and determines whether the system behavior is still safe. Inside mission safety, there are several safety checks which can happen during the mission flight. For instance, let’s say one safety requirement is that the drones need to be at least 25cm away from the borders of the test environment. If this requirement is violated, safety actions can be passed to the output ‘safety interrupts’. These actions are handled by the System Supervisor and determine the system reactions during the emergency cases.
+
+The architect components must enable and efficient performance in system-wide communication and coordination among drones.   
+
 
 ## Evolution of the design
 The architecture diagram reflects our 
