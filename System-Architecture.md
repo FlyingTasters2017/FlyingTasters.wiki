@@ -31,8 +31,9 @@ The following figure shows a function-oriented architecture of the prototype mod
 * GUI (green box) 
 
 The main idea is to use functions as building blocks that connections can be defined between required and provided interfaces to express the logical functional dependencies inside the system. We specify the activation condition of each interface, its timing constraints, the messages it carries, and if it is an entry point for a shared resource in the supervisors.
-The System Supervisor determines in which state the system is and how to handle certain events. These events can either come from the system itself or from the user (through the GUI). For instance, the system starts in the state ‘on_ground’ and the user presses a button ‘start. Now the Supervisor will determine that the system should switch its state to ‘lifting_off’ or ‘initializing’.
- 
+The System Supervisor determines in which state the system is and how to handle certain events. These events can either come from the system itself or from the user (through the GUI). 
+
+Through measurements, we get information of the world. This also includes the positions (and derivatives of it) of the drones. With data processing, this information can become more reliable. However, some processing methods (such as Kalman) may need some knowledge about the history of the environment, i.e. it needs a memory of the world. To do this, some data needs to be stored in order to be retrieved at a later time. 
 
 ## Evolution of the design
 The architecture diagram reflects our 
