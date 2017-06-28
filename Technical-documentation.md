@@ -14,10 +14,15 @@ The Crazyflie firmware supports multiple drone communication with one radio dong
 
 ## Camera communication
 
-brief description of pixy communication
-* link to a page with more in-depth description of the implementation. How it fits in TASTE and everything else.
-* Make reference to setup guide.
-* Make references to the prototypes that use this communication. And make sure those examples can be reproduced.
+Pixy has three separate methods of communication:
+* Serial: this includes SPI, I2C and UART interfaces. The serial interfaces all use a simplified protocol with a small code and memory footprint. The code is simple to port to different microcontrollers. This is the method that is used for communication with Arduino. Using the serial protocol, Pixy sends complete information about what it detects, and it accepts simple commands for setting the pan/tilt servos, etc.
+* USB: the USB interface is intended for microcontrollers that have more memory resources (RAM and flash). The code for the USB protocol has a larger memory footprint. This is the method that is used to talk to the Raspberry Pi and BeagleBone Black, and it is used by PixyMon to stream live video and read/write configuration information.
+* Analog/digital: this is the simplest interface and doesn't even have a protocol.   
+
+
+Since our prototype is based on Linux, we chose USB as an interface to talk to Pixy camera. The libpixyusb library provides a software application programming interface (API) for communicating
+with Pixy over USB. Read more
+
 
 ## Drones firmware
 
