@@ -21,7 +21,7 @@ Pixy has three separate methods of communication:
 
 
 Since our prototype is based on Linux, we chose USB as an interface to talk to Pixy camera. The libpixyusb library provides a software application programming interface (API) for communicating
-with Pixy over USB. Read more
+with Pixy over USB. [Read more](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Camera-communication).
 
 
 ## Drones firmware
