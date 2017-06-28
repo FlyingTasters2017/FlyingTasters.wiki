@@ -20,7 +20,7 @@ ESA’s focus for formation flying technology is TASTE which is a process suppor
 ## Deployment view
 The deployment view diagram reflects our prototype architecture with main components 
 
-![interface view 3](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control3.PNG)
+![deployment view](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/deployment%20view.jpg)
 
 ### Resulting architecture (dummy2)
 Description of the architecture, reasoning on how its elements satisfy nonfunctional aspects
