@@ -14,3 +14,6 @@ Connecting via different virtual machines but that did not work either. We did n
 ### Implementation  in TASTE  
 You can see the ["PixyData"](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Pixy-Data) small project as an example.
 
+### References:  
+http://cmucam.org/projects/cmucam5/wiki/ 
+
