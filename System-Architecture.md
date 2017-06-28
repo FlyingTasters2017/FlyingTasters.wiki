@@ -27,10 +27,12 @@ Description of the architecture, reasoning on how its elements satisfy nonfuncti
 The following figure shows a function-oriented architecture of the prototype modeled with a graphical tool included in TASTE. The prototype design includes the following functions: 
 * Supervisors (purple boxes) 
 * Sensors (blue boxes)  
-* Data Processing functions (yellow boxes) 
+* Data storage and processing functions (yellow boxes) 
 * GUI (green box) 
 
-The main idea is to use functions as building blocks that connections can be defined between required and provided interfaces to express the logical functional dependencies inside the system. We specify the activation condition of each interface, its timing constraints, the messages it carries, and if it is an entry point for a shared resource.
+The main idea is to use functions as building blocks that connections can be defined between required and provided interfaces to express the logical functional dependencies inside the system. We specify the activation condition of each interface, its timing constraints, the messages it carries, and if it is an entry point for a shared resource in the supervisors.
+The System Supervisor determines in which state the system is and how to handle certain events. These events can either come from the system itself or from the user (through the GUI). For instance, the system starts in the state ‘on_ground’ and the user presses a button ‘start. Now the Supervisor will determine that the system should switch its state to ‘lifting_off’ or ‘initializing’.
+ 
 
 ## Evolution of the design
 The architecture diagram reflects our 
