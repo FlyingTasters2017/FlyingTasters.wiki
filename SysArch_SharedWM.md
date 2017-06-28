@@ -12,7 +12,7 @@ tbw
 
 * **put_raw_ASD [PI]:** tbw
 * **talk_with_ASSV [PI]:** tbw
-* **store_ASD [RI]:** [World_Model](#World_Model)
+* **store_ASD [RI]:** [World_Model](#world_model)
 * **process_ASD [RI]:** [ASD_Processing](#ASD_Processing)
 
 ### ASD_Processing
