@@ -23,7 +23,8 @@ Connecting via different virtual machines but that did not work either. We did n
 
 ### Implementation  in TASTE  
 You can see the ["PixyData"](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Pixy-Data) small project as an example.  
-The final prototype integrated with camera communication is found [here.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Taste-socket-control-final)  
+The final prototype integrated with camera communication is found [here.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Taste-socket-control-final)    
+Pixy camera serves as a mission sensor in our project. You can go here to see how this is nicely put in our system architecture. 
 
 # References:  
 http://cmucam.org/projects/cmucam5/wiki/ 
