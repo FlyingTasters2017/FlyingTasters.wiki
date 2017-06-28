@@ -11,6 +11,7 @@ CRTP is implemented in 3 layers:
 
 <image>
 
+
 * **CRTP Link** is responsible for transferring the packets between the copter and the PC. It will typically handles packet size and error detection. 
 * **CRTP Packet handling** delivers the packet to the right subsystem in the copter and in the PC control software. 
 * **Application/ports** represents the subsystems that sends and receives messages.
@@ -24,5 +25,4 @@ When a communication using one dongle is created, the communication bandwidth wi
 ## Reference:
 
 * [https://wiki.bitcraze.io/doc:crazyflie:dev:arch:communication](https://wiki.bitcraze.io/doc:crazyflie:dev:arch:communication)
-
 * [https://wiki.bitcraze.io/projects:crazyflie:firmware:comm_protocol](https://wiki.bitcraze.io/projects:crazyflie:firmware:comm_protocol)
