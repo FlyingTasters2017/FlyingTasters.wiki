@@ -24,7 +24,7 @@ If your are running FlyingTasters on a Linux machine you can go [directly](#Conf
 
 > Remark: In order to verify that you are connected with the dongle look for the yellow light on it.
 
-## **Configuring the Pixy camera**
+## **\#Configuring the Pixy camera**
 
 In order to access the Pixy camera and its functionality from the code developed in TASTE, please make sure you install the required libraries in your machine. [Click here to access](http://cmucam.org/projects/cmucam5/wiki/Building_the_libpixyusb_example_on_Linux) .
 
