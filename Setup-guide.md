@@ -42,7 +42,8 @@ In order to access the Pixy camera and its functionality from the code developed
 > * Since C doesn't support structs with declared functions, comment or remove the **print** function in the **Block** definition 
 
  
-### **Running on TASTE**
+## **Using the Pixy camera in TASTE**
+
 The libraries you installed in above-mentioned steps need to be linked in TASTE. You will be able to right-click on the function, in which you are going to implement your own code communicating with Pixy camera, select "Edit Properties" and see this: 
 
 ![external library](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/external_lib1.jpg)
@@ -51,46 +52,37 @@ Link options will look like this: `linker-option:"-L /usr/local/lib/ -lpixyusb -
 
 ## **Configuring the JLink**
 
-Download software:
+Download the **J-Link Software and documentation pack for Linux, DEB Installer, 32-bit (v6.16a)** from [here](https://www.segger.com/downloads/jlink).
 
-Link to download J-Link software: 
-  	-> https://www.segger.com/downloads/jlink
-Version to download:
- 	-> J-Link Software and documentation pack for Linux, DEB Installer, 32-bit (v6.16a)
+* Open two terminal windows
+* Run in the first window the following command (to enable j-link) :
 
+`JLinkGDBServer -device STM32F405RG -if SWD`(Now GDB is now waiting for connection being established)
+* On the other window, to establish the gdb connection, go into the Taste application folder, and then run this:
 
-Command-line interface:
-
-1/ Open two terminal windows
-2/ Run in the first window the following command (to enable j-link) :
-	-> JLinkGDBServer -device STM32F405RG -if SWD
-
-(Now GDB is now waiting for connection being established)
-3/ On the other window, to establish the gdb connection, go into the Taste application folder, and then run this:
-               -> arm-eabi-gdb binary/binaries/cortex_m_partition
+`arm-eabi-gdb binary/binaries/cortex_m_partition`
 
 
 Now, you have entered the gdb interface
 
-1/ First set the TCP/IP port with:
-               -> tar extended-remote :2331
+* First set the TCP/IP port with: 
 
-2/ Then load the firmware into the RAM memory (no flash here, just in RAM)
-               -> load binary/binaries/cortex_m_partition
+`tar extended-remote :2331`
+* Then load the firmware into the RAM memory (no flash here, just in RAM): 
 
-3/ Then reset the crazyflie :
-               -> monitor reset
+`load binary/binaries/cortex_m_partition`
+* Then reset the crazyflie :
 
-4/ Optional : If you want to execute your firmware as is, with no debugging stuff, just run the “continue” command : 
-               -> c
+`monitor reset`
+* Optional : If you want to execute your firmware as is, with no debugging stuff, just run the “continue” command : 
 
+`c`
 
+### Debugging:
 
-Debugging:
+In order to debug your code, and be able to script your debugging sessions, you have to be familiar with breakpoints. It is a convenient way of stopping your program on a specific functions or line, and print some info you want to print. And also see if your program reaches the line you are targeting.
 
-      In order to debug your code, and be able to script your debugging sessions, you have to be familiar with breakpoints. It is a convenient way of stopping your program on a specific functions or line, and print some info you want to print. And also see if your program reaches the line you are targeting.
-
-To set a breakpoint, do the following:
+To set a break point, do the following:
 
 	b filename:line  
 
