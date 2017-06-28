@@ -5,12 +5,7 @@ Prototype for communicating with Pixy camera.
 ## Main Functions
 ### Function1 (C code)
 * pulse [PI] - cyclic interface  
-Within this function we implement our code to talk to Pixy camera using libpixyusb.  
-Pixy camera initialization:  
-![pixy_init](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/pixy_init.jpg)   
-
-Data reading from Pixy camera  
-![pixy_pulse](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/pixy_pulse.jpg)  
+Within this function we implement our code to talk to Pixy camera using libpixyusb.   
 
 ### Function3 (C code)
 * processdata [PI]
