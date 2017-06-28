@@ -6,7 +6,7 @@ Several existing prototypes, organized in these categories.
 * **Integration** - Prototype of the integration
 
 ## Drone communication prototypes
-* PythonSocketServer - Python server to carry communication with the radio dongle.
+* [PythonSocketServer](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Python-Socket-Server) - Python server to carry communication with the radio dongle.
 
 ## Camera communication prototypes
 * [pixyData](pixy-data) - Prototype for accessing the PixyCam.
