@@ -32,11 +32,11 @@ blablablablablablablablablablablablablablablablablablablablablablablablablablabl
 
 blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
-* **printTime [RI]:** [Timer](#Timer)
-* **processData[RI]:** [PixyProcess](#PixyProcess)
+* **printTime [RI]:** [Timer](#timer)
+* **processData[RI]:** [PixyProcess](#pixyprocess)
 * **pulse [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **readStabilizerSendThrust [RI]:** [socketClient](#socketClient)
-* **takeoff [RI]:** [cClient](#cClient)
+* **readStabilizerSendThrust [RI]:** [socketClient](#socketclient)
+* **takeoff [RI]:** [cClient](#cclient)
 
 ### PixyProcess
 
@@ -52,8 +52,8 @@ blablablablablablablablablablablablablablablablablablablablablablablablablablabl
 * **controlAction [RI]:** [controller](#controller)
 * **controlAction2 [RI]:** [controller2](#controller2)
 * **controlAction3 [RI]:** [controller3](#controller3)
-* **getPosition [RI]:** [PixyProcess](#PixyProcess)
-* **getReference [RI]:** [trajectoryGen](#trajectoryGen)
+* **getPosition [RI]:** [PixyProcess](#pixyprocess)
+* **getReference [RI]:** [trajectoryGen](#trajectorygen)
 * **readStabilizerSendThrust [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
 It has a similar functions to other prototypes of socketClient: [A](link-to-A), [B](link-to-B).
