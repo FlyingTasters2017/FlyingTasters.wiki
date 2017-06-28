@@ -4,13 +4,13 @@ The Crazyflie communication stack is divided into three layers:
 * **Link**: Physical communication link
 
 Each layer communicates on a logical level with the same layer on the other side.
-<image>
+
+![Host to Crazyflie comminication](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/H_C.png)
 
 **CRTP** is the protocol used to communicate with Crazyflie and it stands for Crazy RealTime Protocol. The protocol permits to communicate independently with the copter subsystem and would have the capability to handle packet priorities.
 CRTP is implemented in 3 layers:
 
-<image>
-
+![CRTP](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/CRTP.png)
 
 * **CRTP Link** is responsible for transferring the packets between the copter and the PC. It will typically handles packet size and error detection. 
 * **CRTP Packet handling** delivers the packet to the right subsystem in the copter and in the PC control software. 
