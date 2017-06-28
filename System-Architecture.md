@@ -29,6 +29,7 @@ The following figure shows a function-oriented architecture of the prototype mod
 * Sensors (blue boxes)  
 * Data Processing functions (yellow boxes) 
 * GUI (green box) 
+
 The main idea is to use functions as building blocks that connections can be defined between required and provided interfaces to express the logical functional dependencies inside the system. We specify the activation condition of each interface, its timing constraints, the messages it carries, and if it is an entry point for a shared resource.
 
 ## Evolution of the design
