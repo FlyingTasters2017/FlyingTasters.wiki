@@ -11,4 +11,4 @@ When multiple drones are used, all messages are combined and sent together as on
 `{ object1, object2 , object2 }`  
 where each of these objects follows the structure mentioned before.
 From Python to C a typical message looks like this:  
-`[“drone” : {"uri” : “radio://0/83/2M”. “range.zrange” : “1”, “stabilizer.roll” : “13.58”, “stabilizer.pitch” : “44.82”, “stabilizer.yaw” : “14.34”}]`
+`[“drone” : {"uri” : “radio://0/83/2M”. “range.zrange” : “1”, “stabilizer.roll” : “13.58”, “stabilizer.pitch” : “44.82”, “stabilizer.yaw” : “14.34”}, “drone” : {"uri” : “radio://0/83/2M”. “range.zrange” : “1”, “stabilizer.roll” : “13.58”, “stabilizer.pitch” : “44.82”, “stabilizer.yaw” : “14.34”}]`
