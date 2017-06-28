@@ -5,4 +5,9 @@ Using the TASTE virtual machine with the following specification:
 >Codename:      		stretch,  
 
 
-we were unable to connect properly to the PixyCam. Whenever we tried to reach PixyMon from this virtual machine; it could detect a connection but was unable to further complete the connection as shown in the figure below.
+we were unable to connect properly to the PixyCam. Whenever we tried to reach PixyMon from this virtual machine; it could detect a connection but was unable to further complete the connection as shown in the figure below.  
+
+Image here  
+
+We tried connecting via different virtual machines but that did not work either. We did not investigate this problem further. Since, we were able to work effectively using a native Linux installation, we migrated away from the virtual machine and set up taste on a native Debian Stretch installation. 
+
