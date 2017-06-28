@@ -33,10 +33,9 @@ The following figure shows a function-oriented architecture of the prototype mod
 * Data storage and processing functions (yellow boxes) 
 * GUI (green box) 
 
-The main idea is to use functions as building blocks that connections can be defined between required and provided interfaces to express the logical functional dependencies inside the system. We specify the activation condition of each interface, its timing constraints, the messages it carries, and if it is an entry point for a shared resource in the supervisors.
-The System Supervisor determines in which state the system is and how to handle certain events. These events can either come from the system itself or from the user (through the GUI). 
+The main idea is to use functions as building blocks that connections can be defined between required and provided interfaces to express the logical functional dependencies inside the system. We specify the activation condition of each interface in the supervisors, its timing constraints, the messages it carries, and if it is an entry point for a shared resource. The System Supervisor determines in which state the system is and how to handle certain events. These events can either come from the system itself or from the user (through the GUI). 
 
-Through sensors on the quadcopters and Pixy camera in the test area, we get information of the world. This includes the positions (and derivatives of it) of the drones and borders of the interested area. With data processing (such as Kalman), this information can become more reliable.
+Through sensors on the quadcopters and Pixy camera in the test area, we get information of the world. This includes the positions (and derivatives of it) of the drones and borders of the interested area. With data processing, this information can become more reliable. 
 
 Mission Safety takes all information from the world and determines whether the system behavior is still safe. Inside mission safety, there are several safety checks which can happen during the mission flight. For instance, let’s say one safety requirement is that the drones need to be at least 25cm away from the borders of the test environment. If this requirement is violated, safety actions can be passed to the output ‘safety interrupts’. These actions are handled by the System Supervisor and determine the system reactions during the emergency cases.
 
