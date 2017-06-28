@@ -8,11 +8,13 @@ In order to prevent confusion about certain terms you can check the [**Glossary*
 
 brief description of the final architecture
 
-## Drone communication
+## Main technological challenges 
+
+### Drone communication
 
 The Crazyflie firmware supports multiple drone communication with one radio dongle. The first step of the communication is to set each drone to have a unique URI link. Using the default address that was set it was possible to send commands and also receive log data from multiple drones. The addresses in this radio chip are a bit like MAC addresses, they discriminate packets on the same channel. [Read more.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Drone-Communication)
 
-## Camera communication
+### Camera communication
 
 [Pixy CMU cam 5](http://www.cmucam.org/projects/cmucam5) is selected among other [suggestions of positioning systems](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Positioning-System).  
 
@@ -24,36 +26,36 @@ Pixy has three separate methods of communication:
 
 Since our prototype is based on Linux, we chose USB as an interface to talk to Pixy camera. The [libpixyusb](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Setup-guide) provides a software application programming interface (API) for communicating with Pixy over USB. [Read more.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Camera-communication)  
 
-## Drones firmware
+### Drones firmware
 
 In electronic systems and computing, firmware is a type of software that provides control, monitoring and data manipulation of engineered products and systems. Typical examples of devices containing firmware are embedded systems, computers, and mobile phones. The firmware contained in these devices provides the low-level control program for the device. Bitcraze crazyflie comes with its own firmware, Crazyflie 2.0. [Read more.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Drone-firmware)
 
-## Positioning system
+### Positioning system
 
 * Link to proposed positioning systems
 * Link to positioning system page
 * Brief description of our positioning system
 
-## Safety measures
+### Safety measures
 
 description on how the Safety measures were designed, 
 * references to the prototypes that use it
 * reference to the related architecture elements
 * maybe a diagram of the desired output (visual explanation of the algorithm)
 
-## Trajectory generation
+### Trajectory generation
 
 description on how the trajectory generation was designed, maybe a picture of the simulink model
 * references to the prototypes that use it
 * maybe a diagram of the desired output (visual explanation of the algorithm)
 
-## Ground control
+### Ground control
 
 description on how the Ground control was designed, maybe a picture of the simulink model
 * references to the prototypes that use it
 * maybe a diagram of the desired output (visual explanation of the algorithm)
 
-## On board drone control
+### On board drone control
 
 description on how the On board drone control was designed, maybe a picture of the simulink model
 * reference to the upload firmware setup guide
