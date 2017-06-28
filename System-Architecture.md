@@ -25,6 +25,9 @@ The deployment view diagram reflects our prototype architecture with main compon
 ### Resulting architecture (dummy2)
 Description of the architecture, reasoning on how its elements satisfy nonfunctional aspects
 The following figure shows a function-oriented architecture of the prototype modeled with a graphical tool included in TASTE. The prototype design includes the following functions: 
+
+![The Architecture diagram](FlyingTasters/images/SA_storages.PNG)
+
 * Supervisors (purple boxes) 
 * Sensors (blue boxes)  
 * Data storage and processing functions (yellow boxes) 
