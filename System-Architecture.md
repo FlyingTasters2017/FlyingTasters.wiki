@@ -1,4 +1,4 @@
-Problem definition 
+# Problem definition
 
 ESA is focusing on the control of multiple, cooperating satellites in autonomous formations that operate together to accomplish a variety of science objectives. Therefore, formation flying typically involves active, real-time, closed-loop control of these satellites in the formation.  
 
@@ -9,7 +9,7 @@ Validating the performance and capabilities of formation flying technologies is 
 2. Demonstrate the capabilities (and limitations) of the software on the CrazyFlie platform, with a focus on both ground control and UAV autonomy features.
 3. Definition and implementation of a formation flying scenario
  
-The main challenges are: 
+# The main challenges are: 
 * Auto Mission: Control movement of the formation with centralized control
 * Quadcopter autonomous behavior
 * Ground to quadcopter communication
