@@ -18,30 +18,24 @@ ESA’s primary focus for formation flying technology is TASTE which is a proces
 * Scalability of the solution
 
 ## Deployment view
+The deployment view diagram reflects our prototype architecture with main components 
 
 ![interface view 3](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control3.PNG)
 
-Description of the deplo7yment view Description of the deplo7yment view Description of the deplo7yment view Description of the deplo7yment view 
-Description of the deplo7yment view Description of the deplo7yment view Description of the deplo7yment view 
-Description of the deplo7yment view Description of the deplo7yment view Description of the deplo7yment view 
-
 ### Resulting architecture (dummy2)
+Description of the architecture, reasoning on how its elements satisfy non functional aspects
 
-Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects 
-Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects Description of the architecture, reasoning on how its elements satisfy non functional aspects 
+
 
 ## Evolution of the design
 
-The resulting architecture was not always the same The resulting architecture was not always the same The resulting architecture was not always the same 
+The resulting architecture was not always the same 
+
 
 ### Design 1 
 
-description description description description description description 
-description description description description description description description 
-description description description description 
+description
 
 ### Design 2
 
-description description description description description description 
-description description description description description description description 
-description description description description 
+description 
