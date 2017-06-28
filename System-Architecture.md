@@ -25,10 +25,10 @@ The deployment view diagram reflects our prototype architecture with main compon
 ### Resulting architecture (dummy2)
 Description of the architecture, reasoning on how its elements satisfy nonfunctional aspects
 The following figure shows a function-oriented architecture of the prototype modeled with a graphical tool included in TASTE. The prototype design includes the following functions: 
-* supervisors (purple boxes)
-* heterogeneous sets of sensors (blue boxes)
-* processing functions (yellow boxes)
-* GUI (green box) 
+* Supervisors (purple boxes) - determines in which state the system is and how to handle certain events
+* Heterogeneous sets of sensors (blue boxes) 
+* Processing functions (yellow boxes) - 
+* GUI (green box) - way of interacting with the system
 
 The core idea is to use functions as building blocks that connections can be defined between required and provided interfaces to express the logical functional dependencies inside the system. We specify the activation condition of each interface, its timing constraints, the messages it carries, and if it is an entry point for a shared resource.
 
