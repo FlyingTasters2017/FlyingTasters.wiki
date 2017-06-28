@@ -23,19 +23,20 @@ The deployment view diagram reflects our prototype architecture with main compon
 ![interface view 3](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control3.PNG)
 
 ### Resulting architecture (dummy2)
-Description of the architecture, reasoning on how its elements satisfy non functional aspects
+Description of the architecture, reasoning on how its elements satisfy nonfunctional aspects
+The following figure shows a function-oriented architecture of the prototype modeled with a graphical tool included in TASTE. The architecture design  includes the following functions: 
+i) supervisors (purple boxes)
+ii) heterogeneous sets of sensors (blue boxes)
+iii) processing functions (yellow boxes)
+iv )GUI (green box) 
 
-
+The core idea is to use functions as building blocks that connections can be defined between required and provided interfaces to express the logical functional dependencies inside the system. We specify the activation condition of each interface, its timing constraints, the messages it carries, and if it is an entry point for a shared resource.
 
 ## Evolution of the design
-
-The resulting architecture was not always the same 
-
+The architecture diagram reflects our 
 
 ### Design 1 
-
 description
 
 ### Design 2
-
 description 
