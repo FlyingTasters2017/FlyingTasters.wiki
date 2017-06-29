@@ -10,7 +10,7 @@ The limitations of this selection are as follows:
 * We will need a platform to mount Pixy Cam 5 onto the top of the demo/test field. 
 * We need to communicate with Pixy Cmu Cam using USB or UART protocol. Embedding this communication into TASTE environment is a challenge.
 
-## Discussion of other options
+## Discarded solutions
 The following 3 suggestions from the ESA are evaluated below. The result of the evaluation can be summarized as:
 
 * Open MV cam has similar properties to Pixy Cmucam 5. However, it provides less processed image than pixy cmucam and requires some software development work for object recognition. 
