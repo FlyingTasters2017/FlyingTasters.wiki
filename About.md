@@ -10,7 +10,7 @@ FlyingTasters has been designed to allow you to:
 
 ## More information
 
-This wiki is the mains source to documentation for developers working with (or contributing to) FlyingTasters project. If it is the first time you learn about FlyingTasters we recommend you check our Facebook [page](https://www.facebook.com/flyingtasters/).
+This wiki is the main source to documentation for developers working with (or contributing to) FlyingTasters project. If it is the first time you learn about FlyingTasters we recommend you check our Facebook [page](https://www.facebook.com/flyingtasters/).
 
 Other interesting links:
 * [Setup guide](Setup-guide) - A step-by-step guide to running FlyingTasters 
