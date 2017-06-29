@@ -1,4 +1,4 @@
-Several existing prototypes, organized in these categories.
+Several existing prototypes, organized in these categories.blablabla We made our data types. To  understand TASTE tdatatypes go [here](datatypes)
 
 ## Architecture prototypes
 * [SysArch2](SysArch2) - Prototype to test interaction between components, using dummy data v2.
