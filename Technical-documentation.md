@@ -14,7 +14,7 @@ The Crazyflie firmware supports multiple drone communication with one radio dong
 
 ## Positioning system
 
-[Pixy CMU cam 5](http://www.cmucam.org/projects/cmucam5) was selected among other [possible positioning systems](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Positioning-System).  
+[Pixy CMU cam 5](http://www.cmucam.org/projects/cmucam5) was selected among other [possible positioning systems](Choosing-a-positioning-system).  
 
 Pixy has three separate methods of communication:
 * Serial: this includes SPI, I2C and UART interfaces. The serial interfaces all use a simplified protocol with a small code and memory footprint. The code is simple to port to different microcontrollers. This is the method that is used for communication with Arduino. Using the serial protocol, Pixy sends complete information about what it detects, and it accepts simple commands for setting the pan/tilt servos, etc.
