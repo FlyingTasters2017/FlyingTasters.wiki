@@ -18,7 +18,9 @@ ESA’s focus for formation flying technology is TASTE which is a process suppor
 * Scalability of the solution
 
 ## System Overview
-The following figure reflects our prototype with main components. 
+The following figure reflects our prototype with main components.  
+TASTE tool allows specifying the system deployment, by mapping the functions that were captured in the interface view editor on hardware components. Using this opportunity, the prototype itself is deployed on native Debian OS (x86.linux32).
+
 ![deployment view](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/deployment%20view.jpg)
 
 As can be seen in the figure there are some middleware libraries and PythonSocketServer that provide infrastructure for the development in our prototype.  
