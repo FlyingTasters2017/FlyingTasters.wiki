@@ -20,3 +20,4 @@ When multiple drones are used, all messages are combined and sent together as on
 `[ object1, object2 , object2 ]`  
 
 where each of these objects follows the structure mentioned before.
+
