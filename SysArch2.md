@@ -7,7 +7,7 @@ SysArch2 is a prototype developed as proof of concept of the FlyingTasters syste
 
 ### AS_Supervisor
 
-AS_Supervisor fulfils the function of handling incoming data from the agent/drone into the system. In this prototype, it can be in two different states: **waiting** or **running**. Waiting is a default state and in it won't perform any action. While running, AS_Supervisor is triggered by the interface **put_raw_ASD** which provides data from the agent. This data is processed through the interface **process_ASD** and stored into the **ASD_Storage** for later use.
+AS_Supervisor fulfils the function of handling incoming data from the agent/drone into the system. In this prototype, it can be in two different states: **waiting** or **running**. Waiting is a default state and in which it won't perform any action. While running, AS_Supervisor is triggered by the interface **put_raw_ASD** which provides data from the agent. This data is processed through the interface **process_ASD** and stored into the **ASD_Storage** for later use.
 
 * **put_raw_ASD [PI]:** Used for taking incoming data from the drone.
 * **talk_with_ASSV [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
