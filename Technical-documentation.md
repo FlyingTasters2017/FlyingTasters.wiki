@@ -14,8 +14,7 @@ The Crazyflie firmware supports multiple drone communication with one radio dong
 
 ## Positioning system
 
-[Pixy CMU cam 5](http://www.cmucam.org/projects/cmucam5) was selected among other [possible positioning systems](Choosing-a-positioning-system).  
-
+A positioning system using a [Z-Ranger](https://www.bitcraze.io/z-ranger-deck/) and a [Pixy CMU cam 5](http://www.cmucam.org/projects/cmucam5) was selected among other [possible positioning systems](Choosing-a-positioning-system). This presented two main challenges: communicating with the camera from the TASTE environment and getting the position information.
 
 ### Communication with the Pixy camera
 Pixy has three separate methods of communication:
@@ -23,9 +22,13 @@ Pixy has three separate methods of communication:
 * USB: the USB interface is intended for microcontrollers that have more memory resources (RAM and flash). The code for the USB protocol has a larger memory footprint. This is the method that is used to talk to the Raspberry Pi and BeagleBone Black, and it is used by PixyMon to stream live video and read/write configuration information.
 * Analog/digital: this is the simplest interface and doesn't even have a protocol.   
 
-
 Since our prototype is based on Linux, we chose USB as an interface to talk to Pixy camera. The [libpixyusb](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Setup-guide) provides a software application programming interface (API) for communicating with Pixy over USB. [Read more.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Camera-communication)  
 
+### Position detection
+
+In order to obtain the coordinates of the drones, we use both the Z-ranger and the Pixy camera. The Z-ranger gives height information that the built-in firmware of the Crazyflies can understand and act upon it. However, the remaining two spatial coordinates are more complex to obtain. Since there is no built-in solution for that task, we implemented our own [solution](Position-detection) using the Pixy camera.
+
+small intro and link
 
 ## Drone firmware
 
