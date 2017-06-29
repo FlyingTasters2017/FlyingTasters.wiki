@@ -1,6 +1,5 @@
-# Positioning System
 The detecting of the position of each agent is compulsory for achieving the goal. In that sense, some literature survey has been accomplished and the results are summarized below.
-## Solution Suggestion
+## Proposed solution
 After searches on the topic and discussions within the team, the following three sensors will be used together. The information received from the IMU will be used for sensor fusion on x,y,z dimensions, the x,y positioning will be obtained from Pixy CMU Cam 5 and height (z-axis)  information will be obtained from Laser sensor. 
 **3 for each drone and 1 back up; totally 4 laser sensor + 1 Pixy CMU Cam 5, _total cost is 150 € in total._**
 ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/Table1.PNG)
