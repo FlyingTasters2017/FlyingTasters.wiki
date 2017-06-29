@@ -5,7 +5,7 @@ SysArch2 is a prototype developed as proof of concept of the FlyingTasters syste
 
 ## Main functions
 
-### AS_Supervisor
+### [AS_Supervisor](#interface-view)
 
 AS_Supervisor fulfils the function of handling incoming data from the agent/drone into the system. In this prototype, it can be in two different states: **waiting** or **running**. Waiting is a default state and in which it won't perform any action. While running, AS_Supervisor is triggered by the interface **put_raw_ASD** which provides data from the agent. This data is processed through the interface **process_ASD** and stored into the **ASD_Storage** for later use.
 
@@ -14,33 +14,33 @@ AS_Supervisor fulfils the function of handling incoming data from the agent/dron
 * **store_ASD [RI]:** [ASD_Storage](#ASD_Storage)
 * **process_ASD [RI]:** [ASD_Processing](#ASD_Processing)
 
-### ASD_Processing
+### [ASD_Processing](#interface-view)
 
 This function is where the incoming agent/drone data is processed and normalised so later the system can produce better results.
 
 * **process_ASD [PI]:** Takes care of normalising the data provided by the **Socket_Client**.
 
-### ASD_Storage 
+### [ASD_Storage](#interface-view) 
 
 ASD_Storage works as a storage where incoming data from the drone is kept until the **System_Supervisor** needs it.
 
 * **get_ASD_storage [PI]:** Provides processed agent data to the **System_Supervisor**.
 * **store_ASD [PI]:** Used for taking processed agent data from the **AS_Supervisor**.
 
-### Camera_Dummy 
+### [Camera_Dummy](#interface-view) 
 
 This function emulates the assumed behaviour of a camera. It generates camera data at a specific rate determined by its internal clock. This flow of data triggers the refinement process where it is transformed into useful information for the system.
 
 * **put_camera_data [RI]:** [MS_communication](#MS_communication)
 * **cam_clock [PI]:** Determines the internal data generation cycle.
 
-### Drone_Control
+### [Drone_Control](#interface-view)
 
 This function is where the drone commands are generated before being sent to the drone.
 
 * **calculate_control_input [PI]:** Takes care of producing drone commands out of the Error calculated by the **Trajectory_Generator**.
 
-### Drone_Dummy
+### [Drone_Dummy](#interface-view)
 
 This function emulates the assumed behaviour of a drone. It generates drone data at a specific rate determined by its internal clock. This flow of data triggers the refinement process where it is transformed into useful information for the system.
 
@@ -48,14 +48,14 @@ This function emulates the assumed behaviour of a drone. It generates drone data
 * **put_drone_data [RI]:** [Houston](#Houston)
 * **send_control_data [PI]:** Used to simulate the reception of commands/control data by the drone.
 
-### GUI
+### [GUI](#interface-view)
 
 tbw
 
 * **set_user_input [RI]:** [System_Supervisor](#System_Supervisor)
 * **update_GUI [PI]:** tbw
 
-### Houston
+### [Houston](#interface-view)
 
 Houston plays the role of an agent/drone communication centre. Its task is to work as an interface that allows the communication between the drone and the system.
 
@@ -64,20 +64,20 @@ Houston plays the role of an agent/drone communication centre. Its task is to wo
 * **put_raw_ASD [RI]:** [AS_Supervisor](#AS_Supervisor)
 * **send_control_data [RI]:** [Drone_Dummy](#Drone_Dummy)
 
-### Mission_Safety
+### [Mission_Safety](#interface-view)
 
 This function is where the safety events are calculated out of the **world data**.
 
 * **check_mission_safety [PI]:** Takes care of producing safety events information out of the **world data** provided by the **System_Supervisor**.
 
-### MS_communication
+### [MS_communication](#interface-view)
 
 MS_communication works as an interface that allows the communication between the camera(mission sensors) and the system.
 
 * **put_camera_data [PI]:** This function is used by the **Camera_Dummy** as recipient of incoming drone data. This data is forwarded through the interface **put_raw_MSD **.
 * **put_raw_MSD [RI]:** [MS_Supervisor](#MS_Supervisor)
 
-### MS_Supervisor
+### [MS_Supervisor](#interface-view)
 
 MS_Supervisor fulfils the function of handling incoming data from the camera into the system. In this prototype, it can be in two different states: **waiting** or **running**. Waiting is a default state and in it won't perform any action. While running, MS_Supervisor is triggered by the interface **put_raw_MSD** which provides data from the camera. This data is processed through the interface **process_MSD** and stored into the **MSD_Storage** for later use.
 
@@ -86,20 +86,20 @@ MS_Supervisor fulfils the function of handling incoming data from the camera int
 * **store_MSD [RI]:** [MSD_Storage](#MSD_Storage)
 * **process_MSD [RI]:** [MSD_Processing](#MSD_Processing)
 
-### MSD_Processing
+### [MSD_Processing](#interface-view)
 
 This function is where the incoming camera (mission sensor) data is processed and normalised so later the system can produce better results.
 
 * **process_MSD [PI]:** Takes care of normalising the data provided by the **MS_communication**.
 
-### MSD_Storage
+### [MSD_Storage](#interface-view)
 
 MSD_Storage works as a storage where incoming data from the camera is kept until the **System_Supervisor** needs it.
 
 * **get_MSD_storage [PI]:** Provides processed camera data to the **System_Supervisor**.
 * **store_MSD [PI]:** Used for taking processed camera data from the **MS_Supervisor**.
 
-### System_Supervisor
+### [System_Supervisor](#interface-view)
 
 System_Supervisor handles the process of generating new commands for the drone out of the information obtained from both the drone and the camera. In this prototype, it can be in two different states: **waiting** or **running**. Waiting is a default state and in it won't perform any action. While running, System_Supervisor is triggered by the interface **clock** starting the command generation process. First, it takes the necessary data using the interfaces **get_ASD_storage** and **get_MSD_storage** and fuses them together inside the **World_Model** producing **world data**. Later this data serves on determining the "safety events" and the desired trajectory for the drone. Finally, a command would be produced by the **Drone_Control** and sent to the drone by the interface **control_agents##.
 
@@ -116,13 +116,13 @@ System_Supervisor handles the process of generating new commands for the drone o
 * **talk_with_MSSV [RI]:** [MS_Supervisor](#MS_Supervisor)
 * **update_GUI [RI]:** [GUI](#GUI)
 
-### Trajectory_Generator
+### [Trajectory_Generator](#interface-view)
 
 This function is where the Error is calculated out of the **world data** and the **safety events**.
 
 * **choose_trajectory [PI]:** Takes care of producing Error information out of the **world data** and the **safety events** provided by the **System_Supervisor**.
 
-### World_Model
+### [World_Model](#interface-view)
 
 This function is where the drone data and the camera data are fused, producing **world data**.
 
