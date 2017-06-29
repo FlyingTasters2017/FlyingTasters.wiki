@@ -32,7 +32,7 @@ Following the obtaining the corresponding pixel coordinates of the detected obje
 
 In camera properties, the FOV angle of the camera is given as 47° for narrow side. Using this information and the schematic given in the figure above, the conversion factor between the real world distance and detected pixels can be obtained. In this figure, a and b shows the real distance in metres. Using trigonometry, since the height of the camera is fixed (h_cam), one can obtain the size of the corresponding real world distance, b as follows:
 
-![formula](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/figure3.png)
+
 
 Here, the real world distance b is obtained and it corresponds to 200 pixels, because the resolution of the image provided by the camera is 320x200. Since h_cam=1.8 m, corresponding conversion factor between per pixel to real distance is obtained and per pixel on the ground ppg=7.8 mm.
 This means per detected pixel coordinate on the ground surface of the demo field corresponds to 7.8 mm distance in real world.
