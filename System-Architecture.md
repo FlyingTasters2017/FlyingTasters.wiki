@@ -17,7 +17,7 @@ ESA’s focus for formation flying technology is TASTE which is a process suppor
 * Limited resources of the quadcopter 
 * Scalability of the solution
 
-## System Overview
+## Prototype Overview
 The following figure reflects our prototype with main components.  
 TASTE tool allows specifying the system deployment, by mapping the functions that were captured in the interface view editor on hardware components. Using this opportunity, the prototype itself is deployed on native Debian OS (x86.linux32).
 
