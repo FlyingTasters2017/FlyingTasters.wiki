@@ -1,14 +1,21 @@
+This prototype demonstrates a formation flying scenario for up to 3 CrazyFlies. PixyCam is used as a positioning system for getting the x and y position of the crazyFlies. The crazyFlies are identified by the PixyCam with help of different colored markers placed on top of them. The different colors used for the markers were red, blue and green. The height information of the drone is obtained from the z Range laser sensor installed on each drone. The communication with crazyFlies is done via sockets. The socket server was implemented in Python [link]. The socket client was implemented in C inside the taste model. 
+
+
 ## Interface view
 
 ![Interface view](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control-final.JPG)
 
 ## Main functions
 
-### cClient
+### Pixycam
 
 blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
-* **takeoff [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **printTime [RI]:** [Timer](#timer)
+* **processData[RI]:** [PixyProcess](#pixyprocess)
+* **pulse [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **readStabilizerSendThrust [RI]:** [socketClient](#socketclient)
+* **takeoff [RI]:** [cClient](#cclient)
 
 ### controller
 
@@ -28,15 +35,7 @@ blablablablablablablablablablablablablablablablablablablablablablablablablablabl
 
 * **controlAction3 [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
-### Pixycam
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **printTime [RI]:** [Timer](#timer)
-* **processData[RI]:** [PixyProcess](#pixyprocess)
-* **pulse [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **readStabilizerSendThrust [RI]:** [socketClient](#socketclient)
-* **takeoff [RI]:** [cClient](#cclient)
 
 ### PixyProcess
 
