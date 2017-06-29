@@ -57,3 +57,6 @@ With six degrees of freedom (three rotational and three translational) and only 
 
  During planar maneuver, it is necessaty to keep height and yaw of crazyflie at certain value. for feedback control, hight and yaw data are available by using crazyflie z-ranger sensor and IMU data. As it is shown in the figure, PID is implemented on-board as altitude controller that send the coorosponding thrust required to maintain the height of the drone. Thus, desired altitude of drone is sent as an input to the altitude controller from ground. The same strategy is also applied for yaw controller from ground station that generate the reference input for  on-booard rate controller as an yaw rate. The yaw controller are designed as cascaded controller that produces the required torque as an input to control mixer. The output of control mixer is the motors PWM of the crazyflie.  
 
+#### x-y Position controller
+
+
