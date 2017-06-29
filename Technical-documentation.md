@@ -28,8 +28,6 @@ Since our prototype is based on Linux, we chose USB as an interface to talk to P
 
 In order to obtain the coordinates of the drones, we use both the Z-ranger and the Pixy camera. The Z-ranger gives height information that the built-in firmware of the Crazyflies can understand and act upon it. However, the remaining two spatial coordinates are more complex to obtain. Since there is no built-in solution for that task, we implemented our own [solution](Position-detection) using the Pixy camera.
 
-small intro and link
-
 ## Drone firmware
 
 In electronic systems and computing, firmware is a type of software that provides control, monitoring and data manipulation of engineered products and systems. Typical examples of devices containing firmware are embedded systems, computers, and mobile phones. The firmware contained in these devices provides the low-level control program for the device. Bitcraze crazyflie comes with its own firmware, Crazyflie 2.0. [Read more.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Drone-firmware)
