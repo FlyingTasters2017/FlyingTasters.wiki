@@ -17,7 +17,7 @@ If your are running FlyingTasters on a Linux machine you can go [directly](#Conf
 
 * Install the [Zadig Crazyradio Windows USB driver](https://wiki.bitcraze.io/doc:crazyradio:install_windows_zadig) and follow the steps.
 * Plug the dongle into the PC.
-* Instruct your virtual machine to recognize the USB dongle.
+* Instruct your virtual machine to recognize the USB dongle. To do so, select Devices -> USB -> Bitcraze Crazyradio PA USB Dongle [0053] from the Menu Bar.
 
 ### Final steps on Linux
 
