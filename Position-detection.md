@@ -9,7 +9,7 @@ The focus of the camera can be adjusted by rotating the tip of the camera (focus
 
 **TODO** Intro to subject
 
-## COORDINATE SYSTEM DEFINITION AND THE FIELD OF VIEW OF CAMERA
+## Coordinate system and camera FOV
 
 The camera is placed on top of the demo field and it works as a top camera to detect the color tags. The color tags are placed on top of the agents. To be able to have a correct world model, the definition of appropriate coordinate system is critical. To do this, the compatible orientation between the field of view (FOV) of the camera and the world coordinate system should be known.
 
