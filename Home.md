@@ -10,8 +10,6 @@ This wiki is the main source to documentation for developers working with (or co
 | [About](About) | [Setup guide](Setup-guide) | [Prototypes](Prototypes) | [Technical documentation](Technical-documentation) |
 | Introducing FlyingTasters, why we built it and its purpose | A step-by-step guide to running FlyingTasters | A description of the prototypes inside the repository of FlyingTasters | Detailed documentation on FlyingTasters and its components |
 
-## LICENSE
+# LICENSE
 
-Licensed under the GNU GENERAL PUBLIC LICENSE, Version 3; you may not use this file except in compliance with the License. You may obtain a copy of the License at:
-
-<https://www.gnu.org/licenses/licenses.html>
+Licensed under the NU GENERAL PUBLIC LICENSE, Version 3; you may not use this file except in compliance with the License. You may obtain a copy of the License [here](https://www.gnu.org/licenses/licenses.html).
