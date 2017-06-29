@@ -21,7 +21,11 @@ ESA’s focus for formation flying technology is TASTE which is a process suppor
 The following figure reflects our prototype with main components. 
 ![deployment view](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/deployment%20view.jpg)
 
-As can be seen in Fig. 2, we use middleware libraries and socket server that provide infrastructure for the development. libpixyusb libraries are used in order to access the Pixy camera and its functionality from the code developed in TASTE and it provides (API) for communicating with Pixy over USB. 
+As can be seen in Fig. 2 in our prototype there are some middleware libraries and a Socket Server that provide infrastructure for the development.  
+
+Pixy camera serves as a mission sensor in our prototype and libpixyusb libraries are used in order to access the Pixy camera and its functionality from the code developed in TASTE and it provides API for communicating with Pixy over USB. 
+
+The PythonSocketServer is built to communicate with and control a Crazyflie quadcopter.
 
 ## Resulting architecture
 
