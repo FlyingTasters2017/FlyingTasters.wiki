@@ -9,7 +9,7 @@ Setting up a FlyingTasters instance is a X step process.
 *** 
 
 ## **Training the pixicam**
-This part explained in the [position detection part](Position-Detection#object-teaching-and-configuring-the-camera)
+The detailed tutorial for the teaching of the camera is available online [here](https://youtu.be/7znEmgYZXL0).The more information related on the training of the camera is presented more in the [position detection part](Position-Detection#object-teaching-and-configuring-the-camera)
 
 ## **Configuring the radio dongle**
 
