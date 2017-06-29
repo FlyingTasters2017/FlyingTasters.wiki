@@ -26,7 +26,7 @@ The following figure reflects our prototype with main components
 Description of the architecture, reasoning on how its elements satisfy nonfunctional aspects
 The following figure shows a function-oriented architecture of the prototype modeled with a graphical tool included in TASTE. The prototype design includes the following functions: 
 
-![The Architecture diagram](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/FlyingTasters/images/SA_sharedWM.PNG)
+![The Architecture diagram ](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/FlyingTasters/images/SA_sharedWM.PNG)
 
 * Supervisors (green boxes) 
 * Sensors (pink boxes)  
