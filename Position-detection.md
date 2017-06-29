@@ -13,31 +13,26 @@ The camera is placed on top of the demo field and it works as a top camera to de
 
 ![Definition of the world coordinate axis with respect to the FOV of the camera](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/figure1.png)
 
-The detected image by the camera is a rectangle with an aspect ratio of 16:10 and the resolution of the image (after image processing) is 320x200 pixels 
+In the figure, the FOV angle definitions of the camera is shown.The detected image by the camera is a rectangle with an aspect ratio of 16:10 and the resolution of the image (after image processing) is 320x200 pixels 
 The projection of the geometric center of the image frame is assigned to be as the origin of the world coordinate system. The world coordinate defined in a way that the horizontal x-axis will be parallel to the wide side of the image frame, the positive direction of the z-axis is aligned with the height measurement of the agents, and the narrow side of the image is aligned parallel to the y-axis.
 
 
 ## Obtaining real world coordinates
 
-After the teaching of the objects to be detected, whenever an adequate size of blob is detected, the camera system recognizes it as a rectangle and send a data array. The format of this array is [id number, x, y, width, height]. The id number is the identity number of the defined colour, x and y are the position of the centre of the detected rectangle. 
+After the teaching of the objects to be detected, whenever an adequate size of blob is detected, the camera system recognizes it as a rectangle and send a data array. The format of this array is [id number, x, y, width, height]. The id number is the identification number of the defined colour, x and y are the position of the centre of the detected rectangle. 
+The corresponding coordinate on the detected image frame is given in the following figure. Note that the origin of the frame coordinates is the top left corner of the image. Here, the unit is pixel. The central position of the detected blob is sent and it always provides positive numbers. Note that the image size is 320x200; therefore 0<x<320 and 0<y<200.
+ 
+The origin of the world coordinate system is assigned to be as the centre of the image frame, therefore a transformation is required. If the distortions are assumed to be corrected in the camera firmware, then the transformation can be achieved using the following equation. Note that, the rotation of the agent is not taken into account, because the top camera always gives a rectangle independent from the orientation of the detected object. 
 
-The corresponding coordinate on the detected image frame is given in Figure 3. Note that the origin of the frame coordinates is the top left corner of the image. Here the unit is pixel. The central position of the detected blob is sent and it always provides positive numbers. Note that the image size is 320x200; therefore 0<x<320 and 0<y<200. 
-The origin of the world coordinate system is assigned to be as the centre of the image frame, therefore a transformation is required. If the distortions are assumed to be corrected in the camera firmware, then the transformation can be achieved using the following equation. 
+![Object recognition parameters and pixel measurements and transformation formula](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/figure2.png)
 
-Note that, the rotation of the agent is not taken into account, because the top camera always gives a rectangle independent from the orientation of the detected object. 
+Following the obtaining the corresponding pixel coordinates of the detected object, the next step is the transformation of the pixel coordinate values to the real world dimensions.
 
-**TODO** Picture
-
-The next step after getting corresponding pixel coordinates of the detected object is the transformation of the pixel coordinate values to the real world dimensions.
-
-In camera properties, the FOV angle of the camera is given as 47° for narrow side. Using this information and the schematic given in Figure 3, the conversion factor between the real world distance and detected pixels can be obtained. 
-In this figure, a and b shows the real distance in metres. Using trigonometry, since the height of the camera is fixed (h_cam), one can obtain the size of the corresponding real world distance, b as follows:
-
-**TODO** Formula
+In camera properties, the FOV angle of the camera is given as 47° for narrow side. Using this information and the schematic given in the next figure, the conversion factor between the real world distance and detected pixels can be obtained. In this figure, a and b shows the real distance in metres. Using trigonometry, since the height of the camera is fixed (h_cam), one can obtain the size of the corresponding real world distance, b as follows:
 
 Here, the real world distance b is obtained and it corresponds to 200 pixels, because the resolution of the image provided by the camera is 320x200. Since h_cam=1.8 m, corresponding conversion factor between per pixel to real distance is obtained and shown as ppg (per pixel on the ground)
 
-**TODO** Formula
+![formula](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/figure3.png)
 
 This means per detected pixel coordinate on the ground surface of the demo field corresponds to 7.8 mm distance in real world.
 
