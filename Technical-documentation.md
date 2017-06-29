@@ -12,9 +12,9 @@ brief description of the final architecture
 
 The Crazyflie firmware supports multiple drone communication with one radio dongle. The first step of the communication is to set each drone to have a unique URI link. Using the default address that was set it was possible to send commands and also receive log data from multiple drones. The addresses in this radio chip are a bit like MAC addresses, they discriminate packets on the same channel. [Read more.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Drone-Communication)
 
-## Camera communication
+## Positioning system
 
-[Pixy CMU cam 5](http://www.cmucam.org/projects/cmucam5) is selected among other [suggestions of positioning systems](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Positioning-System).  
+[Pixy CMU cam 5](http://www.cmucam.org/projects/cmucam5) was selected among other [possible positioning systems](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Positioning-System).  
 
 Pixy has three separate methods of communication:
 * Serial: this includes SPI, I2C and UART interfaces. The serial interfaces all use a simplified protocol with a small code and memory footprint. The code is simple to port to different microcontrollers. This is the method that is used for communication with Arduino. Using the serial protocol, Pixy sends complete information about what it detects, and it accepts simple commands for setting the pan/tilt servos, etc.
