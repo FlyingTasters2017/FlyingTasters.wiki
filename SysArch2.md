@@ -16,9 +16,9 @@ AS_Supervisor fulfils the function of handling incoming data from the agent/dron
 
 ### ASD_Processing
 
-tbw
+This function is where the incoming agent/drone data is processed and normalised so later the system can produce better results.
 
-* **process_ASD [PI]:** tbw
+* **process_ASD [PI]:** Takes care of normalising the data provided by the **Socket_Client**.
 
 ### ASD_Storage 
 
@@ -57,7 +57,7 @@ tbw
 
 ### Houston
 
-Houston plays the role of an agent/drone communication center. Its task is to work as an interface that allows the communication between the drone and the system.
+Houston plays the role of an agent/drone communication centre. Its task is to work as an interface that allows the communication between the drone and the system.
 
 * **put_drone_data [PI]:** This function is used by the **Drone_Dummy** as recipient of incoming drone data. This data is forwarded through the interface **put_raw_ASD**.
 * **control_agents [PI]:** This function is used by the **System_Supervisor** as recipient of outgoing drone commands. This data is forwarded through the interface **send_control_data**.
@@ -88,16 +88,16 @@ MS_Supervisor fulfils the function of handling incoming data from the camera int
 
 ### MSD_Processing
 
-tbw
+This function is where the incoming camera (mission sensor) data is processed and normalised so later the system can produce better results.
 
-* **process_MSD [PI]:** tbw
+* **process_MSD [PI]:** Takes care of normalising the data provided by the **MS_communication**.
 
 ### MSD_Storage
 
 MSD_Storage works as a storage where incoming data from the camera is kept until the **System_Supervisor** needs it.
 
-* **get_MSD_storage [PI]:** Provides processed agent data to the **System_Supervisor**.
-* **store_MSD [PI]:** Used for taking processed agent data from the **AS_Supervisor**.
+* **get_MSD_storage [PI]:** Provides processed camera data to the **System_Supervisor**.
+* **store_MSD [PI]:** Used for taking processed camera data from the **MS_Supervisor**.
 
 ### System_Supervisor
 
@@ -105,7 +105,9 @@ System_Supervisor handles the process of generating new commands for the drone o
 
 * **clock [PI]:** Determines the internal command generation cycle.
 * **check_mission_safety [RI]:** [Mission_Safety](#Mission_Safety).
+* **calculate_control_input [RI]:**
 * **control_agents [RI]:** [Houston](#Houston).
+* **choose_trajectory [RI]:**
 * **get_ASD_storage [RI]:** [ASD_Storage](#ASD_Storage).
 * **get_MSD_storage [RI]:** [MSD_Storage](#MSD_Storage).
 * **process_world_data [RI]:** [World_Model](#World_Model).
