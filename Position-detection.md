@@ -17,7 +17,7 @@ In the figure, the FOV angle definitions of the camera is shown.The detected ima
 The projection of the geometric center of the image frame is assigned to be as the origin of the world coordinate system. The world coordinate defined in a way that the horizontal x-axis will be parallel to the wide side of the image frame, the positive direction of the z-axis is aligned with the height measurement of the agents, and the narrow side of the image is aligned parallel to the y-axis.
 
 
-## Obtaining real world coordinates
+## Obtaining the real world coordinates
 
 After the teaching of the objects to be detected, whenever an adequate size of blob is detected, the camera system recognizes it as a rectangle and send a data array. The format of this array is [id number, x, y, width, height]. The id number is the identification number of the defined colour, x and y are the position of the centre of the detected rectangle. 
 The corresponding coordinate on the detected image frame is given in the following figure. Note that the origin of the frame coordinates is the top left corner of the image. Here, the unit is pixel. The central position of the detected blob is sent and it always provides positive numbers. Note that the image size is 320x200; therefore 0<x<320 and 0<y<200.
