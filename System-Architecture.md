@@ -23,7 +23,7 @@ TASTE tool allows specifying the system deployment, by mapping the functions tha
 
 ![deployment view](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/deployment%20view.jpg)
 
-As can be seen in the figure there are some middleware libraries and PythonSocketServer that provide infrastructure for the development in our prototype.  
+As can be seen in the figure there are some middleware libraries and PythonSocketServer, they provide infrastructure for the development in our prototype.  
 
 Pixy camera serves as a mission sensor and libpixyusb libraries are used in order to access the camera and these libraries provide API for communicating with Pixy over USB. 
 
