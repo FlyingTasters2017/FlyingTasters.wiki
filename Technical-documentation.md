@@ -39,7 +39,7 @@ description on how the Safety measures were designed,
 ## Trajectory generation
 
 The basic idea of the trajectory generation is to provide the reference points to the controller from predefined data points every loop. Additionally, by counting the running time, the moment to update the next point can be controlled.
-![](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.html#R7VfbcpswEP0aHtPhbuexdu32oZnJjDvT9FGGNagRLBXCxv36CrSACXEm6S2eaXlBe3ZXlz17hG15y6x%2BL1mR3mAMwnLtuLa8d5brOr4b6leDHA0yn7sGSCSPKWgANvw7EGgTWvEYylGgQhSKF2MwwjyHSI0wJiUexmE7FONVC5bABNhETEzRzzxWKZ0isAf8A%2FAk7VZ2bPJsWXSfSKxyWs9yvV37GHfGurkovkxZjIcTyFtZ3lIiKjPK6iWIprZd2Uze%2Boy337eEXD0nIdiG2yiydzPfBeY54VVA%2B1LHrhYQ69KQiVKlmGDOxGpAF%2B15oZnR1laqMqGHjh5CzdXdyfhLE%2FImaKxcyeMdZbSG8bmN8ysodaSmYJVCDQ0Lf0QsaMpSSbyHJQqU7VY9u316T0ddE2uO1ZzlbKUIKrGSEZwpD7WxYjIBdSbG73nU%2BgDMQJ9O50gQTPH9eH1GjZr0cQNZekB8PZM72tyeiQq69guF3uZih%2FqQp6yG3yrsHFdlW%2Bq3OsAJinpw6lHSvG8lxLDjuabYtW%2BR56rULpZpHhb5tixMqDApa7OWyZw009AqDSmHlCvYFKwt90FfJeP26cXxErK95lRciJPIdftoPJEs5prvzpdjDv0u9yAV1E93x5RVSpiTnum%2Bc0KyD8Pt4XSaT09uji7ut%2FZB%2BLoanl24hr1L1rD3hzT8iWcg%2F6v2SdX29quodvZ3VHvBwvxV0VFq%2B4UaSPb9Byz7wXgKcxFQ1gMC%2B238HKf%2BRM03vH5Mh%2F%2BI4CaKs6eKu35EcNcvF5w2h5%2FRhsvhv4q3%2BgE%3D)
+![](https://drive.google.com/open?id=0B7vS6sjUaOiWOVVPRFVTbXVKdWs)
 * The example of generating trajectory for single drone can be found in [Taste socket control4](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Taste-socket-control4)
 * The example of generation trajectory for three drones can be found in [Taste socket control final](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Taste-socket-control-final)
 
