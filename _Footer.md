@@ -1,1 +1,1 @@
-![TU/e & ESA](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/footer2.png)
+![TU/e & ESA](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/footer3.png)
