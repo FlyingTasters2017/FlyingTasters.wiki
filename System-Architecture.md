@@ -26,7 +26,7 @@ The following figure reflects our prototype with main components
 Description of the architecture, reasoning on how its elements satisfy nonfunctional aspects
 The following figure shows a function-oriented architecture of the prototype modeled with a graphical tool included in TASTE. The prototype design includes the following functions: 
 
-![The Architecture diagram](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/SA_storages.PNG)
+![The Architecture diagram](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/FlyingTasters/images/SA_sharedWM.PNG)
 
 * Supervisors (green boxes) 
 * Sensors (pink boxes)  
@@ -40,6 +40,10 @@ Through sensors on the quadcopters and Pixy camera in the test area, we get info
 Mission Safety takes all information from the world and determines whether the system behavior is still safe. Inside mission safety, there are several safety checks which can happen during the mission flight. For instance, let’s say one safety requirement is that the drones need to be at least 25cm away from the borders of the test environment. If this requirement is violated, safety actions can be passed to the output ‘safety interrupts’. These actions are handled by the System Supervisor and determine the system reactions during the emergency cases.
 
 The architect components must enable and efficient performance in system-wide communication and coordination among drones.   
+
+One of the most differentiating aspects of our approach in our opinion is the concurrency management and flexible deployment of the application. By means of the orthogonal regions, it is possible to define potential internal concurrency in the components. The transformation that generates the deployment model handles all the distribution complexity to application developers. The deployment view allows distributing the execution of the orthogonal regions in
+different threads. This allows grouping the activities performed by different blocks according to their timing requirements since regions of different blocks can be assigned to the same thread. The toolchain hides all the complexity of creating and managing processes and threads, as well as their synchronization and communications
+mechanisms, but at the same time allows developers to define their number, the activities that they should execute and their periods of execution.
 
 
 ## Evolution of the design
