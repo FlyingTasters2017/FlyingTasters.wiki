@@ -1,8 +1,9 @@
+## Object Detection and Parameter Tuning
 The Pixy camera has a built-in firmware with image processing capability in it. Thanks to this software this device can be tuned to detect color tags up to 7 different colors. 
 
-The setting of the camera color detection parameters, directly affects the performance of the position detection and resultant performance of the control system. Therefore, the tuning of the color detection parameters is crucial.
+The setting of the camera color detection parameters directly affects the performance of the position detection and resultant performance of the control system. Therefore, the tuning of the color detection parameters is crucial.
 
-The camera has its own open source software called as PixyMon. These software is used for tuning the camera parameters. This process is called “training of the camera” or “teaching of the object to camera”. The values of the parameters are sensitive to background and light conditions and tuning should be confirmed via tests. Therefore it is a trial and error process. 
+The camera has its own open source software called as PixyMon. These software is used for tuning the camera parameters. This process is called “training of the camera” or “teaching of the object to camera”. The values of the parameters are sensitive to background and light conditions and tuning should be confirmed via tests. Therefore it is a trial and error process. The detailed tutorial for the teaching of the camera is available online [here](https://youtu.be/7znEmgYZXL0)
 
 The focus of the camera can be adjusted by rotating the tip of the camera (focusing the camera affects the detection quality). 
 
