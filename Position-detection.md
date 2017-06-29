@@ -7,7 +7,7 @@ The camera has its own open source software called as PixyMon. These software is
 The focus of the camera can be adjusted by rotating the tip of the camera (focusing the camera affects the detection quality). 
 
 
-**TODO** Intro to subject
+**TODO** Intro to sub topics
 
 ## Coordinate system and camera FOV
 
@@ -19,9 +19,38 @@ The detected image by the camera is a rectangle with an aspect ratio of 16:10 an
 The projection of the geometric center of the image frame is assigned to be as the origin of the world coordinate system. The world coordinate defined in a way that the horizontal x-axis will be parallel to the wide side of the image frame, the positive direction of the z-axis is aligned with the height measurement of the agents, and the narrow side of the image is aligned parallel to the y-axis.
 
 
+## Obtaining real world coordinates
 
+After the teaching of the objects to be detected, whenever an adequate size of blob is detected, the camera system recognizes it as a rectangle and send a data array. The format of this array is [id number, x, y, width, height]. The id number is the identity number of the defined colour, x and y are the position of the centre of the detected rectangle. 
 
-**TODO** Intro to subject
+The corresponding coordinate on the detected image frame is given in Figure 3. Note that the origin of the frame coordinates is the top left corner of the image. Here the unit is pixel. The central position of the detected blob is sent and it always provides positive numbers. Note that the image size is 320x200; therefore 0<x<320 and 0<y<200. 
+The origin of the world coordinate system is assigned to be as the centre of the image frame, therefore a transformation is required. If the distortions are assumed to be corrected in the camera firmware, then the transformation can be achieved using the following equation. 
+
+Note that, the rotation of the agent is not taken into account, because the top camera always gives a rectangle independent from the orientation of the detected object. 
+
+**TODO** Picture
+
+The next step after getting corresponding pixel coordinates of the detected object is the transformation of the pixel coordinate values to the real world dimensions.
+
+In camera properties, the FOV angle of the camera is given as 47° for narrow side. Using this information and the schematic given in Figure 3, the conversion factor between the real world distance and detected pixels can be obtained. 
+In this figure, a and b shows the real distance in metres. Using trigonometry, since the height of the camera is fixed (h_cam), one can obtain the size of the corresponding real world distance, b as follows:
+
+**TODO** Formula
+
+Here, the real world distance b is obtained and it corresponds to 200 pixels, because the resolution of the image provided by the camera is 320x200. Since h_cam=1.8 m, corresponding conversion factor between per pixel to real distance is obtained and shown as ppg (per pixel on the ground)
+
+**TODO** Formula
+
+This means per detected pixel coordinate on the ground surface of the demo field corresponds to 7.8 mm distance in real world.
+
+**TODO** Picture
+
+The agents will be above the ground and their height is known (measured by the laser sensor). Neglecting the distortions, the corresponding conversion factor from pixels to real world distance on the agent can be calculated using triangle similarity between the ground and agent levels.
+
+**TODO** Formula
+
+The multiplication of this coefficient with the previously obtained x_pix^new and y_pix^new values, yields the real world detected position of the objects.
+
 
 
 
