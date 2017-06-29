@@ -39,7 +39,7 @@ This means per detected pixel coordinate on the ground surface of the demo field
 
 The agents will be above the ground and their height is known (measured by the laser sensor). Neglecting the distortions, the corresponding conversion factor from pixels to real world distance on the agent can be calculated using triangle similarity between the ground and agent levels.
 
-
+![formula](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/figure5.png)
 
 The multiplication of this coefficient with the previously obtained x_pix^new and y_pix^new values, yields the real world detected position of the objects.
 
