@@ -29,7 +29,7 @@ Pixy camera serves as a mission sensor and libpixyusb libraries are used in orde
 
 The PythonSocketServer is intended to be used to communicate with and control a Crazyflie quadcopter and it is the bridge between TASTE and BitCraze crazyflie library. The main thread of the program creates a socket connection with TASTE, listens to incoming messages and sends IMU data from each quadcopter. When it receives command messages from TASTE, it directs the Telecommands(TC) to its respective Crazyflie.
 
-## Resulting Architecture
+## Resulting TASTE Architecture
 
 The following figure shows a function-oriented architecture of the prototype modeled with a graphical tool included in TASTE. The prototype design includes the following functions: 
 
