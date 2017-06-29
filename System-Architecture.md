@@ -18,9 +18,10 @@ ESA’s focus for formation flying technology is TASTE which is a process suppor
 * Scalability of the solution
 
 ## System Overview
-The following figure reflects our prototype with main components 
-
+The following figure reflects our prototype with main components. 
 ![deployment view](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/deployment%20view.jpg)
+
+As can be seen in Fig. 2, we use middleware libraries that provide infrastructure for the development. libpixyusb libraries are used in order to access the Pixy camera and its functionality from the code developed in TASTE and it provides (API) for communicating with Pixy over USB. 
 
 ## Resulting architecture
 
