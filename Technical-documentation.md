@@ -5,7 +5,7 @@ The technical documentation reflects the design decisions made during the develo
 In order to prevent confusion about certain terms, you can check the [**Glossary**](Glossary) with the most used terms in the FlyingTasters project. Also, find the list of the most relevant [**Acronyms**](acronyms).
 
 ## [System Architecture](System-Architecture)
-We decompose the prototype into software and hardware aspects. in the architecture diagrams, we specify what the prototype is made of in terms of functional blocks, what is the precise interface of each block, and in what implementation language or modeling tool the function shall be developed.
+We decompose the prototype into software and hardware aspects. In the architecture diagrams, we specify what the prototype is made of in terms of functional blocks, what is the precise interface of each block, and in what implementation language or modeling tool the function shall be developed.
 
 ## Drone communication
 
