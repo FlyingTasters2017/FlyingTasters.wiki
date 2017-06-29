@@ -1,6 +1,6 @@
 Setting up a FlyingTasters instance is a X step process.
 * Index
-* [Configuring the Pixy camera](#Position-Detection)
+* [Configuring the Pixy camera](#Configuring-the-Pixy-camera)
 * [Configuring the radio dongle](#configuring-the-radio-dongle)
 * [Configuring the JLink](#configuring-the-jlink)
 
