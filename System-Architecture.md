@@ -23,9 +23,9 @@ The following figure reflects our prototype with main components.
 
 As can be seen in Fig. 2 in our prototype there are some middleware libraries and a Socket Server that provide infrastructure for the development.  
 
-Pixy camera serves as a mission sensor in our prototype and libpixyusb libraries are used in order to access the Pixy camera and its functionality from the code developed in TASTE and it provides API for communicating with Pixy over USB. 
+Pixy camera serves as a mission sensor and libpixyusb libraries are used in order to access the Pixy camera and its functionality from the code developed in TASTE and it provides API for communicating with Pixy over USB. 
 
-The PythonSocketServer is built to communicate with and control a Crazyflie quadcopter.
+The PythonSocketServer is intended to be used to communicate with and control a Crazyflie quadcopter and it is the bridge between TASTE and BitCraze crazyflie library. The main thread of the program creates a socket connection with TASTE, listens to incoming messages and sends IMU data from each Crazyflie. When it receives command messages from TASTE, it directs the Telecommands(TC) to its respective Crazyflie.
 
 ## Resulting architecture
 
