@@ -48,6 +48,7 @@ Mission Safety takes all information from the world and determines whether the s
 
 The architect components must enable and efficient performance in system-wide communication and coordination among drones.   
 One of the important aspects in our prototype is the concurrency management and flexible deployment of the blocks. We base our design on the idea of having three main concurrent processes: obtaining data from the drones, obtaining data from the mission sensors (camera) and producing commands to send to the drones. 
+
 The toolchain handles the complexity of creating and managing processes and threads, as well as their synchronization and communications mechanisms. This allows grouping the activities performed by different blocks according to their timing requirements since regions of different blocks can be assigned to the same thread and it allows possibilities to deploy the blocks whether in the PC or drone itself.
 
 ## Evolution of the design
