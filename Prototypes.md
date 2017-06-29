@@ -1,4 +1,4 @@
-Several existing prototypes, organized in these categories.blablabla We made our data types. To  understand TASTE tdatatypes go [here](datatypes)
+Several existing prototypes, organized in these categories. Beginning of the development we describe the system logical architecture and interfaces with ASN.1 and AADL. To understand TASTE datatypes go [here](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/ArchitectTeam/integration1_noClocks/DataView.asn) (datatypes)
 
 ## Architecture prototypes
 * [SysArch2](SysArch2) - Prototype to test interaction between components, using dummy data v2.
