@@ -50,65 +50,7 @@ The libraries you installed in above-mentioned steps need to be linked in TASTE.
 
 Link options will look like this: `linker-option:"-L /usr/local/lib/ -lpixyusb -lboost_system -lboost_chrono -lusb-1.0 -lboost_thread -lstdc++"`
 
-## **Configuring the JLink**
 
-Download the **J-Link Software and documentation pack for Linux, DEB Installer, 32-bit (v6.16a)** from [here](https://www.segger.com/downloads/jlink).
-
-* Open two terminal windows
-* Run in the first window the following command (to enable j-link) :
-
-`JLinkGDBServer -device STM32F405RG -if SWD`(Now GDB is now waiting for connection being established)
-* On the other window, to establish the gdb connection, go into the Taste application folder, and then run this:
-
-`arm-eabi-gdb binary/binaries/cortex_m_partition`
-
-
-Now, you have entered the gdb interface
-
-* First set the TCP/IP port with: 
-
-`tar extended-remote :2331`
-* Then load the firmware into the RAM memory (no flash here, just in RAM): 
-
-`load binary/binaries/cortex_m_partition`
-* Then reset the crazyflie :
-
-`monitor reset`
-* Optional : If you want to execute your firmware as is, with no debugging stuff, just run the “continue” command : 
-
-`c`
-
-### Debugging:
-
-In order to debug your code, and be able to script your debugging sessions, you have to be familiar with breakpoints. It is a convenient way of stopping your program on a specific functions or line, and print some info you want to print. And also see if your program reaches the line you are targeting.
-
-To set a break point, do the following:
-
-	b filename:line  
-
-Example : b foobar.c:42
-
-Now, if you continue (with “c” command), your program will break on the line you specified, if that line is actually reached.
-
-	With breakpoints, you can also set “commands”, which are used to not stop your program. Useful for scripts.
-To do so, first write this command:
-	commands breakpoint_number
-
-Example: commands 1
-
-Then you have to write several commands to setup the command:
-1/ silent
-2/ Optional: echo My_text
-3/ Optional: p My_Variable_Name
-4/ c
-5/ end
-
-This bunch of commands tells gdb to not display any garbage and useless messages, then print some text (for cosmetics), then print the variable you want. You can print several variables as well, just add other lines like item 3.
-Then important thing, you tell gdb to continue its execution. Like, if you put a breakpoint in a loop, it will not stop at first iteration but will carry on. Then final command (end) to tell gdb that you are done with your command.
-
-Trick: when gdb prints value which takes a full screen size, it will stop execution and ask you if you want to continue or not. To enable the continuation of the execution, you just have to set the following command :
-	set pagination off
-Then you are all set ! Just run continue “c” and you are done . 
 *** 
 ## **Configuring a mission.**
 *** 
