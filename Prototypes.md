@@ -15,7 +15,7 @@ Prototype for communication using the socket-client v4 integrated with the PixyC
 * [taste-socket control final](Taste-socket-control-final) Prototype for communication using the socket-client v4 integrated with the PixyCam.
 
 ## System Architecture prototypes
-* [SysArch](SysArch) - Prototype to test interaction between function blocks. The idea behind it was separation of concerns between three main processes that are expected to happen at the same time: data collection from the mission sensor (a camera), data collection from the agent (a drone) and the generation of new commands to send to the agent/drone.
+* [SysArch](SysArch) - Prototype to test interaction between function blocks. The idea behind it was the separation of concerns between three main processes that are expected to happen at the same time: data collection from the mission sensor (a camera), data collection from the agent (a drone) and the generation of new commands to send to the agent/drone.
 
 * [SysArch_SharedWM](SysArch_SharedWM) - Prototype to test the interaction between components and adding a shared World Model component. Instead of using two storage blocks, as seen in SysArch, it was decided that this storage is a function inside the World Model. Therefore, the World Model can be accessed by all supervisors to store and retrieve data.
 
