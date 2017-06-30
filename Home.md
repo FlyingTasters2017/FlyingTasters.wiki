@@ -8,4 +8,4 @@ This wiki is the main source to documentation for developers working with (or co
 |:-:|:-:|:-:|:-:|
 | ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/about200.png) | ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/drone200.png)| ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/prototype200.png) | ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/docs200.png) |
 | [About](About) | [Developer's manual](Developer's-manual)| [Prototypes](Prototypes) | [Technical documentation](Technical-documentation) |
-| Introducing FlyingTasters, why we built it and its purpose | A step-by-step guide to running FlyingTasters | A description of the prototypes inside the repository of FlyingTasters | Detailed documentation on FlyingTasters and its components |
+| Introducing FlyingTasters, why we built it and its purpose | A step-by-step guide for the developers who want to contribute to FlyingTasters project | A description of the prototypes inside the repository of FlyingTasters | Detailed documentation on FlyingTasters and its components |
