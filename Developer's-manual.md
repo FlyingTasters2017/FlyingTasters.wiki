@@ -4,8 +4,6 @@ Setting up a FlyingTasters instance is a X step process.
 * [Configuring the radio dongle](#configuring-the-radio-dongle)
 
 
-## **something**
-
 *** 
 
 ## **Training the Pixy cam**
