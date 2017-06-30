@@ -17,7 +17,6 @@ During the process of prototyping, we were building and adjusting the system arc
 
 ## 2.  Tips & Advice 
 
-Data modeling with ASN.1, coding in C 
 
 
 
