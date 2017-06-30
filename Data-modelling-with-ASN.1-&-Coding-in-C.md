@@ -14,7 +14,7 @@ When functional modeling is completed, the modeling tools' code generators are i
 ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/structinC.png)
 
 A functional block in TASTE can be implemented with a code to access data types.  The contents of a variable of any data type may be directly manipulated. Here is how such structure may be received as a parameter, edited, and then passed to a function. 
-![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/dataAccess2.png)
+![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/dataAccess.png)
  
 ### 3. Possible challenge
 You could face a challenge when you want more than one record of the structure type, you have to create an array of structure like that:
