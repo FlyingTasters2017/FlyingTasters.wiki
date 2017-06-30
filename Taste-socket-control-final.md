@@ -7,61 +7,49 @@ This prototype demonstrates a formation flying scenario for up to 3 CrazyFlies. 
 
 ## Main functions
 
-### Pixycam
+### PixyCam
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
-* **printTime [RI]:** [Timer](#timer)
-* **processData[RI]:** [PixyProcess](#pixyprocess)
-* **pulse [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+
+
+* **pulse [PI]:** This is a cyclic timer. This is used to intialize the PixyCam function. Inside this, the function fetches all the detections made by camera 
 * **readStabilizerSendThrust [RI]:** [socketClient](#socketclient)
-* **takeoff [RI]:** [cClient](#cclient)
+
 
 ### controller
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **controlAction [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **controlAction [PI]:** 
 
 ### controller2
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **controlAction2 [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **controlAction2 [PI]:** 
 
 ### controller3
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
-* **controlAction3 [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
+* **controlAction3 [PI]:** 
 
 
 ### PixyProcess
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
-* **getPosition [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-* **processData[PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **processData[PI]:** 
 
 ### socketClient
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **readStabilizerSendThrust [PI]:** 
+* **processData[RI]:** [PixyProcess](#pixyprocess)
 
 * **controlAction [RI]:** [controller](#controller)
 * **controlAction2 [RI]:** [controller2](#controller2)
 * **controlAction3 [RI]:** [controller3](#controller3)
 * **getPosition [RI]:** [PixyProcess](#pixyprocess)
 * **getReference [RI]:** [trajectoryGen](#trajectorygen)
-* **readStabilizerSendThrust [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+
 
 It has a similar functions to other prototypes of socketClient: [A](link-to-A), [B](link-to-B).
 
-### Timer
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
-
-* **printTime [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
 ### trajectoryGen
 
