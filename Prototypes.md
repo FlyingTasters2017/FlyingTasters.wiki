@@ -3,7 +3,7 @@ Several existing prototypes, organized in these categories. Beginning of the dev
 
 
 ## Drone communication prototypes
-* [PythonSocketServer](Python-Socket-Server) - Python server to carry communication with the radio dongle.
+* [PythonSocketServer](Python-Socket-Server) -  A Python (version 3) based socket server to carry communication with crazyflies using a radio dongle.
 
 ## Camera communication prototypes
 * [pixyData](pixy-data) - Prototype for accessing the PixyCam.
