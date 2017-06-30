@@ -14,7 +14,15 @@ When functional modeling is completed, the modeling tools' code generators are i
 ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/structinC.png)
 
 A functional block in TASTE can be implemented with a code to access data types.  The contents of a variable of any data type may be directly manipulated. Here is how such structure may be received as a parameter, edited, and then passed to a function. 
-![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/dataAccess.png)
+`void myFunction(const asn1SccMultipleAgents *IN_agent_data,
+                asn1SccMultipleAgents *OUT_proccessed_agent_data)
+{
+      
+      (*OUT_proccessed_agent_data).currentPosition.x = (*IN_agent_data).currentPosition.x + 10;
+      (*OUT_proccessed_agent_data).currentPosition.x = (*IN_agent_data).currentPosition.y + 10;
+      (*OUT_proccessed_agent_data).currentPosition.x= (*IN_agent_data).currentPosition.z + 10;
+}
+`
  
 ### 3. Possible challenge
 You could face a challenge when you want more than one record of the structure type, you have to create an array of structure like that:
@@ -28,4 +36,4 @@ Suppose, you needed to figure out how to assign the value to dimensions of the p
  
 From these files, you can see the ways to access the data types which are declared in ANS.1 during the C implementation. According to this experiment, you could assign values to the array of the agents like that:
 
-![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/dataAccess2.png)
+
