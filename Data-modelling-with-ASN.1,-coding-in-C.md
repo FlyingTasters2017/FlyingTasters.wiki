@@ -1,6 +1,6 @@
 Beginning of the development process we describe the system logical architecture and interfaces with ASN.1.  The ASN.1 compiler will generate a semantically equivalent representation of this data type in the implementation language chosen by the user. 
 
-##1. Data Modelling with ASN.1##
+## 1. Data Modelling with ASN.1
 To give a simple example, the following ASN.1 construct can be written to specify a message received from a sensor for the position of an agent. 
  
 The structure above indicates that the ``Position” has dimensions are named ``x", ``y", and ``z". Once a structure has been defined, it can be used any place as a data type can be used. Let’s consider a structure Agent defined below. To create it we use:
