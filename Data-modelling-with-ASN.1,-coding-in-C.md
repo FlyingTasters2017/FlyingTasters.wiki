@@ -1,4 +1,4 @@
-Beginning of the development process we describe the system logical architecture and interfaces with ASN.1.  The ASN.1 compiler will generate a semantically equivalent representation of this data type in the implementation language chosen by the user. 
+We describe the system logical architecture and interfaces with ASN.1.  The ASN.1 compiler will generate a semantically equivalent representation of this data type in the implementation language chosen by the user. 
 
 ### 1. Data Modelling with ASN.1
 To give a simple example, the following ASN.1 construct can be written to specify a message received from a sensor for the position of an agent. 
