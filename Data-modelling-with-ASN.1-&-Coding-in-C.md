@@ -9,7 +9,7 @@ The structure above indicates that the ``Position” has dimensions are named ``
 
 ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/Agent.png)
 
-### 2. Coding in C
+### 2. Implementing data types in C
 When functional modeling is completed, the modeling tools' code generators are invoked, and C code is generated. Modeling tools generate code in different ways, however – and even though the data structures of the generated code across different modeling tools are carrying semantically equivalent information, the actual code generated cannot interoperate as is:
 ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/structinC.png)
 
