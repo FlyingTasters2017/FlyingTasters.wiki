@@ -2,7 +2,7 @@ We describe the system logical architecture and interfaces with ASN.1. The ASN.1
 
 ### 1. Data Modelling with ASN.1
 To give a simple example, the following ASN.1 construct can be written to specify a message received from a sensor for the position of an agent. 
-![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/Position.png)
+`![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/Position.png)`
 
 The structure above indicates that the ``Position” has dimensions are named ``x", ``y", and ``z". Once a structure has been defined, it can be used any place as a data type can be used. Let’s consider a structure Agent defined below. To create it we use:
 
