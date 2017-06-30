@@ -19,7 +19,7 @@ A functional block in TASTE can be implemented with a code to access data types.
 ### 3. Possible challenge
 You could face a challenge when you want more than one record of the structure type, you have to create an array of structure like that:
 
-![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/MultipleAgent.png)
+![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/MultiAgent.png)
 
 Suppose, you needed to figure out how to assign the value to dimensions of the position for each drone in C function. You can find some header files which are created automatically in the binary.c/auto-src folder after the first built of the code generation.
 
