@@ -1,4 +1,4 @@
-SysArch is a prototype developed as proof of concept of the FlyingTasters system architecture. The idea behind it was separation of concerns between three main processes that are expected to happen at the same time: data collection from the mission sensor (a camera), data collection from the agent (a drone) and the generation of new commands to send to the agent/drone.
+**SysArch** is a prototype developed as proof of concept of the **FlyingTasters** system architecture. The idea behind it was separation of concerns between three main processes that are expected to happen at the same time: data collection from the mission sensor (a camera), data collection from the agent (a drone) and the generation of new commands to send to the agent/drone.
 
 The main objective of the prototype was to test how such concurrent tasks would interact. To achieve this, "dummy data" was used in all the involved interfaces.
 
