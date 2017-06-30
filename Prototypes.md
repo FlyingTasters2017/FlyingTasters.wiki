@@ -6,7 +6,7 @@ Several existing prototypes, organized in these categories. Beginning of the dev
 * [PythonSocketServer](Python-Socket-Server) -  A Python (version 3) based socket server to carry communication with crazyflies using a radio dongle.
 
 ## Camera communication prototypes
-* [pixyData](pixy-data) - Prototype for accessing the [pixy camera](http://www.cmucam.org/projects/cmucam5) data. 
+* [pixyData](pixy-data) - The first prototype for accessing the [pixy camera](http://www.cmucam.org/projects/cmucam5) data wihtin the ennvironment of TASTE. 
 
 ## Bottom-up approach prototypes
 * [taste-socket-control4](taste-socket-control4)
