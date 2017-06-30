@@ -3,7 +3,7 @@ Several existing prototypes, organized in these categories. Beginning of the dev
 ## Architecture prototypes
 * [SysArch2](SysArch2) - Prototype to test interaction between components, using dummy data v2.
 * [SysArch_SharedWM](SysArch_SharedWM) - Prototype to test interaction between components, using dummy data and adding a shared World Model component.
-* [Integrated Architecture](Integration) - Prototype of the integration
+* [Integrated Architecture](Integrated-architecture) - Prototype of the integration
 
 ## Drone communication prototypes
 * [PythonSocketServer](Python-Socket-Server) - Python server to carry communication with the radio dongle.
@@ -14,4 +14,4 @@ Several existing prototypes, organized in these categories. Beginning of the dev
 ## Bottom-up approach prototypes
 * [taste-socket-control4](taste-socket-control4)
 Prototype for communication using the socket-client v4 integrated with the PixyCam.
-* [taste-socket control final](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Taste-socket-control-final) Prototype for communication using the socket-client v4 integrated with the PixyCam.
+* [taste-socket control final](Taste-socket-control-final) Prototype for communication using the socket-client v4 integrated with the PixyCam.
