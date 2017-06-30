@@ -3,124 +3,123 @@ Explanation [issues](#issues)
 
 
 
-## Interface view
-![SysArch_sharedWM](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/SA_implemented.PNG)
+### [AS_Supervisor](#interface-view)
 
-## Main functions
+AS_Supervisor serves the same function described in the [SysArch](SysArch) prototype.
 
-### AS_Supervisor
-
-tbw
-
-* **put_raw_ASD [PI]:** tbw
-* **talk_with_ASSV [PI]:** tbw
+* **put_raw_ASD [PI]:** Used for taking incoming data from the drone.
+* **talk_with_ASSV [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
 * **store_ASD [RI]:** [World_Model](#world_model)
 * **process_ASD [RI]:** [ASD_Processing](#asd_processing)
 
-### ASD_Processing
+### [ASD_Processing](#interface-view)
+
+ASD_Processing serves the same function described in the [SysArch](SysArch) prototype.
+
+* **process_ASD [PI]:** Takes care of normalizing the data provided by the **Socket_Client**.
+
+### [Control_Data_Storage](#interface-view)
 
 tbw
 
-* **process_ASD [PI]:** tbw
+* **calc_control [RI]:** tbw
+* **calculate_control_input [PI]:** tbw Takes care of producing drone commands out of the Error calculated by the **Trajectory_Generator**. It would store its value until requested.
+* **put_control_data [RI]:** tbw
 
-### Control_Data_Storage
+### [Drone_Control](#interface-view)
 
-tbw
+Drone_Control serves a similar function to the one described in the [SysArch](SysArch) prototype. tbw
 
-* **calculate_control_input [PI]:** tbw
-* **put_control_data [RI]:** [Houston](#houston)
-* **calc_control [PI]:** [Drone_Control](#drone_control)
+* **calc_control [PI]:** Takes care of producing drone commands out of the Error calculated by the **Trajectory_Generator**. It would store its value until requested.
 
-### Drone_Control
-
-tbw
-
-* **calc_control [PI]:** tbw
-
-### Enable_Pass
+### [Enable_Pass](#interface-view)
 
 tbw
 
 * **enable_pixycam [PI]:** tbw
-* **enable_pixycam_pass [RI]:** [MS_Communication](#ms_communication)
+* **enable_pixycam_pass [RI]:** tbw
 
-### GUI
+### [GUI](#interface-view)
 
-tbw
+GUI serves the same function described in the [SysArch](SysArch) prototype.
 
 * **set_user_input [RI]:** [System_Supervisor](#system_supervisor)
 * **update_GUI [PI]:** tbw
 
-### Houston
+### [Houston](#interface-view)
 
-tbw
+Houston serves a similar function to the one described in the [SysArch](SysArch) prototype. tbw
 
-* **talk_with_Houston [PI]:** tbw
-* **put_control_data [PI]:** [Control_Data_Storage](#control_data_storage)
+* **talk_with_Houston [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
+* **get_control_data [RI]:** [Drone_Control](#drone_control)
 * **send_control_data [RI]:** [Socket_Client](#socket_client)
 * **store_control_data [RI]:** [World_Model](#world_model)
+* **comm_clock [PI]:** Determines the internal command sending cycle.
 
-### MS_Communication
+### [Mission_Safety](#interface-view)
 
-tbw
+Mission_Safety serves the same function described in the [SysArch](SysArch) prototype.
+
+* **check_mission_safety [PI]:** Returns safety events information out of the **world data** provided by the **System_Supervisor**.
+
+### [MS_communication](#interface-view)
+
+MS_communication serves a similar function to the one described in the [SysArch](SysArch) prototype. tbw
 
 * **enable_pixycam_pass [PI]:** tbw
 * **put_raw_MSD [RI]:** [MS_Supervisor](#ms_supervisor)
 
-### Mission_Safety
+### [MS_Supervisor](#interface-view)
 
-tbw
+MS_Supervisor serves a similar function to the one described in the [SysArch](SysArch) prototype. It handles the incoming data from the camera into the system. In this prototype, data is stored into the **World_Model** for later use. tbw
 
-* **check_mission_safety [PI]:** tbw
-
-### MS_Supervisor
-
-tbw
-
-* **put_raw_MSD [PI]:** tbw
-* **process_MSD [RI]:** [MSD_Processing](#msd_processing)
-* **talk_with_MSSV [PI]:** tbw
+* **enable_pixycam [RI]:** tbw
+* **put_raw_MSD [PI]:** Used for taking incoming data from the camera.
 * **store_MSD [RI]:** [MSD_Storage](#msd_storage)
-* **enable_pixycam [RI]:** [Enable_Pass](#enable_pass)
+* **talk_with_MSSV [PI]:** Used for changing the state of the MS_Supervisor to either waiting or running.
+* **process_MSD [RI]:** [MSD_Processing](#msd_processing)
 
+### [MSD_Processing](#interface-view)
 
-### MSD_Processing
+MSD_Processing serves the same function described in the [SysArch](SysArch) prototype.
 
-tbw
+* **process_MSD [PI]:** Takes care of normalizing the data provided by the **MS_communication**.
 
-* **process_MSD [PI]:** tbw
+### [Socket_Client](#interface-view)
 
-### Socket_Client
-
-tbw
+Socket_Client serves the same function described in the [SysArch](SysArch) prototype.
 
 * **send_control_data [PI]:** tbw
 * **put_raw_ASD [RI]:** [AS_Supervisor](#as_supervisor)
 
-### System_Supervisor
+### [System_Supervisor](#interface-view)
 
-tbw
+System_Supervisor serves a similar function to the one described in the [SysArch](SysArch) prototype. It handles the process of generating new commands for the drone out of the information obtained from both the drone and the camera. In this prototype, it takes the necessary **world data** using the interface **update_world_data** from the **World_Model**. This data serves on determining the "safety events" and the desired trajectory for the drone. Finally, it instructs the **Drone_Control** to generate a command.
 
-* **get_ASD_storage [RI]:** [ASD_Storage](#asd_storage)
-* **get_MSD_storage [RI]:** [MSD_Storage](#msd_storage)
-* **set_user_input [PI]:** tbw
+* **check_mission_safety [RI]:** [Mission_Safety](#mission_safety).
+* **talk_with_Houston [RI]** [Houston](#houston)
+* **talk_with_ASSV [RI]:** [AS_Supervisor](#as_supervisor)
+* **talk_with_MSSV [RI]:** [MS_Supervisor](#ms_supervisor)
+* **calculate_control_input [RI]** tbw
+* **choose_trajectory [RI]** [Trajectory_Generator](#trajectory_generator)
+* **update_world_data [RI]:** [World_Model](#world_model)
 * **update_GUI [RI]:** [GUI](#gui)
+* **set_user_input [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
 
-### Trajectory_Generator
+### [Trajectory_Generator](#interface-view)
 
-tbw
+Trajectory_Generator serves the same function described in the [SysArch](SysArch) prototype.
 
-* **choose_trajectory [PI]:** tbw
+* **choose_trajectory [PI]:** Takes care of producing Error information out of the **world data** and the **safety events** provided by the **System_Supervisor**.
 
-### World_Model
+### [World_Model](#interface-view)
 
-tbw
+World_Model serves the same function described in the [SysArch](SysArch) prototype. tbw similar function to the one described in the [SysArch](SysArch) prototype. However, in this prototype, it serves as well as a combination of the **ASD_Storage** and **MSD_Storage** functions. 
 
-* **store_MSD [PI]:** tbw
-* **store_ASD [PI]:** tbw
-* **store_control_data [PI]:** tbw
-* **update_world_data [PI]:** tbw
-
+* **store_MSD [PI]:** Used for taking processed agent data from the **AS_Supervisor**.
+* **store_ASD [PI]:** Used for taking processed camera data from the **MS_Supervisor**.
+* **store_control_data [PI]:** Used for taking the commands sent to the drone from the **Houston**.
+* **update_world_data [PI]:** Takes care of producing **world data** out of the stored drone and camera data previously provided by the **System_Supervisor**.
 ## Issues
 
 During testing on the native Debian machine, we encountered problems with cyclic interfaces. When we removed these interfaces from the supervisors, some interfaces needed to be switched. For instance, instead of the System Supervisor asking for world data at each clock cycle, this data is now provided whenever it is available. Another problem was implementing the controller in Simulink. When a function is written in Simulink, there can only be one interface towards this block. To overcome this problem, we added an extra block to pass the control data from the control block towards Houston. Next, we faced a problem with the Mission Sensor (MS) Supervisor towards the MS Communication block. Since this last block uses an infinite loop to retrieve data, the MS Supervisor was not able to switch states ones this function is called. Therefore we added an extra block to be called by the MS Supervisor. This block would then call the MS Communication. In this way, the new block would be stuck in the infinite loop while the MS Supervisor was able to fulfill his task correctly. The datatypes and functions in this architecture are set up to handle multiple drones. The architecture was tested on the drone. We were able to receive data and send control inputs. However, there were some timing issues between receiving and sending data. We received data at approximately 50 Hz while we could only send inputs once every couple of seconds. We saw lift off, but the control was not stable. We think this could have something to do with the communication between the supervisors.
