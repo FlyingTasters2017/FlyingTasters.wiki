@@ -1,7 +1,7 @@
 **SysArch_SharedWM** is an evolution on the [SysArch](SysArch) prototype. One of the main changes is the fusion of the **ASD_Storage** and **MSD_Storage** into a unified **World_Model**, this was done in order to reduce load on the **System_Supervisor**. Another modification is the addition of responsibilities to the **Houston**, this is due to the inclusion of the **Socket_Client** which is the new interface between the System and the drone.
 
 ## Interface view
-![SysArch_sharedWM](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/SysArch_sharedWM.JPG)
+![SysArch_sharedWM](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/SA_sharedWM.PNG)
 
 ## Main functions
 
