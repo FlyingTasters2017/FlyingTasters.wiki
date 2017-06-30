@@ -1,4 +1,4 @@
-SysArch2 is a prototype developed as proof of concept of the FlyingTasters system architecture
+SysArch is a prototype developed as proof of concept of the FlyingTasters system architecture
 
 ## Interface view
 ![dummy2](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/SA_storages.PNG)
@@ -16,9 +16,9 @@ AS_Supervisor fulfils the function of handling incoming data from the agent/dron
 
 ### [ASD_Processing](#interface-view)
 
-This function is where the incoming agent/drone data is processed and normalised so later the system can produce better results.
+This function is where the incoming agent/drone data is processed and normalized so later the system can produce better results.
 
-* **process_ASD [PI]:** Takes care of normalising the data provided by the **Socket_Client**.
+* **process_ASD [PI]:** Takes care of normalizing the data provided by the **Socket_Client**.
 
 ### [ASD_Storage](#interface-view) 
 
@@ -29,7 +29,7 @@ ASD_Storage works as a storage where incoming data from the drone is kept until 
 
 ### [Camera_Dummy](#interface-view) 
 
-This function emulates the assumed behaviour of a camera. It generates camera data at a specific rate determined by its internal clock. This flow of data triggers the refinement process where it is transformed into useful information for the system.
+This function emulates the assumed behavior of a camera. It generates camera data at a specific rate determined by its internal clock. This flow of data triggers the refinement process where it is transformed into useful information for the system.
 
 * **put_camera_data [RI]:** [MS_communication](#MS_communication)
 * **cam_clock [PI]:** Determines the internal data generation cycle.
@@ -42,7 +42,7 @@ This function is where the drone commands are generated before being sent to the
 
 ### [Drone_Dummy](#interface-view)
 
-This function emulates the assumed behaviour of a drone. It generates drone data at a specific rate determined by its internal clock. This flow of data triggers the refinement process where it is transformed into useful information for the system.
+This function emulates the assumed behavior of a drone. It generates drone data at a specific rate determined by its internal clock. This flow of data triggers the refinement process where it is transformed into useful information for the system.
 
 * **drone_clock [PI]:** Determines the internal data generation cycle.
 * **put_drone_data [RI]:** [Houston](#Houston)
@@ -57,7 +57,7 @@ tbw
 
 ### [Houston](#interface-view)
 
-Houston plays the role of an agent/drone communication centre. Its task is to work as an interface that allows the communication between the drone and the system.
+Houston plays the role of an agent/drone communication center. Its task is to work as an interface that allows the communication between the drone and the system.
 
 * **put_drone_data [PI]:** This function is used by the **Drone_Dummy** as recipient of incoming drone data. This data is forwarded through the interface **put_raw_ASD**.
 * **control_agents [PI]:** This function is used by the **System_Supervisor** as recipient of outgoing drone commands. This data is forwarded through the interface **send_control_data**.
