@@ -6,6 +6,7 @@ To give a simple example, the following ASN.1 construct can be written to specif
 ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/Position.png)
 
 The structure above indicates that the ``Position” has dimensions are named ``x", ``y", and ``z". Once a structure has been defined, it can be used any place as a data type can be used. Let’s consider a structure Agent defined below. To create it we use:
+![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/Agent.png)
 
 ### 2. Coding in C
 When functional modeling is completed, the modeling tools' code generators are invoked, and C code is generated. Modeling tools generate code in different ways, however – and even though the data structures of the generated code across different modeling tools are carrying semantically equivalent information, the actual code generated cannot interoperate as is:
