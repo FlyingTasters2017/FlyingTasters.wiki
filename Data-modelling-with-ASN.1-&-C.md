@@ -19,12 +19,8 @@ A functional block in TASTE can be implemented with a code to access data types.
 void myFunction(const asn1SccMultipleAgents *IN_agent_data, asn1SccMultipleAgents *OUT_proccessed_agent_data)
 {  
       (*OUT_proccessed_agent_data).currentPosition.x = (*IN_agent_data).currentPosition.x + 10;
-
       (*OUT_proccessed_agent_data).currentPosition.x = (*IN_agent_data).currentPosition.y + 10;    
-
-(*OUT_proccessed_agent_data).currentPosition.x= (*IN_agent_data).currentPosition.z + 10;
-
-}`
+(*OUT_proccessed_agent_data).currentPosition.x= (*IN_agent_data).currentPosition.z + 10;}`
 
 
  
