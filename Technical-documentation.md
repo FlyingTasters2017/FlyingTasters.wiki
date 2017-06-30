@@ -15,6 +15,7 @@ We decompose the prototype into software and hardware aspects. In the architectu
 * [Trajectory Tracking controller](#trajectory-tracking-controller)
 * [Safety measures](#safety-measures)
 * [Drone firmware](#drone-firmware)
+* [Working with data-types](#working-with-data-types)
 
 ### Drone communication
 
