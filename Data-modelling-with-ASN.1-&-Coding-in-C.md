@@ -23,6 +23,7 @@ You could face a challenge when you want more than one record of the structure t
 
 Suppose, you needed to figure out how to assign the value to dimensions of the position for each drone in C function. You can find some header files which are created automatically in the binary.c/auto-src folder after the first built of the code generation.
 
+
 ![](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/VM.png)
  
 From these files, you can see the ways to access the data types which are declared in ANS.1 during the C implementation. According to this experiment, you could assign values to the array of the agents like that:
