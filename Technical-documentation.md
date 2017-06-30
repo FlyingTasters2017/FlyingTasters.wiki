@@ -61,5 +61,10 @@ With six degrees of freedom (three rotational and three translational) and only 
 During planar maneuver, it is necessaty to keep height and yaw of crazyflie at certain value. for feedback control, hight and yaw data are available by using crazyflie z-ranger sensor and IMU data. As it is shown in the figure, PID is implemented on-board as altitude controller that send the coorosponding thrust required to maintain the height of the drone. Thus, desired altitude of drone is sent as an input to the altitude controller from ground. The same strategy is also applied for yaw controller from ground station that generate the reference input for  on-booard rate controller as an yaw rate. The yaw controller are designed as cascaded controller that produces the required torque as an input to control mixer. The output of control mixer is the motors PWM of the crazyflie.  
 
 ##### x-y Position controller
+Translational movement in x,y direction are coupled with pitch and roll movemment of crazyflie.In order to control
+the position of a quadrotor, its attitude need to be controlled. Hence, the control
+law is broken down into two parts, namely, the feedback attitude control loop (inner
+loop) and the feedback position control loop (outer loop) as it is shown in the figure.
 
+![Position control x-y block diagram](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/position%20control.png)
 
