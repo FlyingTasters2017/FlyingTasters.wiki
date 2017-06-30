@@ -3,7 +3,7 @@ This prototype demonstrates a formation flying scenario for up to 3 CrazyFlies. 
 
 ## Interface view
 
-![Interface view](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control-final.JPG)
+![Interface view](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/taste-socket-control-final.png)
 
 ## Main functions
 
