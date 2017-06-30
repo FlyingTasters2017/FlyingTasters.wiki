@@ -46,12 +46,12 @@ It has a similar functions to other prototypes of socketClient: [A](link-to-A), 
 
 ### Timer
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+Timer is the block to print out the real time in operating system. 
 
 * **printTime [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
 
 ### trajectoryGen
 
-blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+TrajectoryGen block calculates the points to make drones flying in predefined formation. 
 
-* **getReference [PI]:** blablablablablablablablablablablablablablablablablablablablablablablablablablablablablabla
+* **getReference [PI]:** 
