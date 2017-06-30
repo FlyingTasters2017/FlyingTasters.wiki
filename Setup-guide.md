@@ -51,16 +51,3 @@ The libraries you installed in above-mentioned steps need to be linked in TASTE.
 
 Link options will look like this: `linker-option:"-L /usr/local/lib/ -lpixyusb -lboost_system -lboost_chrono -lusb-1.0 -lboost_thread -lstdc++"`
 
-
-*** 
-## **Configuring a mission.**
-*** 
-## **Running the mission**
-.
-.
-.
-
-
-Once you have FlyingTasters running you can do more things.
-
-1. Adding new drones to FlyingTasters
