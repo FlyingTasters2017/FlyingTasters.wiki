@@ -15,9 +15,7 @@ When functional modeling is completed, the modeling tools' code generators are i
 
 A functional block in TASTE can be implemented with a code to access data types. The contents of a variable of any data type may be directly manipulated. Here is how such structure may be received as a parameter, edited, and then passed to a function.
 
-`````void myFunction(const asn1SccMultipleAgents *IN_agent_data, 
-		asn1SccMultipleAgents *OUT_proccessed_agent_data)
-{  
+`````void myFunction(const asn1SccMultipleAgents *IN_agent_data, asn1SccMultipleAgents *OUT_proccessed_agent_data){  
 (*OUT_proccessed_agent_data).currentPosition.x = (*IN_agent_data).currentPosition.x + 10;
 (*OUT_proccessed_agent_data).currentPosition.y = (*IN_agent_data).currentPosition.y + 10; 
 (*OUT_proccessed_agent_data).currentPosition.z= (*IN_agent_data).currentPosition.z + 10;
