@@ -20,8 +20,7 @@ A functional block in TASTE can be implemented with a code to access data types.
       (*OUT_proccessed_agent_data).currentPosition.x = (*IN_agent_data).currentPosition.x + 10;
       (*OUT_proccessed_agent_data).currentPosition.x = (*IN_agent_data).currentPosition.y + 10;
       (*OUT_proccessed_agent_data).currentPosition.x= (*IN_agent_data).currentPosition.z + 10;
-}
-
+}""
 
  
 ### 3. Possible challenge
