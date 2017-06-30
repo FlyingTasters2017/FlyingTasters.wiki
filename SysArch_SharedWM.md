@@ -5,7 +5,7 @@
 
 ## Main functions
 
-### AS_Supervisor
+### [AS_Supervisor](#interface-view)
 
 AS_Supervisor serves a similar function to the one described in the [SysArch](SysArch) prototype. The difference is that the interface **put_raw_asd** is triggered by the **Socket_Client** function this time. This data is processed through the interface **process_ASD** and then stored into the **World_Model** for later use.
 
@@ -14,40 +14,40 @@ AS_Supervisor serves a similar function to the one described in the [SysArch](Sy
 * **store_ASD [RI]:** [World_Model](#world_model)
 * **process_ASD [RI]:** [ASD_Processing](#asd_processing)
 
-### ASD_Processing
+### [ASD_Processing](#interface-view)
 
 ASD_Processing serves the same function described in the [SysArch](SysArch) prototype.
 
 * **process_ASD [PI]:** Takes care of normalizing the data provided by the **Socket_Client**.
 
-### Camera_Dummy
+### [Camera_Dummy](#interface-view)
 
 Camera_Dummy serves the same function described in the [SysArch](SysArch) prototype. It emulates the assumed behavior of a camera. 
 
 * **put_camera_data [RI]:** [MS_communication](#ms_communication)
 * **cam_clock [PI]:** Determines the internal data generation cycle.
 
-### Drone_Control
+### [Drone_Control](#interface-view)
 
 Drone_Control serves a similar function to the one described in the [SysArch](SysArch) prototype. The difference is that it generates commands when instructed by the **System_Supervisor** but instead of returning them, it stores them until the **Houston** asks for them using the interface **get_control_data**. This was decided so that the **System_supervisor** could finish its process faster.
 
 * **get_control_data [PI]:** Returns the last calculated drone command.
 * **calculate_control_input [PI]:** Takes care of producing drone commands out of the Error calculated by the **Trajectory_Generator**. It would store its value until requested.
 
-### Drone_Dummy
+### [Drone_Dummy](#interface-view)
 
 Drone_Dummy serves the same function described in the [SysArch](SysArch) prototype. It emulates the assumed behavior of a drone.
 
 * **talk_with_drone [PI]:** Used to simulate the reception of commands/control data by the drone.
 
-### GUI
+### [GUI](#interface-view)
 
 GUI serves the same function described in the [SysArch](SysArch) prototype.
 
 * **set_user_input [RI]:** [System_Supervisor](#system_supervisor)
 * **update_GUI [PI]:** tbw
 
-### Houston
+### [Houston](#interface-view)
 
 Houston serves a similar function to the one described in the [SysArch](SysArch) prototype. The difference is: when in the running state, Houston is triggered by the interface **comm_clock** which makes it  obtain the latest command produced and available from the **Drone_Control**. This command is later sent to the drone through the **Socket_Client** and also to the **World_Model** through the interface **store_control_data**.
 
@@ -57,20 +57,20 @@ Houston serves a similar function to the one described in the [SysArch](SysArch)
 * **store_control_data [RI]:** [World_Model](#world_model)
 * **comm_clock [PI]:** Determines the internal command sending cycle.
 
-### Mission_Safety
+### [Mission_Safety](#interface-view)
 
 Mission_Safety serves the same function described in the [SysArch](SysArch) prototype.
 
 * **check_mission_safety [PI]:** Returns safety events information out of the **world data** provided by the **System_Supervisor**.
 
-### MS_communication
+### [MS_communication](#interface-view)
 
 MS_communication serves the same function described in the [SysArch](SysArch) prototype.
 
 * **put_camera_data [PI]:** This function is used by the **Camera_Dummy** as recipient of incoming drone data. This data is forwarded through the interface **put_raw_MSD **.
 * **put_raw_MSD [RI]:** [MS_Supervisor](#ms_supervisor)
 
-### MS_Supervisor
+### [MS_Supervisor](#interface-view)
 
 MS_Supervisor serves a similar function to the one described in the [SysArch](SysArch) prototype. It handles the incoming data from the camera into the system. In this prototype, data is stored into the **World_Model** for later use.
 
@@ -79,13 +79,13 @@ MS_Supervisor serves a similar function to the one described in the [SysArch](Sy
 * **talk_with_MSSV [PI]:** Used for changing the state of the MS_Supervisor to either waiting or running.
 * **process_MSD [RI]:** [MSD_Processing](#msd_processing)
 
-### MSD_Processing
+### [MSD_Processing](#interface-view)
 
 MSD_Processing serves the same function described in the [SysArch](SysArch) prototype.
 
 * **process_MSD [PI]:** Takes care of normalizing the data provided by the **MS_communication**.
 
-### Socket_Client
+### [Socket_Client](#interface-view)
 
 tbw
 
@@ -93,7 +93,7 @@ tbw
 * **put_raw_ASD [RI]:** [AS_Supervisor](#as_supervisor)
 * **talk_with_drone [RI]:** [Drone_Dummy](#drone_dummy)
 
-### System_Supervisor
+### [System_Supervisor](#interface-view)
 
 System_Supervisor serves a similar function to the one described in the [SysArch](SysArch) prototype. It handles the process of generating new commands for the drone out of the information obtained from both the drone and the camera. In this prototype, it takes the necessary **world data** using the interface **update_world_data** from the **World_Model**. This data serves on determining the "safety events" and the desired trajectory for the drone. Finally, it instructs the **Drone_Control** to generate a command.
 
@@ -108,13 +108,13 @@ System_Supervisor serves a similar function to the one described in the [SysArch
 * **talk_with_ASSV [RI]:** [AS_Supervisor](#as_supervisor)
 * **talk_with_MSSV [RI]:** [MS_Supervisor](#ms_supervisor)
 
-### Trajectory_Generator
+### [Trajectory_Generator](#interface-view)
 
 Trajectory_Generator serves the same function described in the [SysArch](SysArch) prototype.
 
 * **choose_trajectory [PI]:** Takes care of producing Error information out of the **world data** and the **safety events** provided by the **System_Supervisor**.
 
-### World_Model
+### [World_Model](#interface-view)
 
 World_Model similar function to the one described in the [SysArch](SysArch) prototype. However, in this prototype, it serves as well as a combination of the **ASD_Storage** and **MSD_Storage** functions. 
 
