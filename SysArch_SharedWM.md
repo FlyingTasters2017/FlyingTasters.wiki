@@ -7,7 +7,7 @@
 
 ### AS_Supervisor
 
-AS_Supervisor serves a similar function to the one described in the [SysArch](SysArch) prototype. The difference being in the fact that the interface **put_raw_asd** is triggered by the **Socket_Client** function this time. This data is processed through the interface **process_ASD** and then stored into the **World_Model** for later use.
+AS_Supervisor serves a similar function to the one described in the [SysArch](SysArch) prototype. The difference is that the interface **put_raw_asd** is triggered by the **Socket_Client** function this time. This data is processed through the interface **process_ASD** and then stored into the **World_Model** for later use.
 
 * **put_raw_ASD [PI]:** Used for taking incoming data from the drone.
 * **talk_with_ASSV [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
@@ -42,14 +42,14 @@ Drone_Dummy serves the same function described in the [SysArch](SysArch) prototy
 
 ### GUI
 
-tbw
+GUI serves the same function described in the [SysArch](SysArch) prototype.
 
 * **set_user_input [RI]:** [System_Supervisor](#system_supervisor)
 * **update_GUI [PI]:** tbw
 
 ### Houston
 
-Houston plays the role of an agent/drone communication centre. Its task is to work as an interface that allows the communication between the drone and the system.In this prototype, it can be in two different states: **waiting** or **running**. Waiting is a default state and in it won't perform any action. While running, Houston is triggered by the interface **comm_clock** which makes it to obtain the latest command produced and available from the **Drone_Control**. This command is later sent to the drone through the **Socket_Client** and also to the **World_Model** through the interface **store_control_data**.
+Houston serves a similar function to the one described in the [SysArch](SysArch) prototype. The difference is: when in the running state, Houston is triggered by the interface **comm_clock** which makes it  obtain the latest command produced and available from the **Drone_Control**. This command is later sent to the drone through the **Socket_Client** and also to the **World_Model** through the interface **store_control_data**.
 
 * **talk_with_Houston [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
 * **get_control_data [RI]:** [Drone_Control](#drone_control)
@@ -59,20 +59,20 @@ Houston plays the role of an agent/drone communication centre. Its task is to wo
 
 ### Mission_Safety
 
-This function is where the safety events are calculated out of the **world data**.
+Mission_Safety serves the same function described in the [SysArch](SysArch) prototype.
 
-* **check_mission_safety [PI]:** Takes care of producing safety events information out of the **world data** provided by the **System_Supervisor**.
+* **check_mission_safety [PI]:** Returns safety events information out of the **world data** provided by the **System_Supervisor**.
 
 ### MS_communication
 
-MS_communication works as an interface that allows the communication between the camera(mission sensors) and the system.
+MS_communication serves the same function described in the [SysArch](SysArch) prototype.
 
 * **put_camera_data [PI]:** This function is used by the **Camera_Dummy** as recipient of incoming drone data. This data is forwarded through the interface **put_raw_MSD **.
 * **put_raw_MSD [RI]:** [MS_Supervisor](#ms_supervisor)
 
 ### MS_Supervisor
 
-MS_Supervisor fulfils the function of handling incoming data from the camera into the system. In this prototype, it can be in two different states: **waiting** or **running**. Waiting is a default state and in it won't perform any action. While running, MS_Supervisor is triggered by the interface **put_raw_MSD** which provides data from the camera. This data is processed through the interface **process_MSD** and stored into the **World_Model** for later use.
+MS_Supervisor serves a similar function to the one described in the [SysArch](SysArch) prototype. It handles the incoming data from the camera into the system. In this prototype, data is stored into the **World_Model** for later use.
 
 * **put_raw_MSD [PI]:** Used for taking incoming data from the camera.
 * **store_MSD [RI]:** [MSD_Storage](#msd_storage)
@@ -81,9 +81,9 @@ MS_Supervisor fulfils the function of handling incoming data from the camera int
 
 ### MSD_Processing
 
-This function is where the incoming camera (mission sensor) data is processed and normalised so later the system can produce better results.
+MSD_Processing serves the same function described in the [SysArch](SysArch) prototype.
 
-* **process_MSD [PI]:** Takes care of normalising the data provided by the **MS_communication**.
+* **process_MSD [PI]:** Takes care of normalizing the data provided by the **MS_communication**.
 
 ### Socket_Client
 
@@ -95,28 +95,28 @@ tbw
 
 ### System_Supervisor
 
-System_Supervisor handles the process of generating new commands for the drone out of the information obtained from both the drone and the camera. In this prototype, it can be in two different states: **waiting** or **running**. Waiting is a default state and in it won't perform any action. While running, System_Supervisor is triggered by the interface **update_clock** starting the command generation process. First, it takes the necessary data using the interfaces **get_ASD_storage** and **get_MSD_storage** and fuses them together inside the **World_Model** producing **world data**. Later this data serves on determining the "safety events" and the desired trajectory for the drone. Finally, a command would be produced by the **Drone_Control** and sent to the drone by the interface **control_agents##.
+System_Supervisor serves a similar function to the one described in the [SysArch](SysArch) prototype. It handles the process of generating new commands for the drone out of the information obtained from both the drone and the camera. In this prototype, it takes the necessary **world data** using the interface **update_world_data** from the **World_Model**. This data serves on determining the "safety events" and the desired trajectory for the drone. Finally, it instructs the **Drone_Control** to generate a command.
 
-* **update_clock [PI]:** tbw
-* **check_mission_safety [RI]:** [Mission_Safety](#Mission_Safety).
-* **talk_with_Houston [RI]**
-* **calculate_control_input [RI]**
-* **choose_trajectory [RI]**
+* **update_clock [PI]:** Determines the internal command generation cycle.
+* **check_mission_safety [RI]:** [Mission_Safety](#mission_safety).
+* **talk_with_Houston [RI]** Used for changing the state of the Houston to either waiting or running.
+* **calculate_control_input [RI]** [Drone_Control](#drone_control)
+* **choose_trajectory [RI]** [Trajectory_Generator](#trajectory_generator)
 * **update_world_data [RI]:** [World_Model](#world_model)
 * **update_GUI [RI]:** [GUI](#gui)
 * **set_user_input [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
-* **talk_with_ASSV [RI]:** [AS_Supervisor](#AS_Supervisor)
-* **talk_with_MSSV [RI]:** [MS_Supervisor](#MS_Supervisor)
+* **talk_with_ASSV [RI]:** [AS_Supervisor](#as_supervisor)
+* **talk_with_MSSV [RI]:** [MS_Supervisor](#ms_supervisor)
 
 ### Trajectory_Generator
 
-This function is where the Error is calculated out of the **world data** and the **safety events**.
+Trajectory_Generator serves the same function described in the [SysArch](SysArch) prototype.
 
 * **choose_trajectory [PI]:** Takes care of producing Error information out of the **world data** and the **safety events** provided by the **System_Supervisor**.
 
 ### World_Model
 
-This function is where the drone data and the camera data are fused, producing **world data**.
+World_Model similar function to the one described in the [SysArch](SysArch) prototype. However, in this prototype, it serves as well as a combination of the **ASD_Storage** and **MSD_Storage** functions. 
 
 * **store_MSD [PI]:** Used for taking processed agent data from the **AS_Supervisor**.
 * **store_ASD [PI]:** Used for taking processed camera data from the **MS_Supervisor**.
