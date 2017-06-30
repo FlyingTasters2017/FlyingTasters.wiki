@@ -3,10 +3,10 @@ Several existing prototypes, organized in these categories. Beginning of the dev
 ## Architecture prototypes
 * [SysArch2](SysArch2) - Prototype to test interaction between components, using dummy data v2.
 * [SysArch_SharedWM](SysArch_SharedWM) - Prototype to test interaction between components, using dummy data and adding a shared World Model component.
-* [Integration Prototype](Integration) - Prototype of the integration
+* [Integrated Architecture](Integration) - Prototype of the integration
 
 ## Drone communication prototypes
-* [PythonSocketServer](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Python-Socket-Server) - Python server to carry communication with the radio dongle.
+* [PythonSocketServer](Python-Socket-Server) - Python server to carry communication with the radio dongle.
 
 ## Camera communication prototypes
 * [pixyData](pixy-data) - Prototype for accessing the PixyCam.
