@@ -1,4 +1,6 @@
-Prototype for communication using the socket-client v4 integrated with the PixyCam.
+Explanation [issues](#issues)
+
+
 
 
 ## Interface view
@@ -118,3 +120,7 @@ tbw
 * **store_ASD [PI]:** tbw
 * **store_control_data [PI]:** tbw
 * **update_world_data [PI]:** tbw
+
+## Issues
+
+During testing on the native Debian machine, we encountered problems with cyclic interfaces. When we removed these interfaces from the supervisors, some interfaces needed to be switched. For instance, instead of the System Supervisor asking for world data at each clock cycle, this data is now provided whenever it is available. Another problem was implementing the controller in Simulink. When a function is written in Simulink, there can only be one interface towards this block. To overcome this problem, we added an extra block to pass the control data from the control block towards Houston. Next, we faced a problem with the Mission Sensor (MS) Supervisor towards the MS Communication block. Since this last block uses an infinite loop to retrieve data, the MS Supervisor was not able to switch states ones this function is called. Therefore we added an extra block to be called by the MS Supervisor. This block would then call the MS Communication. In this way, the new block would be stuck in the infinite loop while the MS Supervisor was able to fulfill his task correctly. The datatypes and functions in this architecture are set up to handle multiple drones. The architecture was tested on the drone. We were able to receive data and send control inputs. However, there were some timing issues between receiving and sending data. We received data at approximately 50 Hz while we could only send inputs once every couple of seconds. We saw lift off, but the control was not stable. We think this could have something to do with the communication between the supervisors.
