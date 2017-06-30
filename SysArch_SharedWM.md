@@ -1,4 +1,4 @@
-TBW
+**SysArch_SharedWM** is an evolution on the [SysArch](SysArch) prototype. One of the main changes is the fusion of the **ASD_Storage** and **MSD_Storage** into a unified **World_Model**, this was done in order to reduce load on the **System_Supervisor**. Another modification is the addition of responsibilities to the **Houston**, this is due to the inclusion of the **Socket_Client** which is the new interface between the System and the drone.
 
 ## Interface view
 ![SysArch_sharedWM](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/SysArch_sharedWM.JPG)
@@ -7,7 +7,10 @@ TBW
 
 ### AS_Supervisor
 
-AS_Supervisor fulfils the function of handling incoming data from the agent/drone into the system. In this prototype, it can be in two different states: **waiting** or **running**. Waiting is a default state and in it won't perform any action. While running, AS_Supervisor is triggered by the interface **put_raw_ASD** which provides data from the **Socket_Client**. This data is processed through the interface **process_ASD** and then stored into the **World_Model** for later use.
+AS_Supervisor behaves similarly to the one described in the [SysArch](SysArch) prototype. The difference being in the fact that the interface **put_raw_asd** is triggered by the **Socket_Client** function this time.  
+
+
+fulfils the function of handling incoming data from the agent/drone into the system. In this prototype, it can be in two different states: **waiting** or **running**. Waiting is a default state and in it won't perform any action. While running, AS_Supervisor is triggered by the interface **put_raw_ASD** which provides data from the **Socket_Client**. This data is processed through the interface **process_ASD** and then stored into the **World_Model** for later use.
 
 * **put_raw_ASD [PI]:** Used for taking incoming data from the drone.
 * **talk_with_ASSV [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
