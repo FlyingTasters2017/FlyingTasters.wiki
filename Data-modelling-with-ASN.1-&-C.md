@@ -32,6 +32,6 @@ Suppose, you needed to figure out how to assign the value to dimensions of the p
 From these files, you can see the ways to access the data types which are declared in ANS.1 during the C implementation. According to this experiment, you could assign values to the array of the agents like that:
 
 `````void myFunction(const asn1SccMultipleAgents *IN_multipleAgents_data, asn1SccMultipleAgents *OUT_proccessed_multipleAgents_data){  
-(*OUT_proccessed_multipleAgents_data).agents.arr[0].currentPosition.x = (*IN_multipleAgents_data)..agents.arr[0].currentPosition.x + 10;}
+(*OUT_proccessed_multipleAgents_data).agents.arr[0].currentPosition.x = (*IN_multipleAgents_data).agents.arr[0].currentPosition.x + 10;}
 `````
 
