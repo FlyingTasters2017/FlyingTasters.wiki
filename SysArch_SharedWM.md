@@ -7,7 +7,7 @@
 
 ### AS_Supervisor
 
-AS_Supervisor behaves similarly to the one described in the [SysArch](SysArch) prototype. The difference being in the fact that the interface **put_raw_asd** is triggered by the **Socket_Client** function this time. This data is processed through the interface **process_ASD** and then stored into the **World_Model** for later use.
+AS_Supervisor serves a similar function to the one described in the [SysArch](SysArch) prototype. The difference being in the fact that the interface **put_raw_asd** is triggered by the **Socket_Client** function this time. This data is processed through the interface **process_ASD** and then stored into the **World_Model** for later use.
 
 * **put_raw_ASD [PI]:** Used for taking incoming data from the drone.
 * **talk_with_ASSV [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
@@ -16,27 +16,27 @@ AS_Supervisor behaves similarly to the one described in the [SysArch](SysArch) p
 
 ### ASD_Processing
 
-This function is where the incoming agent/drone data is processed and normalised so later the system can produce better results.
+ASD_Processing serves the same function described in the [SysArch](SysArch) prototype.
 
-* **process_ASD [PI]:** Takes care of normalising the data provided by the **Socket_Client**.
+* **process_ASD [PI]:** Takes care of normalizing the data provided by the **Socket_Client**.
 
 ### Camera_Dummy
 
-This function emulates the assumed behaviour of a camera. It generates camera data at a specific rate determined by its internal clock. This flow of data triggers the refinement process where it is transformed into useful information for the system.
+Camera_Dummy serves the same function described in the [SysArch](SysArch) prototype. It emulates the assumed behavior of a camera. 
 
 * **put_camera_data [RI]:** [MS_communication](#ms_communication)
 * **cam_clock [PI]:** Determines the internal data generation cycle.
 
 ### Drone_Control
 
-tbw
+Drone_Control serves a similar function to the one described in the [SysArch](SysArch) prototype. The difference is that it generates commands when instructed by the **System_Supervisor** but instead of returning them, it stores them until the **Houston** asks for them using the interface **get_control_data**. This was decided so that the **System_supervisor** could finish its process faster.
 
-* **get_control_data [PI]:** tbw
-* **calculate_control_input [PI]:** tbw
+* **get_control_data [PI]:** Returns the last calculated drone command.
+* **calculate_control_input [PI]:** Takes care of producing drone commands out of the Error calculated by the **Trajectory_Generator**. It would store its value until requested.
 
 ### Drone_Dummy
 
-This function emulates the assumed behaviour of a drone. It generates drone data at a specific rate determined by its internal clock. This flow of data triggers the refinement process where it is transformed into useful information for the system.
+Drone_Dummy serves the same function described in the [SysArch](SysArch) prototype. It emulates the assumed behavior of a drone.
 
 * **talk_with_drone [PI]:** Used to simulate the reception of commands/control data by the drone.
 
@@ -76,8 +76,8 @@ MS_Supervisor fulfils the function of handling incoming data from the camera int
 
 * **put_raw_MSD [PI]:** Used for taking incoming data from the camera.
 * **store_MSD [RI]:** [MSD_Storage](#msd_storage)
-*
-*
+* **talk_with_MSSV [PI]:** Used for changing the state of the MS_Supervisor to either waiting or running.
+* **process_MSD [RI]:** [MSD_Processing](#msd_processing)
 
 ### MSD_Processing
 
