@@ -7,10 +7,7 @@
 
 ### AS_Supervisor
 
-AS_Supervisor behaves similarly to the one described in the [SysArch](SysArch) prototype. The difference being in the fact that the interface **put_raw_asd** is triggered by the **Socket_Client** function this time.  
-
-
-fulfils the function of handling incoming data from the agent/drone into the system. In this prototype, it can be in two different states: **waiting** or **running**. Waiting is a default state and in it won't perform any action. While running, AS_Supervisor is triggered by the interface **put_raw_ASD** which provides data from the **Socket_Client**. This data is processed through the interface **process_ASD** and then stored into the **World_Model** for later use.
+AS_Supervisor behaves similarly to the one described in the [SysArch](SysArch) prototype. The difference being in the fact that the interface **put_raw_asd** is triggered by the **Socket_Client** function this time. This data is processed through the interface **process_ASD** and then stored into the **World_Model** for later use.
 
 * **put_raw_ASD [PI]:** Used for taking incoming data from the drone.
 * **talk_with_ASSV [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
