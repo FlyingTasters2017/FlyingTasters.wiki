@@ -9,7 +9,11 @@ We decompose the prototype into software and hardware aspects. In the architectu
 
 ## Technical challenges
 
-
+* [Positioning system](#positioning-system)
+* [Trajectory generation](#trajectory-generation)
+* [Trajectory Tracking controller](#trajectory-tracking-controller)
+* [Safety measures](#safety-measures)
+* [Drone firmware](#drone-firmware)
 
 ### Drone communication
 
