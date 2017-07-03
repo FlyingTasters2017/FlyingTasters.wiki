@@ -1,4 +1,4 @@
-The Pixy camera has a built-in firmware with image processing capability in it. Thanks to this software this device can be tuned to detect color tags up to 7 different colors. The detailed information about the camera can be found [here](http://cmucam.org/projects/cmucam5/wiki)
+The Pixy camera has a built-in firmware with image processing capability in it. Thanks to this software this device can be tuned to detect color tags up to 7 different colors. The detailed information about the camera can be found [here.](http://cmucam.org/projects/cmucam5/wiki)
 ## Object Teaching and Configuring the Camera
 The setting of the camera color detection parameters directly affects the performance of the position detection and resultant performance of the control system. Therefore, the tuning of the color detection parameters is crucial.
 
