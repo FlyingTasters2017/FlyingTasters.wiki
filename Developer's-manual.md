@@ -1,5 +1,10 @@
-Setting up a FlyingTasters instance is a X step process.
-* Index
+This manual is intended to help developers who want to contribute to this project. This page will help you navigate easily through the documentation and help you set up the development environment. 
+
+* All the necessary installation and configuration steps are described in the [User's manual](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/README.md#users-manual) 
+* Prototypes - on this page you can find different prototypes that were created during the development process of this system. 
+* Working prototype - the working prototypes are listed on this [link](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Prototypes#bottom-up-approach-prototypes). The [first](https://github.com/FlyingTasters2017/FlyingTasters/wiki/taste-socket-control4) working prototype achieves control of one drone from the ground. The [second](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Taste-socket-control-final) prototype achieves formation flying of three drones. The drones are following a predefined path in the ground control.
+* Further development - for further development we suggest that the developers reuse the control from our working prototype. As enhancement we suggest to have a look at the [architectural prototypes](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Prototypes#system-architecture-prototypes). Another suggestion from our team is to have the control on board of the drones themselves. This approach will eliminate all the communications delays between the ground and the drones. Reference to a prototype that explores this approach is described [here](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Prototypes#on-board-control-prototype).
+
 * [Configuring the Pixy camera](#configuring-the-pixy-camera)
 * [Configuring the radio dongle](#configuring-the-radio-dongle)
 
@@ -17,7 +22,7 @@ If your are running FlyingTasters on a Linux machine you can go [directly](#Conf
 * Plug the dongle into the PC.
 * Instruct your virtual machine to recognize the USB dongle.
 
-### Final steps on Linux
+Final steps on Linux
 
 * Complete the Linux [installation](https://github.com/bitcraze/crazyflie-clients-python/blob/master/README.md#linux)
 
