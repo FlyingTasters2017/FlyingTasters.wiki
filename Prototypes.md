@@ -20,3 +20,6 @@ Prototype that achieves control over one drone, from the ground.
 * [SysArch_SharedWM](SysArch_SharedWM) - Prototype to test the interaction between components and adding a shared World Model component. Instead of using two storage blocks, as seen in SysArch, it was decided that this storage is a function inside the World Model. Therefore, the World Model can be accessed by all supervisors to store and retrieve data.
 
 * [Integrated Architectures](Integrated-architecture) - In these versions of the architectures we implemented the functionality of the system in SysArch_SharedWM. The data types are changed from an integer to custom data types. In SysArch_Integrated_Single the data types and functions are implemented to control one drone, while SysArch_Integrated_Multiple would be able to control multiple drones.
+
+## On board control prototype
+*  - This prototype shows how to implement on board control for the drone using ADA firmware for the Crazyflie. REMARK(This prototype is just prove of concept and it was not implemented fully) 
