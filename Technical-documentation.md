@@ -56,12 +56,17 @@ With six degrees of freedom (three rotational and three translational) and only 
 During planar maneuver, it is necessaty to keep height and yaw of crazyflie at certain value. for feedback control, hight and yaw data are available by using crazyflie z-ranger sensor and IMU data. As it is shown in the figure, PID is implemented on-board as altitude controller that send the coorosponding thrust required to maintain the height of the drone. Thus, desired altitude of drone is sent as an input to the altitude controller from ground. The same strategy is also applied for yaw controller from ground station that generate the reference input for  on-booard rate controller as an yaw rate. The yaw controller are designed as cascaded controller that produces the required torque as an input to control mixer. The output of control mixer is the motors PWM of the crazyflie.  
 
 #### X-Y Position controller
-Translational movement in x,y direction are coupled with pitch and roll movemment of crazyflie.In order to control
+Translational movement in x,y direction are coupled with pitch and roll movemment of the crazyflie.In order to control
 the position of a quadrotor, its attitude need to be controlled. Hence, the control
 law is broken down into two parts, namely, the feedback attitude control loop (inner
 loop) and the feedback position control loop (outer loop) as it is shown in the figure.
 
 ![Position control x-y block diagram](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/position%20control.png)
+Onboard attitude controller consists of two loops as a cascaded controller. The outer loop performs at 250Hz that generates the desired roll and pitch rate for rate controller. position. The attitude controller uses the pitch
+and roll angles estimates from the sensor fusion algorithm, compares them to the external
+commands and feeds them to the rate controller.The goal of this controller running at 500Hz is to calculate the input variation from the equilibrium point of the motors in order to create the angular momentum required for the state variables
+p, q and r. 
+The ground controller is responsible to feeds the attitude controller with the desired roll and pitch value to move in y, x direction in body coordinate system, respectively. Therefore, the error in x,y global coordinate system needs to be transformed into crazyflie coordinate system as a function of Euler angles. The position controller is designed based on linearized dynamics of the crazyflie in x,y-direction using pole placement. The poles of the closed loop system are placed at (-2,-3) for both x, y controllers. The corresponding variable gains are then calculated for state feedback control. The results of simulation and experiments demonstrated the efficacy of the controller in providing fast and robust performance. 
 
 ### Safety measures
 
