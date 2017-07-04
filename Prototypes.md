@@ -10,9 +10,9 @@ During the procedure of implementing the drones flying in formation we split our
 
 ## Bottom-up approach prototypes
 * [taste-socket-control4](taste-socket-control4)
-Prototype for communication using the socket-client v4 integrated with the PixyCam.
+Prototype that achieves control over one drone, from the ground.
 
-* [taste-socket control final](Taste-socket-control-final) Prototype for communication using the socket-client v4 integrated with the PixyCam.
+* [taste-socket control final](Taste-socket-control-final) Prototype that achieves formation flying of 3 drones controlled from the ground.
 
 ## System Architecture prototypes
 * [SysArch](SysArch) - Prototype to test interaction between function blocks. The idea behind it was the separation of concerns between three main processes that are expected to happen at the same time: data collection from the mission sensor (a camera), data collection from the agent (a drone) and the generation of new commands to send to the agent/drone.
