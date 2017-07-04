@@ -9,6 +9,6 @@ The purpose of the FlyingTasters project was to achieve drones formation flying.
 This wiki is the main source of documentation for developers working with (or contributing to) FlyingTasters project. If it is the first time you hear about FlyingTasters we recommend you check our Facebook [page](https://www.facebook.com/flyingtasters/).
 
 Other interesting links:
-* [Setup guide](Setup-guide) - A step-by-step guide to running FlyingTasters 
+* [Developer's manual](Developer's-manual) - Manual describing how a developer can contribute to FlyingTasters system 
 * [Prototypes](Prototypes) -  A description of the prototypes inside the repository of FlyingTasters
 * [Technical documentation](Technical-documentation) - Detailed documentation on FlyingTasters and its components 
