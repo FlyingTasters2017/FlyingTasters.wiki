@@ -1,3 +1,5 @@
+<p style="text-align: center;">
+
 **Integrated architecture** is the result of the fusion of the [SysArch_SharedWM](SysArch_SharedWM) prototype and the [Final prototype](Taste-socket-control-final). The main modification are: the absence of cyclic interfaces and the use of additional functions to interface with Simulink functions.
 
 During testing on the native Debian machine, we encountered problems with cyclic interfaces. When we removed these interfaces from the supervisors, some interfaces needed to be switched. For instance, instead of the System Supervisor asking for world data at each clock cycle, this data is now provided whenever it is available. 
@@ -130,3 +132,6 @@ World_Model serves the same function described in the [SysArch](SysArch) and the
 * **store_ASD [PI]:** Used for taking processed camera data from the **MS_Supervisor**.
 * **store_control_data [PI]:** Used for taking the commands sent to the drone from the **Houston**.
 * **update_world_data [PI]:** Takes care of producing **world data** out of the stored drone and camera data previously provided by the **System_Supervisor**.
+
+
+</p>
