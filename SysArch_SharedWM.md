@@ -87,9 +87,9 @@ MSD_Processing serves the same function described in the [SysArch](SysArch) prot
 
 ### [Socket_Client](#interface-view)
 
-tbw
+Socket_Client serves as a communication bridge with the drones from within the TASTE environment. This client connects to the [Python Socket Server](Python-Socket-Server) and is able to send commands to the drones and receive the data information from their sensors. This function is also used, but with different functionality, in the [taste socket control4](taste-socket-control4) and [Taste socket control final](Taste-socket-control-final) prototypes.
 
-* **send_control_data [PI]:** tbw
+* **send_control_data [PI]:** This interface, together with **put_raw_ASD**, works in the same way as the interface **readStabilizerSendThrust** appearing in the **Socket_Client** of the [taste socket control4](taste-socket-control4) and [Taste socket control final](Taste-socket-control-final) prototypes.
 * **put_raw_ASD [RI]:** [AS_Supervisor](#as_supervisor)
 * **talk_with_drone [RI]:** [Drone_Dummy](#drone_dummy)
 
