@@ -46,10 +46,10 @@ Drone_Control serves a similar function to the one described in the [SysArch](Sy
 
 ### [Enable_Pass](#interface-view)
 
-tbw
+Enable_Pass is an auxiliary function used to trigger the "camera data" gathering process within the **MS_Communication**. It was necessary to separate this functionality from the **MS_Supervisor** because the infinite loop that receives the "camera data" would block the MS_Supervisor and it wouldn't complete its tasks.
 
-* **enable_pixycam [PI]:** tbw
-* **enable_pixycam_pass [RI]:** tbw
+* **enable_pixycam [PI]:** This interface allows the **MS_Supervisor** to delegate the start of the **MS_Communication**.
+* **enable_pixycam_pass [RI]:** [MS_communication](#ms_communication)
 
 ### [GUI](#interface-view)
 
@@ -60,10 +60,10 @@ GUI serves the same function described in the [SysArch](SysArch) and the [SysArc
 
 ### [Houston](#interface-view)
 
-Houston serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes. tbw
+Houston serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes. The difference is that in this prototype, due to the lack of cyclic interfaces, the command sending process is not triggered by a "clock" but from the **Control_Data_Storage**, which notifies when a command is ready to be sent.
 
 * **talk_with_Houston [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
-* **get_control_data [RI]:** [Drone_Control](#drone_control)
+* **put_control_data [PI]:** Receives the command from the **Control_Data_Storage**, and forwards it to the **send_control_data** interface.
 * **send_control_data [RI]:** [Socket_Client](#socket_client)
 * **store_control_data [RI]:** [World_Model](#world_model)
 * **comm_clock [PI]:** Determines the internal command sending cycle.
@@ -76,9 +76,9 @@ Mission_Safety serves the same function described in the [SysArch](SysArch) and 
 
 ### [MS_communication](#interface-view)
 
-MS_communication serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes. tbw
+MS_communication serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes. However, in this prototype we discarded the use of cyclic interfaces, and as a result we implemented the "camera data" obtaining process in a infinite loop which sends "camera data" when ready to the **MS_Supervisor**.
 
-* **enable_pixycam_pass [PI]:** tbw
+* **enable_pixycam_pass [PI]:** This interface triggers the infinite loop that is responsible of the "camera data" obtaining process.
 * **put_raw_MSD [RI]:** [MS_Supervisor](#ms_supervisor)
 
 ### [MS_Supervisor](#interface-view)
