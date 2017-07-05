@@ -32,11 +32,11 @@ ASD_Processing serves the same function described in the [SysArch](SysArch) and 
 
 ### [Control_Data_Storage](#interface-view)
 
-tbw
+Control_Data_Storage serves as a communication interface that provides the drone commands to the **Houston** function
 
-* **calc_control [RI]:** tbw
-* **calculate_control_input [PI]:** tbw Takes care of producing drone commands out of the Error calculated by the **Trajectory_Generator**. It would store its value until requested.
-* **put_control_data [RI]:** tbw
+* **calc_control [RI]:** [Drone_Control](#drone_control)
+* **calculate_control_input [PI]:** Receives the data needed to produce a command. This command is requested from the **Drone_Control** function and forwarded to **Houston** through the interface **put_control_data**.
+* **put_control_data [RI]:** [Houston](#houston)
 
 ### [Drone_Control](#interface-view)
 
