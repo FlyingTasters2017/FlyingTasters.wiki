@@ -8,11 +8,10 @@ This prototype demonstrates a formation flying scenario for up to 3 CrazyFlies. 
 ## Main functions
 
 ### PixyCam
+This function implements the PixyCam API in the TASTE model.
 
 
-
-
-* **pulse [PI]:** This is a cyclic timer. This is used to intialize the PixyCam function. Inside this, the function fetches all the detections made by camera. These detections have a unique signature id which is the id set for the color of detection while training the camera. Also all the detections have a width and height value. Using these values for each detection, the area is calculated to find the detection with biggest area for a particular detection. In this manner, the false positives are eliminated. After this the socket client is called with the pixel location data of the biggest detections for each color. All this happens in a loop and the time for each loop is around 20 ms. Since this is the time in which the socket client communicates with the crazyFlies as well, the frequency of the overall system can be altered by changing the time taken by this loop.
+* **pulse [PI]:** This is a cyclic timer. This is used to intialize the PixyCam function. Inside this, the function fetches all the detections made by camera. These detections have a unique signature id which is the id set for the color of detection while training the camera. Also all the detections have a width and height value. Using these values for each detection, the area is calculated to find the detection with biggest area for a particular detection. In this manner, the false positives are eliminated. After this the socket client is called with the pixel location data of the biggest detections for each color. All this happens in a loop and the time for each loop is around 20 ms. Since this is the time in which the socket client communicates with the crazyFlies as well, the communication frequency of the overall system can be altered by changing the time taken by this loop. In this implementation, every third sample is used for controlling the drones thereby skipping two samples and setting the time for communication to around 60 ms or communication frequency to around 16 Hz.
  
 * **readStabilizerSendThrust [RI]:** [socketClient](#socketclient)
 
@@ -20,6 +19,7 @@ This prototype demonstrates a formation flying scenario for up to 3 CrazyFlies. 
 ### controller
 
 * **controlAction [PI]:** 
+
 
 ### controller2
 
