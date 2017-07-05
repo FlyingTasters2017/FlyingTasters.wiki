@@ -73,7 +73,7 @@ The ground controller is responsible to feeds the attitude controller with the d
 
 In electronic systems and computing, firmware is a type of software that provides control, monitoring and data manipulation of engineered products and systems. Typical examples of devices containing firmware are embedded systems, computers, and mobile phones. The firmware contained in these devices provides the low-level control program for the device. Bitcraze crazyflie comes with its own firmware, Crazyflie 2.0. [Read more.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Drone-firmware)
 
-### Data Modelling with ASN.1
+### Working with data-types
 
 We describe the system logical architecture and interfaces with ASN.1. The ASN.1 compiler will generate a semantically equivalent representation of this data type in the implementation language chosen by the user. To see TASTE datatypes we defined, go [here](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/ArchitectTeam/integration1_noClocks/DataView.asn)
 
