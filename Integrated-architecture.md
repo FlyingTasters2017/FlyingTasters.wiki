@@ -1,5 +1,6 @@
-Explanation [issues](#issues)
+**Integrated architecture** is the result of the fusion of the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype and the [Final prototype](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Taste-socket-control-final). The main modification are: the absence of cyclic interfaces and the use of additional functions to interface with Simulink functions.
 
+Implementation of this design encountered some issues that are discussed [here](#issues).
 
 ## Interface view
 ![SysArch_sharedWM](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/images/SA_implemented.PNG)
