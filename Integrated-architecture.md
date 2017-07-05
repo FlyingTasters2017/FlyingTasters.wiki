@@ -112,7 +112,7 @@ System_Supervisor serves a similar function to the one described in the [SysArch
 * **talk_with_Houston [RI]** [Houston](#houston)
 * **talk_with_ASSV [RI]:** [AS_Supervisor](#as_supervisor)
 * **talk_with_MSSV [RI]:** [MS_Supervisor](#ms_supervisor)
-* **calculate_control_input [RI]** tbw
+* **calculate_control_input [RI]** [Control_Data_Storage](#control_data_storage)
 * **choose_trajectory [RI]** [Trajectory_Generator](#trajectory_generator)
 * **update_world_data [RI]:** [World_Model](#world_model)
 * **update_GUI [RI]:** [GUI](#gui)
