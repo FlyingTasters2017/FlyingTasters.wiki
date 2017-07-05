@@ -95,9 +95,9 @@ MSD_Processing serves the same function described in the [SysArch](SysArch) and 
 
 ### [Socket_Client](#interface-view)
 
-Socket_Client serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes.
+Socket_Client serves the same function described in the [SysArch_SharedWM](SysArch_SharedWM) prototype.
 
-* **send_control_data [PI]:** tbw
+* **send_control_data [PI]:** This interface, together with **put_raw_ASD**, works in the same way as the interface **readStabilizerSendThrust** appearing in the **Socket_Client** of the [taste socket control4](taste-socket-control4) and [Taste socket control final](Taste-socket-control-final) prototypes.
 * **put_raw_ASD [RI]:** [AS_Supervisor](#as_supervisor)
 
 ### [System_Supervisor](#interface-view)
