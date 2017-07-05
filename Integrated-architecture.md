@@ -76,7 +76,7 @@ Mission_Safety serves the same function described in the [SysArch](SysArch) and 
 
 ### [MS_communication](#interface-view)
 
-MS_communication serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes. However, in this prototype we discarded the use of cyclic interfaces, and as a result we implemented the "camera data" obtaining process in a infinite loop which sends "camera data" when ready to the **MS_Supervisor**.
+MS_communication serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes. However, in this prototype we discarded the use of cyclic interfaces, and as a result we implemented the "camera data" obtaining process in a infinite loop which sends "camera data" when ready to the **MS_Supervisor**. This function appears also in the [taste socket control4](taste-socket-control4) and [Taste socket control final](Taste-socket-control-final) prototypes as the function **PixyCam**.
 
 * **enable_pixycam_pass [PI]:** This interface triggers the infinite loop that is responsible of the "camera data" obtaining process.
 * **put_raw_MSD [RI]:** [MS_Supervisor](#ms_supervisor)
