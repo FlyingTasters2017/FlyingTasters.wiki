@@ -1,6 +1,6 @@
 This page describes the on board control prototype that we built using ADA [Certyflie](https://github.com/AdaCore/Certyflie) firmware. Furthermore, this page will describe how to continue development in this direction.
 
-This prototype was intended to showcase the control on the Crazyflie board. Having the control on the drone itself will eliminate all the communication issues that we have between the ground control and the drones. 
+This prototype was intended to showcase the control on the Crazyflie board. Having the control on the drone itself will eliminate all the communication issues that we have in between the ground control and the drones. 
 
 # Current structure and description of the functions
 
@@ -12,7 +12,7 @@ This function reads the sensor data from the drones and provides input data for 
 * ### Control_law
 This function handles the control of the quadcopter. It is implemented using Simulink. This control law needs to take care of the behavior of the drone, controlling the roll, pitch, yaw, and calculating the thrust for each motor. 
 
-Remark: This prototype needs further development. Currently, the prototype has problems with calculating the thrust for the motors. 
+Remark: This prototype needs further development. Currently, the prototype has problems with calculating the thrust for the motors. Simulink model that describes the control, currently is not working as expected. 
 
 # How to debug the prototype
 For debugging this prototype you need [J-Link](https://www.segger.com/products/debug-probes/j-link/) device. 
@@ -28,6 +28,18 @@ Steps to set up the debugger:
    * load binary/binaries/cortex_m_partition
    * monitor reset
    * c
-* 
+
+To set a breakpoint in a file run this command:
+* b filename:line 
+Optionally if you want your breakpoints not to stop your program you need to run these commands:
+* commands breakpoint_number
+Then write several commands to set up the command:
+* silent
+* Optional: echo MyText
+* Optional: p My_Variable_Name
+* c
+* end
+
+Execute "c" when ready to continue your program
 
 # Further development
