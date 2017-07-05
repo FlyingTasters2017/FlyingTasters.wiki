@@ -29,27 +29,29 @@ This function is used to establish connection with the socket server implemented
 * **getReference [RI]:** [trajectoryGen](#trajectorygen)
 
 
-It has a similar functions to other prototypes of socketClient: [A](link-to-A), [B](link-to-B).
+
 
 ### controller
+This function is implemented in Simulink.  This includes position and yawrate controller for the red marker drone.
 
-* **controlAction [PI]:** 
+* **controlAction [PI]:** This is a provided interface for the socket client function. It receives the reference setpoints, current position and sensor data for one drone. It calculates the roll, pitch, yawrate and height ref values. The yawrate controller is a p controller with gain of 0.5. The position controller is a PD controller with gains Kp = 15 and Kd = 18. This controller is called with the information from the red marker drone and returns the relevant outputs for the red drone.
 
 
 ### controller2
+This function is implemented in Simulink.  This includes position and yawrate controller for the blue marker drone.
 
-* **controlAction2 [PI]:** 
+* **controlAction2 [PI]:** This is a provided interface for the socket client function. It receives the reference setpoints, current position and sensor data for one drone. It calculates the roll, pitch, yawrate and height ref values. The yawrate controller is a p controller with gain of 0.5. The position controller is a PD controller with gains Kp = 15 and Kd = 18. This controller is called with the information from the blue marker drone and returns the relevant outputs for the blue drone.
 
 ### controller3
+This function is implemented in Simulink.  This includes position and yawrate controller for the green marker drone.
 
-
-* **controlAction3 [PI]:** 
+* **controlAction3 [PI]:** This is a provided interface for the socket client function. It receives the reference setpoints, current position and sensor data for one drone. It calculates the roll, pitch, yawrate and height ref values. The yawrate controller is a p controller with gain of 0.5. The position controller is a PD controller with gains Kp = 15 and Kd = 18. This controller is called with the information from the green marker drone and returns the relevant outputs for the green drone.
 
 
 ### PixyProcess
+This function is converts the pixel position data for each drone to real world x and y coordinates. 
 
-
-* **processData[PI]:** 
+* **processData[PI]:** This is a provided interface for the socket client function. The inputs are sensor data and pixel position data for each drone. This fucntion converts the pixel position data into real world coordinates based on the current height of the drone and the height of the camera which is a constant and determined while setting up the camera in the test field area.
 
 
 
