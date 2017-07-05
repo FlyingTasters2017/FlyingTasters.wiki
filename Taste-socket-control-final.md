@@ -15,6 +15,21 @@ This function implements the PixyCam API in the TASTE model.
  
 * **readStabilizerSendThrust [RI]:** [socketClient](#socketclient)
 
+### socketClient
+This function is used to establish connection with the socket server implemented in Python [link].
+
+* **readStabilizerSendThrust [PI]:** This function is a provided interface for the PixyCam function. It recieves the pixel position data for each drone. A connection with server is setup during initialization phase. This connection is used to read the sensor data for all the connected drones. The data is received in JSON format and is parsed inside this function. The sensor data includes the height information from the z Range laser sensor. With this height information, the pixel position data for each drone is converted into real world coordinates by the PixyProcess function. The real world positions for each drone are passed to the trajectoryGen function which returns the reference point for each drone. The reference information, current position and sensor data for each drone is used to call their respective position controller. The position controller for each drone returns the yawrate, roll, pitch and height ref values for each drone which are send by the socket client function to the server.
+  
+* **processData[RI]:** [PixyProcess](#pixyprocess)
+
+* **controlAction [RI]:** [controller](#controller)
+* **controlAction2 [RI]:** [controller2](#controller2)
+* **controlAction3 [RI]:** [controller3](#controller3)
+* **getPosition [RI]:** [PixyProcess](#pixyprocess)
+* **getReference [RI]:** [trajectoryGen](#trajectorygen)
+
+
+It has a similar functions to other prototypes of socketClient: [A](link-to-A), [B](link-to-B).
 
 ### controller
 
@@ -36,19 +51,7 @@ This function implements the PixyCam API in the TASTE model.
 
 * **processData[PI]:** 
 
-### socketClient
 
-* **readStabilizerSendThrust [PI]:** 
-* **processData[RI]:** [PixyProcess](#pixyprocess)
-
-* **controlAction [RI]:** [controller](#controller)
-* **controlAction2 [RI]:** [controller2](#controller2)
-* **controlAction3 [RI]:** [controller3](#controller3)
-* **getPosition [RI]:** [PixyProcess](#pixyprocess)
-* **getReference [RI]:** [trajectoryGen](#trajectorygen)
-
-
-It has a similar functions to other prototypes of socketClient: [A](link-to-A), [B](link-to-B).
 
 
 
