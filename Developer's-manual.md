@@ -11,7 +11,7 @@ This chapter describes some important configuration guides. All of this guides a
 
 #### **Configuring the radio dongle**
 
-If your are running FlyingTasters on a Linux machine you can go [directly](#Configuring-on-Linux). Follow these steps if you are running FlyingTasters from the TASTE [virtual machine](http://taste.tuxfamily.org/wiki/index.php?title=Virtual_Machine)
+If your are running FlyingTasters on a Linux machine you can go ahead directly. Follow these steps if you are running FlyingTasters from the TASTE [virtual machine](http://taste.tuxfamily.org/wiki/index.php?title=Virtual_Machine)
 
 * Install the [Zadig Crazyradio Windows USB driver](https://wiki.bitcraze.io/doc:crazyradio:install_windows_zadig) and follow the steps.
 * Plug the dongle into the PC.
