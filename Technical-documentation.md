@@ -30,7 +30,7 @@ Pixy has three separate methods of communication:
 * USB: the USB interface is intended for microcontrollers that have more memory resources (RAM and flash). The code for the USB protocol has a larger memory footprint. This is the method that is used to talk to the Raspberry Pi and BeagleBone Black, and it is used by PixyMon to stream live video and read/write configuration information.
 * Analog/digital: this is the simplest interface and doesn't even have a protocol.   
 
-Since our prototype is based on Linux, we chose USB as an interface to talk to Pixy camera. The [libpixyusb](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Setup-guide) provides a software application programming interface (API) for communicating with Pixy over USB. [Read more.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Camera-communication)  
+Since our prototype is based on Linux, we chose USB as an interface to talk to Pixy camera. The [libpixyusb](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Developer's-manual#configuring-the-pixy-camera) provides a software application programming interface (API) for communicating with Pixy over USB. [Read more.](https://github.com/FlyingTasters2017/FlyingTasters/wiki/Camera-communication)  
 
 #### Position detection
 
@@ -74,7 +74,7 @@ In electronic systems and computing, firmware is a type of software that provide
 
 ### Working with data-types
 
-We describe the system logical architecture and interfaces with ASN.1. The ASN.1 compiler will generate a semantically equivalent representation of this data type in the implementation language chosen by the user. To see TASTE datatypes we defined, go [here].(https://github.com/FlyingTasters2017/FlyingTasters/blob/development/ArchitectTeam/integration1_noClocks/DataView.asn)
+We describe the system logical architecture and interfaces with ASN.1. The ASN.1 compiler will generate a semantically equivalent representation of this data type in the implementation language chosen by the user. To see TASTE datatypes we defined, go [here](https://github.com/FlyingTasters2017/FlyingTasters/blob/master/SystemArchitecture/SysArch_Integrated_Multiple/DataView.asn).
 
 #### Data Modelling with ASN.1
 To give a simple example, the following ASN.1 construct can be written to specify a message received from a sensor for the position of an agent. 
