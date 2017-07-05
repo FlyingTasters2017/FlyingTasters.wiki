@@ -50,11 +50,3 @@ The architect components must enable and efficient performance in system-wide co
 
 The toolchain handles the complexity of creating and managing processes and threads, as well as their synchronization and communications mechanisms. This allows grouping the activities performed by different blocks according to their timing requirements since regions of different blocks can be assigned to the same thread and it allows possibilities to deploy the blocks whether in the PC or drone itself.
 
-## Evolution of the design
-The architecture diagram reflects our 
-
-### Design 1 
-description
-
-### Design 2
-description 
