@@ -9,7 +9,7 @@ Implementation of this design encountered some issues that are discussed [here](
 
 ### [AS_Supervisor](#interface-view)
 
-AS_Supervisor serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype.
+AS_Supervisor serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes.
 
 * **put_raw_ASD [PI]:** Used for taking incoming data from the drone.
 * **talk_with_ASSV [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
@@ -18,7 +18,7 @@ AS_Supervisor serves the same function described in the [SysArch](SysArch) and t
 
 ### [ASD_Processing](#interface-view)
 
-ASD_Processing serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype.
+ASD_Processing serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes.
 
 * **process_ASD [PI]:** Takes care of normalizing the data provided by the **Socket_Client**.
 
@@ -32,7 +32,7 @@ tbw
 
 ### [Drone_Control](#interface-view)
 
-Drone_Control serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype. tbw
+Drone_Control serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes. tbw
 
 * **calc_control [PI]:** Takes care of producing drone commands out of the Error calculated by the **Trajectory_Generator**. It would store its value until requested.
 
@@ -45,14 +45,14 @@ tbw
 
 ### [GUI](#interface-view)
 
-GUI serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype.
+GUI serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes.
 
 * **set_user_input [RI]:** [System_Supervisor](#system_supervisor)
 * **update_GUI [PI]:** tbw
 
 ### [Houston](#interface-view)
 
-Houston serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype. tbw
+Houston serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes. tbw
 
 * **talk_with_Houston [PI]:** Used for changing the state of the AS_Supervisor to either waiting or running.
 * **get_control_data [RI]:** [Drone_Control](#drone_control)
@@ -62,20 +62,20 @@ Houston serves a similar function to the one described in the [SysArch](SysArch)
 
 ### [Mission_Safety](#interface-view)
 
-Mission_Safety serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype.
+Mission_Safety serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes.
 
 * **check_mission_safety [PI]:** Returns safety events information out of the **world data** provided by the **System_Supervisor**.
 
 ### [MS_communication](#interface-view)
 
-MS_communication serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype. tbw
+MS_communication serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes. tbw
 
 * **enable_pixycam_pass [PI]:** tbw
 * **put_raw_MSD [RI]:** [MS_Supervisor](#ms_supervisor)
 
 ### [MS_Supervisor](#interface-view)
 
-MS_Supervisor serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype. It handles the incoming data from the camera into the system. In this prototype, data is stored into the **World_Model** for later use. tbw
+MS_Supervisor serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes. It handles the incoming data from the camera into the system. In this prototype, data is stored into the **World_Model** for later use. tbw
 
 * **enable_pixycam [RI]:** tbw
 * **put_raw_MSD [PI]:** Used for taking incoming data from the camera.
@@ -85,20 +85,20 @@ MS_Supervisor serves a similar function to the one described in the [SysArch](Sy
 
 ### [MSD_Processing](#interface-view)
 
-MSD_Processing serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype.
+MSD_Processing serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes.
 
 * **process_MSD [PI]:** Takes care of normalizing the data provided by the **MS_communication**.
 
 ### [Socket_Client](#interface-view)
 
-Socket_Client serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype.
+Socket_Client serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes.
 
 * **send_control_data [PI]:** tbw
 * **put_raw_ASD [RI]:** [AS_Supervisor](#as_supervisor)
 
 ### [System_Supervisor](#interface-view)
 
-System_Supervisor serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype. It handles the process of generating new commands for the drone out of the information obtained from both the drone and the camera. In this prototype, it takes the necessary **world data** using the interface **update_world_data** from the **World_Model**. This data serves on determining the "safety events" and the desired trajectory for the drone. Finally, it instructs the **Drone_Control** to generate a command.
+System_Supervisor serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes. It handles the process of generating new commands for the drone out of the information obtained from both the drone and the camera. In this prototype, it takes the necessary **world data** using the interface **update_world_data** from the **World_Model**. This data serves on determining the "safety events" and the desired trajectory for the drone. Finally, it instructs the **Drone_Control** to generate a command.
 
 * **check_mission_safety [RI]:** [Mission_Safety](#mission_safety).
 * **talk_with_Houston [RI]** [Houston](#houston)
@@ -112,13 +112,13 @@ System_Supervisor serves a similar function to the one described in the [SysArch
 
 ### [Trajectory_Generator](#interface-view)
 
-Trajectory_Generator serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype.
+Trajectory_Generator serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes.
 
 * **choose_trajectory [PI]:** Takes care of producing Error information out of the **world data** and the **safety events** provided by the **System_Supervisor**.
 
 ### [World_Model](#interface-view)
 
-World_Model serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype. tbw similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototype. However, in this prototype, it serves as well as a combination of the **ASD_Storage** and **MSD_Storage** functions. 
+World_Model serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes. tbw similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes. However, in this prototype, it serves as well as a combination of the **ASD_Storage** and **MSD_Storage** functions. 
 
 * **store_MSD [PI]:** Used for taking processed agent data from the **AS_Supervisor**.
 * **store_ASD [PI]:** Used for taking processed camera data from the **MS_Supervisor**.
