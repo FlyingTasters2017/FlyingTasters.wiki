@@ -52,10 +52,10 @@ This function emulates the assumed behavior of a drone. It generates drone data 
 
 ### [GUI](#interface-view)
 
-tbw
+GUI is a function implemented using TASTE´s default ¨GUI¨ options. In this prototype it serves as a debugging tool. It can start the system as well. This is done by sending messages to the **System_Supervisor**.
 
 * **set_user_input [RI]:** [System_Supervisor](#System_Supervisor)
-* **update_GUI [PI]:** tbw
+* **update_GUI [PI]:** This function updates the **GUI** with the values obtained from the ¨dummy data¨. This function is used by the **System_Supervisor**.
 
 ### [Houston](#interface-view)
 
