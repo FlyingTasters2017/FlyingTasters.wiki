@@ -45,7 +45,7 @@ Drone_Dummy serves the same function described in the [SysArch](SysArch) prototy
 GUI serves the same function described in the [SysArch](SysArch) prototype.
 
 * **set_user_input [RI]:** [System_Supervisor](#system_supervisor)
-* **update_GUI [PI]:** tbw
+* **update_GUI [PI]:** This function updates the **GUI** with the values obtained from the ¨dummy data¨. This function is used by the **System_Supervisor**.
 
 ### [Houston](#interface-view)
 
