@@ -126,7 +126,7 @@ Trajectory_Generator serves the same function described in the [SysArch](SysArch
 
 ### [World_Model](#interface-view)
 
-World_Model serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes. tbw similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes. However, in this prototype, it serves as well as a combination of the **ASD_Storage** and **MSD_Storage** functions. 
+World_Model serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes.
 
 * **store_MSD [PI]:** Used for taking processed agent data from the **AS_Supervisor**.
 * **store_ASD [PI]:** Used for taking processed camera data from the **MS_Supervisor**.
