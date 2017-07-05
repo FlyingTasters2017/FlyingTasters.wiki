@@ -22,7 +22,7 @@ AS_Supervisor serves the same function described in the [SysArch](SysArch) and t
 
 ### [ASD_Processing](#interface-view)
 
-ASD_Processing serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes.
+ASD_Processing serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes.
 
 * **process_ASD [PI]:** Takes care of normalizing the data provided by the **Socket_Client**.
 
@@ -36,7 +36,7 @@ tbw
 
 ### [Drone_Control](#interface-view)
 
-Drone_Control serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](https://github.com/FlyingTasters2017/FlyingTasters/wiki/SysArch_SharedWM) prototypes. tbw
+Drone_Control serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes. However, in this prototype, this function has an implementation similar to the  **controller** functions described in the [taste-socket-control4](taste-socket-control4)  and [Taste-socket-control-final] (Taste-socket-control-final) prototypes. Because of its Simulink implementation, which forces the use of a singular interface, the function [Control_Data_Storage](#control_data_storage) was added to the system.
 
 * **calc_control [PI]:** Takes care of producing drone commands out of the Error calculated by the **Trajectory_Generator**. It would store its value until requested.
 
