@@ -33,7 +33,7 @@ This block converts the data from camera to position information which can be us
 * **getPosition [PI]:** This function is called by socketclient block to get the processed drone position information.
 * **processData[PI]:** This function is called by Pixycam block to process the raw camera data. 
 
-### socketClient(#interface-view)
+### [socketClient](#interface-view)
 
 This block is deigned to integrate feedback, controller and trajectory generator together to calculate the control commands. After that, the control commands is transmitted to Python code running outside via "socketClient" block.   
 
@@ -44,12 +44,12 @@ This block is deigned to integrate feedback, controller and trajectory generator
 
 It has a similar functions to other prototypes of socketClient: [A](link-to-A), [B](link-to-B).
 
-### Timer (#interface-view)
+### [Timer] (#interface-view)
 
 Timer is the block to print out the real time in operating system. 
 
 * **printTime [PI]:** This is the same as printTime [RI].
-### trajectoryGen
+### [trajectoryGen] (#interface-view)
 
 TrajectoryGen block calculates the points to make drones flying in predefined formation. 
 
