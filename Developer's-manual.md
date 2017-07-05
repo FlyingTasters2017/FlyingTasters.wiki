@@ -41,7 +41,7 @@ In order to access the Pixy camera and its functionality from the code developed
 > * Since C doesn't support structs with declared functions, comment or remove the **print** function in the **Block** definition 
 
 #### **Training the Pixy cam**
-Detailed tutorial for the training of the camera is available online [here](https://youtu.be/7znEmgYZXL0). More information related on the training of the camera is presented in the [position detection documentation.](Position-Detection#object-teaching-and-configuring-the-camera)
+Detailed tutorial for the training of the camera is available online [here](https://youtu.be/7znEmgYZXL0). More information related on the training of the camera is presented in the [position detection documentation.](Position-Detection)
 
 #### **Using the Pixy camera in TASTE**
 
