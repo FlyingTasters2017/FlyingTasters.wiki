@@ -1,4 +1,4 @@
-During the procedure of implementing the drones flying in formation we split our work in order to face several topics thus different prototypes were created, organized in these categories. Beginning of the development we describe the system logical architecture and interfaces with ASN.1 and AADL.  To understand TASTE datatypes go [here](https://github.com/FlyingTasters2017/FlyingTasters/blob/development/ArchitectTeam/integration1_noClocks/DataView.asn) (datatypes)
+During the procedure of implementing the drones flying in formation we split our work in order to face several topics thus different prototypes were created, organized in these categories. Beginning of the development we describe the system logical architecture and interfaces with ASN.1 and AADL.  To understand TASTE datatypes go [here](https://github.com/FlyingTasters2017/FlyingTasters/blob//master/SystemArchitecture/SysArch_Integrated_Multiple/DataView.asn) (datatypes)
 
 
 
