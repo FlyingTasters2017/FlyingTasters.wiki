@@ -83,9 +83,9 @@ MS_communication serves a similar function to the one described in the [SysArch]
 
 ### [MS_Supervisor](#interface-view)
 
-MS_Supervisor serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes. It handles the incoming data from the camera into the system. In this prototype, data is stored into the **World_Model** for later use. tbw
+MS_Supervisor serves a similar function to the one described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes. It handles the incoming data from the camera into the system. In this prototype, data is stored into the **World_Model** for later use. In this prototype it also starts the "camera data" obtaining process from the **MS_Communication** function through the auxiliary function **Enable_Pass**.
 
-* **enable_pixycam [RI]:** tbw
+* **enable_pixycam [RI]:** [Enable_Pass](#enable_pass)
 * **put_raw_MSD [PI]:** Used for taking incoming data from the camera.
 * **store_MSD [RI]:** [MSD_Storage](#msd_storage)
 * **talk_with_MSSV [PI]:** Used for changing the state of the MS_Supervisor to either waiting or running.
