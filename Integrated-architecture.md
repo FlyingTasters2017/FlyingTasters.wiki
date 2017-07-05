@@ -56,7 +56,7 @@ Enable_Pass is an auxiliary function used to trigger the "camera data" gathering
 GUI serves the same function described in the [SysArch](SysArch) and the [SysArch_SharedWM](SysArch_SharedWM) prototypes.
 
 * **set_user_input [RI]:** [System_Supervisor](#system_supervisor)
-* **update_GUI [PI]:** tbw
+* **update_GUI [PI]:** This function updates the **GUI** with the values obtained from the ¨dummy data¨. This function is used by the **System_Supervisor**.
 
 ### [Houston](#interface-view)
 
