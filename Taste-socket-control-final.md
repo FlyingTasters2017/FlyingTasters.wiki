@@ -7,7 +7,7 @@ This prototype demonstrates a formation flying scenario for up to 3 CrazyFlies. 
 
 ## Main functions
 
-### PixyCam
+### [PixyCam](#interface-view)
 This function implements the PixyCam API in the TASTE model.
 
 
@@ -15,7 +15,7 @@ This function implements the PixyCam API in the TASTE model.
  
 * **readStabilizerSendThrust [RI]:** [socketClient](#socketclient)
 
-### socketClient
+### [socketClient](#interface-view)
 This function is used to establish connection with the socket server implemented in Python [link].
 
 * **readStabilizerSendThrust [PI]:** This function is a provided interface for the PixyCam function. It recieves the pixel position data for each drone. A connection with server is setup during initialization phase. This connection is used to read the sensor data for all the connected drones. The data is received in JSON format and is parsed inside this function. The sensor data includes the height information from the z Range laser sensor. With this height information, the pixel position data for each drone is converted into real world coordinates by the PixyProcess function. The real world positions for each drone are passed to the trajectoryGen function which returns the reference point for each drone. The reference information, current position and sensor data for each drone is used to call their respective position controller. The position controller for each drone returns the yawrate, roll, pitch and height ref values for each drone which are send by the socket client function to the server. These commands are then sent to each drone from the socket server via the usb radio dongle.
@@ -31,24 +31,24 @@ This function is used to establish connection with the socket server implemented
 
 
 
-### controller
+### [controller](#interface-view)
 This function is implemented in Simulink.  This includes position and yawrate controller for the red marker drone.
 
 * **controlAction [PI]:** This is a provided interface for the socket client function. It receives the reference setpoints, current position and sensor data for one drone. It calculates the roll, pitch, yawrate and height ref values. The yawrate controller is a p controller with gain of 0.5. The position controller is a PD controller with gains Kp = 15 and Kd = 18. This controller is called with the information from the red marker drone and returns the relevant outputs for the red drone.
 
 
-### controller2
+### [controller2](#interface-view)
 This function is implemented in Simulink.  This includes position and yawrate controller for the blue marker drone.
 
 * **controlAction2 [PI]:** This is a provided interface for the socket client function. It receives the reference setpoints, current position and sensor data for one drone. It calculates the roll, pitch, yawrate and height ref values. The yawrate controller is a p controller with gain of 0.5. The position controller is a PD controller with gains Kp = 15 and Kd = 18. This controller is called with the information from the blue marker drone and returns the relevant outputs for the blue drone.
 
-### controller3
+### [controller3](#interface-view)
 This function is implemented in Simulink.  This includes position and yawrate controller for the green marker drone.
 
 * **controlAction3 [PI]:** This is a provided interface for the socket client function. It receives the reference setpoints, current position and sensor data for one drone. It calculates the roll, pitch, yawrate and height ref values. The yawrate controller is a p controller with gain of 0.5. The position controller is a PD controller with gains Kp = 15 and Kd = 18. This controller is called with the information from the green marker drone and returns the relevant outputs for the green drone.
 
 
-### PixyProcess
+### [PixyProcess](#interface-view)
 This function is converts the pixel position data for each drone to real world x and y coordinates. 
 
 * **processData[PI]:** This is a provided interface for the socket client function. The inputs are sensor data and pixel position data for each drone. This fucntion converts the pixel position data into real world coordinates based on the current height of the drone and the height of the camera which is a constant and determined while setting up the camera in the test field area.
@@ -57,7 +57,7 @@ This function is converts the pixel position data for each drone to real world x
 
 
 
-### trajectoryGen
+### [trajectoryGen](#interface-view)
 
 The "trajactoryGen" block contains code programmed in C to generate the required trajectories of three drones for formation flying. 
 
