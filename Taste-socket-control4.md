@@ -5,19 +5,19 @@ Prototype for communication using the socket-client v4 integrated with the PixyC
 
 ## Main functions
 
-### cClient
+### [cClient](#interface-view)
 
 The "cClient" block initialize necessary parameters which could be used by other blocks. 
 
 * **takeoff [PI]:** This provided interface is regarded as a function which can be called by main block to initialize parameters 
 
-### controller
+### [controller](#interface-view)
 
 The controller block is designed to calculate proper input command to drones based on the sensor information. 
 
 * **controlAction [PI]:** This provided interface is the function that processed desired position data and current positions data. In every loop, this function send control command out to make the current positions of drones reach to the desired positions.
 
-### Pixycam
+### [Pixycam](#interface-view)
 This block contains the main process of system. Inside this block, different functions are called in certain order and combined together in while loop. The functions inside are introduced as below.
 
 * **printTime [RI]:** This is a function to print out the real time of system.
@@ -26,7 +26,7 @@ This block contains the main process of system. Inside this block, different fun
 * **readStabilizerSendThrust [RI]:** In this function, the trajectory generator, position feedback and controller are combined as a closed loop system. 
 * **takeoff [RI]:** [cClient](#cClient)
 
-### PixyProcess
+### [PixyProcess](#interface-view)
 
 This block converts the data from camera to position information which can be used as feedback to drone control loop.  
 
@@ -44,12 +44,12 @@ This block is deigned to integrate feedback, controller and trajectory generator
 
 It has a similar functions to other prototypes of socketClient: [A](link-to-A), [B](link-to-B).
 
-### [Timer] (#interface-view)
+### [Timer](#interface-view)
 
 Timer is the block to print out the real time in operating system. 
 
 * **printTime [PI]:** This is the same as printTime [RI].
-### [trajectoryGen] (#interface-view)
+### [trajectoryGen](#interface-view)
 
 TrajectoryGen block calculates the points to make drones flying in predefined formation. 
 
