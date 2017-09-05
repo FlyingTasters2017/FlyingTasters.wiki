@@ -2,7 +2,7 @@ This is an open source solution for [CrazyFlie](https://www.bitcraze.io/crazyfli
 
 FlyingTasters is a formation flight platform that lets you control your CrazyFlie drones from a PC using a [radio dongle](https://www.bitcraze.io/crazyradio-pa/), [Z-ranger deck](https://www.bitcraze.io/z-ranger-deck/) and a [Pixy camera](http://www.cmucam.org/projects/cmucam5)
 
-The purpose of the FlyingTasters project was to achieve drones formation flying. The formation in this case is 3 drones following a predefined path, which is defined in the ground control. 
+The purpose of the FlyingTasters project is to achieve formation flying using drones. The formation flight, in this case is achieved using 3 drones following a predefined path, which is defined by the ground control. 
 
 ## More information
 
